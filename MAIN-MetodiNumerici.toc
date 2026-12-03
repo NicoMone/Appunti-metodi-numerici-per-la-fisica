@@ -240,35 +240,39 @@
 \contentsline {subsection}{\numberline {16.2.1}Approssimante $ R_{(0,1)}(\theta )$ }{143}{subsection.16.2.1}%
 \contentsline {subsection}{\numberline {16.2.2}Approssimante $R_{(1,0)}(\theta )$ }{144}{subsection.16.2.2}%
 \contentsline {subsection}{\numberline {16.2.3}Approssimante $R_{(1,1)}(\theta )$}{144}{subsection.16.2.3}%
-\contentsline {chapter}{\numberline {17}Equazione Integro-Differenziale del Trasporto Neutronico}{147}{chapter.17}%
-\contentsline {section}{\numberline {17.1}Introduzione}{147}{section.17.1}%
-\contentsline {section}{\numberline {17.2}Derivazione Lagrangiana}{147}{section.17.2}%
-\contentsline {subsection}{\numberline {17.2.1}Contributi alla variazione $\delta n$}{148}{subsection.17.2.1}%
-\contentsline {subsection}{\numberline {17.2.2}Forma integro-differenziale dell'equazione del trasporto neutronico}{148}{subsection.17.2.2}%
-\contentsline {section}{\numberline {17.3}Derivazione Euleriana}{149}{section.17.3}%
-\contentsline {subsection}{\numberline {17.3.1}Termini di guadagno}{149}{subsection.17.3.1}%
-\contentsline {subsection}{\numberline {17.3.2}Termini di perdita}{149}{subsection.17.3.2}%
-\contentsline {subsection}{\numberline {17.3.3}Equazione finale}{150}{subsection.17.3.3}%
-\contentsline {section}{\numberline {17.4}Condizioni iniziali, di interfaccia e al contorno}{150}{section.17.4}%
-\contentsline {subsection}{\numberline {17.4.1}Condizione iniziale}{150}{subsection.17.4.1}%
-\contentsline {subsection}{\numberline {17.4.2}Condizione di interfaccia}{150}{subsection.17.4.2}%
-\contentsline {subsection}{\numberline {17.4.3}Condizioni al contorno}{150}{subsection.17.4.3}%
-\contentsline {subsubsection}{Superficie libera (interfaccia con il vuoto)}{150}{subsubsection*.168}%
-\contentsline {subsubsection}{Flusso entrante imposto}{150}{subsubsection*.170}%
-\contentsline {subsubsection}{Condizione di riflessione speculare}{150}{subsubsection*.171}%
-\contentsline {subsubsection}{Riflessione diffusa o condizione di contorno "bianca"}{151}{subsubsection*.173}%
-\contentsline {subsubsection}{Condizione periodica}{152}{subsubsection*.175}%
-\contentsline {section}{\numberline {17.5}Equivalenza tra equazione del trasporto neutronico e equazione di continuità}{152}{section.17.5}%
-\contentsline {subsubsection}{Termini del lato sinistro}{153}{subsubsection*.177}%
-\contentsline {subsubsection}{Termini del lato destro}{153}{subsubsection*.178}%
-\contentsline {subsection}{\numberline {17.5.1}Equazione di continuità}{153}{subsection.17.5.1}%
-\contentsline {section}{\numberline {17.6}Approssimazioni dello Scattering: Isotropico e Linearmente Anisotropico}{154}{section.17.6}%
-\contentsline {subsection}{\numberline {17.6.1}Introduzione}{154}{subsection.17.6.1}%
-\contentsline {subsection}{\numberline {17.6.2}Espansione della sezione d’urto di scattering}{154}{subsection.17.6.2}%
-\contentsline {subsection}{\numberline {17.6.3}Approssimazione di scattering isotropico}{155}{subsection.17.6.3}%
-\contentsline {subsection}{\numberline {17.6.4}Approssimazione di scattering linearmente anisotropico}{156}{subsection.17.6.4}%
-\contentsline {subsubsection}{Determinazione di $\Sigma _{s1}(\mathbf {r})$ e coefficiente medio del coseno dell’angolo di deviazione}{156}{subsubsection*.181}%
-\contentsline {subsubsection}{Forma finale dello scattering linearmente anisotropico}{156}{subsubsection*.182}%
-\contentsline {section}{\numberline {17.7}Approssimazione di scattering quadraticamente anisotropico}{157}{section.17.7}%
-\contentsline {subsubsection}{Determinazione di $\Sigma _{s2}(\mathbf {r})$}{157}{subsubsection*.183}%
-\contentsline {subsubsection}{Forma finale dello scattering quadraticamente anisotropico}{157}{subsubsection*.184}%
+\contentsline {chapter}{\numberline {17}Equazione integro-differenziale e approssimazioni di scattering}{147}{chapter.17}%
+\contentsline {section}{\numberline {17.1}Equazione Integro-Differenziale del Trasporto Neutronico}{147}{section.17.1}%
+\contentsline {subsection}{\numberline {17.1.1}Introduzione}{147}{subsection.17.1.1}%
+\contentsline {subsection}{\numberline {17.1.2}Derivazione Lagrangiana}{147}{subsection.17.1.2}%
+\contentsline {subsubsection}{Contributi alla variazione $\delta n$}{148}{subsubsection*.168}%
+\contentsline {subsubsection}{Forma integro-differenziale dell'equazione del trasporto neutronico}{148}{subsubsection*.169}%
+\contentsline {subsection}{\numberline {17.1.3}Derivazione Euleriana}{149}{subsection.17.1.3}%
+\contentsline {subsubsection}{Termini di guadagno}{149}{subsubsection*.170}%
+\contentsline {subsubsection}{Termini di perdita}{149}{subsubsection*.171}%
+\contentsline {subsubsection}{Equazione finale}{150}{subsubsection*.172}%
+\contentsline {subsection}{\numberline {17.1.4}Condizioni iniziali, di interfaccia e al contorno}{150}{subsection.17.1.4}%
+\contentsline {subsubsection}{Superficie libera (interfaccia con il vuoto)}{150}{subsubsection*.173}%
+\contentsline {subsubsection}{Flusso entrante imposto}{150}{subsubsection*.175}%
+\contentsline {subsubsection}{Condizione di riflessione speculare}{150}{subsubsection*.176}%
+\contentsline {subsubsection}{Riflessione diffusa o condizione di contorno "bianca"}{151}{subsubsection*.178}%
+\contentsline {subsubsection}{Condizione periodica}{151}{subsubsection*.180}%
+\contentsline {subsection}{\numberline {17.1.5}Equivalenza tra equazione del trasporto neutronico e equazione di continuità}{152}{subsection.17.1.5}%
+\contentsline {subsubsection}{Termini del lato sinistro}{152}{subsubsection*.182}%
+\contentsline {subsubsection}{Termini del lato destro}{153}{subsubsection*.183}%
+\contentsline {subsection}{\numberline {17.1.6}Equazione di continuità}{153}{subsection.17.1.6}%
+\contentsline {section}{\numberline {17.2}Approssimazioni dello Scattering: Isotropico e Linearmente Anisotropico}{153}{section.17.2}%
+\contentsline {subsection}{\numberline {17.2.1}Espansione della sezione d'urto di scattering}{153}{subsection.17.2.1}%
+\contentsline {subsection}{\numberline {17.2.2}Approssimazione di scattering isotropico}{155}{subsection.17.2.2}%
+\contentsline {subsection}{\numberline {17.2.3}Approssimazione di scattering linearmente anisotropico}{155}{subsection.17.2.3}%
+\contentsline {subsubsection}{Determinazione di $\Sigma _{s1}(\mathbf {r})$ e coefficiente medio del coseno dell’angolo di deviazione}{155}{subsubsection*.186}%
+\contentsline {subsubsection}{Forma finale dello scattering linearmente anisotropico}{156}{subsubsection*.187}%
+\contentsline {section}{\numberline {17.3}Approssimazione di scattering quadraticamente anisotropico}{156}{section.17.3}%
+\contentsline {subsubsection}{Determinazione di $\Sigma _{s2}(\mathbf {r})$}{157}{subsubsection*.188}%
+\contentsline {subsubsection}{Forma finale dello scattering quadraticamente anisotropico}{157}{subsubsection*.189}%
+\contentsline {section}{\numberline {17.4}Geometria piano-parallela}{157}{section.17.4}%
+\contentsline {subsection}{\numberline {17.4.1}Derivazione dell'equazione di trasporto}{157}{subsection.17.4.1}%
+\contentsline {section}{\numberline {17.5}L'approssimazione delle armoniche sferiche}{159}{section.17.5}%
+\contentsline {section}{\numberline {17.6}Condizioni al contorno e approssimazioni $P_1$ e $P_3$}{162}{section.17.6}%
+\contentsline {subsubsection}{Condizioni al contorno}{162}{subsubsection*.190}%
+\contentsline {subsection}{\numberline {17.6.1}Approssimazione $P_1$}{164}{subsection.17.6.1}%
+\contentsline {subsection}{\numberline {17.6.2}Approssimazione $P_3$}{165}{subsection.17.6.2}%
