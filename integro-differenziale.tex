@@ -7,7 +7,7 @@ L'equazione del trasporto neutronico in forma integro-differenziale descrive l'e
 
 
 \subsection{Derivazione Lagrangiana}
-Consideriamo un fascio di neutroni contenuti in un volume elementare $\mathrm{d}V$ intorno al punto $\mathbf{r}$, con velocità compresa tra $v$ e $v + \mathrm{d}v$ e direzione all’interno dell’angolo solido $\mathrm{d}\Omega$ intorno a $\boldsymbol{\Omega}$. La variazione del numero di neutroni in questo volume durante l’intervallo di tempo $\mathrm{d}t$ è data da:
+Consideriamo un fascio di neutroni contenuti in un volume elementare $\mathrm{d}V$ intorno al punto $\mathbf{r}$, con velocità compresa tra $v$ e $v + \mathrm{d}v$ e direzione all'interno dell'angolo solido $\mathrm{d}\Omega$ intorno a $\boldsymbol{\Omega}$. La variazione del numero di neutroni in questo volume durante l'intervallo di tempo $\mathrm{d}t$ è data da:
 
 \begin{equation}
 	\delta n\ =\ \left[ n (\mathbf{r} + v \boldsymbol{\Omega} \mathrm{d} t, v \boldsymbol{\Omega}, t + \mathrm{d} t) - n (\mathbf{r}, v \boldsymbol{\Omega}, t) \right] \ \mathrm{d} V\, \mathrm{d} v \,\mathrm{d} \Omega.
@@ -91,7 +91,7 @@ L'equazione può essere derivata anche con un approccio Euleriano. Consideriamo 
 	\frac{\partial}{\partial t}\, \int_{V}\, n(\mathbf{r}, v \boldsymbol{\Omega}, t) \, \mathrm{d}V \, \mathrm{d}v \, \mathrm{d}\Omega\ =\ \text{(neutron gains)} - \text{(neutron losses)}.
 \end{equation}
 
-Se $V$ non dipende dal tempo $t$, l’equazione diventa:
+Se $V$ non dipende dal tempo $t$, l'equazione diventa:
 \begin{equation}
 	\int_{V}\, \frac{\partial}{\partial t}\, n(\mathbf{r}, v \boldsymbol{\Omega}, t) \, \mathrm{d}V \, \mathrm{d}v \, \mathrm{d}\Omega = \text{(neutron gains)} - \text{(neutron losses)}.
 \end{equation}
@@ -171,7 +171,7 @@ Se il flusso entrante è noto, la condizione al contorno diventa:
 \subsubsection{Condizione di riflessione speculare}
 
 \begin{multicols}{2}
-Con probabilità $\alpha$, che può dipendere dall’energia, i neutroni che attraversano il contorno $\delta V$ del dominio $V$ vengono riflessi specularmente. La condizione è:
+Con probabilità $\alpha$, che può dipendere dall'energia, i neutroni che attraversano il contorno $\delta V$ del dominio $V$ vengono riflessi specularmente. La condizione è:
 \begin{equation}\begin{aligned}
 	&\phi (\mathbf{r}, E, \boldsymbol{\Omega}, t) = \alpha (E) \phi (\mathbf{r}, E, \boldsymbol{\Omega}', t);\\ &\forall \boldsymbol{\Omega}: \boldsymbol{\Omega} \cdot \mathbf{u} < 0, \mathbf{r} \in \delta V,\end{aligned}
 \end{equation}
@@ -188,7 +188,7 @@ La condizione appena presentata assicura la planarità dei tre vettori $\boldsym
 
 
 \subsubsection{Riflessione diffusa o condizione di contorno "bianca"}
-Tutti i neutroni che attraversano il contorno di $V$ in $\mathbf{r}$ rientrano all’interno di $V$ con una distribuzione angolare isotropica sulle direzioni entranti. Quindi:
+Tutti i neutroni che attraversano il contorno di $V$ in $\mathbf{r}$ rientrano all'interno di $V$ con una distribuzione angolare isotropica sulle direzioni entranti. Quindi:
 \begin{equation}
 	J_u^- (\mathbf{r}, E, t) = J_u^+ (\mathbf{r}, E, t); \quad \mathbf{r} \in \delta V \quad (\text{entrante} = \text{uscente}),
 	\label{white boundary}
@@ -272,7 +272,7 @@ L'equazione del trasporto scritta in termini del flusso neutronico angolare può
 	\end{aligned}
 \end{equation}
 
-Integrare entrambi i membri su tutto l’angolo solido $\mathrm{d}\Omega$:
+Integrare entrambi i membri su tutto l'angolo solido $\mathrm{d}\Omega$:
 
 \subsubsection{Termini del lato sinistro}
 \begin{itemize}[nosep, leftmargin=*]
@@ -323,7 +323,7 @@ Integrare entrambi i membri su tutto l’angolo solido $\mathrm{d}\Omega$:
 %
 %
 \subsection{Equazione di continuità}
-Sommando tutti i contributi, l’equazione \eqref{eq:trasporto_energia} diventa:
+Sommando tutti i contributi, l'equazione \eqref{eq:trasporto_energia} diventa:
 \begin{equation}
 	\begin{aligned}
 		\frac{1}{v} \frac{\partial}{\partial t} \phi(\mathbf{r}, E, t) + \nabla \cdot \mathbf{J}(\mathbf{r}, E, t) + \Sigma_t(\mathbf{r}, E) \phi(\mathbf{r}, E, t) &= \int_0^\infty \Sigma_s(\mathbf{r}, E' \to E) \phi(\mathbf{r}, E', t) \, \mathrm{d}E' \\
@@ -356,7 +356,7 @@ L'equazione integro-differenziale del trasporto neutronico in \underline{regime 
 	\boldsymbol{\Omega} \cdot \nabla n (\mathbf{r}, \boldsymbol{\Omega}) + \Sigma_t (\mathbf{r}) n (\mathbf{r}, \boldsymbol{\Omega}) = \int_{4\pi} \Sigma_s (\mathbf{r}, \boldsymbol{\Omega}' \rightarrow \boldsymbol{\Omega}) n (\mathbf{r}, \boldsymbol{\Omega}') \, \mathrm{d}\Omega' + \frac{1}{4\pi} \int_{4\pi} \nu \Sigma_f (\mathbf{r}) n (\mathbf{r}, \boldsymbol{\Omega}') \, \mathrm{d}\Omega' + S (\mathbf{r}, \boldsymbol{\Omega}).
 \end{equation}
 
-Come emerso nella teoria del rallentamento dei neutroni, la sezione d’urto differenziale di scattering $\Sigma_s(\mathbf{r}, \boldsymbol{\Omega}' \rightarrow \boldsymbol{\Omega})$ dipende dal coseno dell'angolo di deviazione $\mu_0 = \boldsymbol{\Omega} \cdot \boldsymbol{\Omega}'$, cioè:
+Come emerso nella teoria del rallentamento dei neutroni, la sezione d'urto differenziale di scattering $\Sigma_s(\mathbf{r}, \boldsymbol{\Omega}' \rightarrow \boldsymbol{\Omega})$ dipende dal coseno dell'angolo di deviazione $\mu_0 = \boldsymbol{\Omega} \cdot \boldsymbol{\Omega}'$, cioè:
 \begin{equation}
 	\Sigma_s (\mathbf{r}, \boldsymbol{\Omega}' \rightarrow \boldsymbol{\Omega}) = \Sigma_s (\mathbf{r}, \mu_0) = \Sigma_s (\mathbf{r}, \cos \psi).
 \end{equation}
@@ -388,7 +388,7 @@ I polinomi di Legendre sono definiti ricorsivamente come:
 	\includegraphics[width=0.5\linewidth]{img/legendre2.png}
 \end{figure}
 
-I polinomi di Legendre sono funzioni ortogonali nell’intervallo $[-1, 1]$:
+I polinomi di Legendre sono funzioni ortogonali nell'intervallo $[-1, 1]$:
 \begin{equation}
 	\int_{-1}^{1} P_k(\mu_0) P_l(\mu_0) \, \mathrm{d}\mu_0 = \frac{2}{2l + 1} \delta_{lk},
 \end{equation}
@@ -404,7 +404,7 @@ e
 
 \end{approfondimento}
 
-Dall'espansione vista con Legendre, integrando su tutto l’angolo solido, si ottiene:
+Dall'espansione vista con Legendre, integrando su tutto l'angolo solido, si ottiene:
 \begin{equation}
 	\begin{aligned}
 		\Sigma_s(\mathbf{r}) &= \int_{4\pi} \Sigma_s(\mathbf{r}, \boldsymbol{\Omega}' \rightarrow \boldsymbol{\Omega}) \, \mathrm{d}\Omega \\
@@ -417,12 +417,12 @@ Dall'espansione vista con Legendre, integrando su tutto l’angolo solido, si ot
 
 \subsection{Approssimazione di scattering isotropico}
 
-Nell'approssimazione di scattering isotropico, l’espansione della sezione d’urto differenziale viene troncata al primo termine:
+Nell'approssimazione di scattering isotropico, l'espansione della sezione d'urto differenziale viene troncata al primo termine:
 \begin{equation}
 	\Sigma_s (\mathbf{r}, \mu_0)\ =\ \frac{1}{4\pi} \Sigma_{s0} (\mathbf{r}) P_0 (\mu_0) = \frac{1}{4\pi} \Sigma_{s0} (\mathbf{r}).
 \end{equation}
 
-Poiché $\Sigma_{s0}(\mathbf{r}) = \Sigma_s(\mathbf{r})$, l’equazione precedente diventa:
+Poiché $\Sigma_{s0}(\mathbf{r}) = \Sigma_s(\mathbf{r})$, l'equazione precedente diventa:
 \begin{equation}
 	\boxed{\ \Sigma_s (\mathbf{r}, \mu_0)\ =\ \frac{\Sigma_s (\mathbf{r})}{4\pi}\ }\ \ .
 \end{equation}
@@ -441,7 +441,7 @@ Sostituendo i polinomi di Legendre:
 Il coefficiente $\Sigma_{s0}(\mathbf{r})$ è lo stesso ottenuto nello scattering isotropico, cioè $\Sigma_{s0}(\mathbf{r}) = \Sigma_s(\mathbf{r})$.
 
 
-\subsubsection{Determinazione di $\Sigma_{s1}(\mathbf{r})$ e coefficiente medio del coseno dell’angolo di deviazione}
+\subsubsection{Determinazione di $\Sigma_{s1}(\mathbf{r})$ e coefficiente medio del coseno dell'angolo di deviazione}
 Per determinare $\Sigma_{s1}(\mathbf{r})$, moltiplichiamo entrambi i membri dell'equazione appena ricavata (per lo scattering linearmente anisotropico) per $P_1(\mu_0)$ e integriamo su tutto l'angolo solido:
 \begin{equation}
 	\begin{aligned}
@@ -486,7 +486,7 @@ che, sostituendo i coefficienti, assume la forma:
 
 
 \section{Approssimazione di scattering quadraticamente anisotropico}
-Nell'approssimazione quadratica dell'anisotropia di scattering, l’espansione diventa:
+Nell'approssimazione quadratica dell'anisotropia di scattering, l'espansione diventa:
 \begin{equation}
 	\Sigma_s(\mathbf{r}, \mu_0)\ =\ \frac{1}{4\pi} \Sigma_{s0}(\mathbf{r}) P_0(\mu_0)\, +\, \frac{3}{4\pi} \Sigma_{s1}(\mathbf{r}) P_1(\mu_0)\, +\, \frac{5}{4\pi} \Sigma_{s2}(\mathbf{r}) P_2(\mu_0)\ \ .
 \end{equation}
@@ -821,7 +821,7 @@ Per completezza riportiamo le armoniche sferiche fino a $l=2$:
 \]
 
 \section{Condizioni al contorno e approssimazioni $P_1$ e $P_3$}
-In questo capitolo affrontiamo il problema delle condizioni al contorno nel metodo delle armoniche sferiche e studiamo le approssimazioni $P_1$ e $P_3$ in geometria piano-parallela. Il capitolo è organizzato in tre parti: nella prima introduciamo le condizioni di superficie libera (vuoto) e di superficie riflessiva, discutendo le condizioni al contorno di Mark e di Marshak; nella seconda deriviamo l’approssimazione $P_1$ e mostriamo che essa equivale all’equazione di diffusione con il coefficiente di diffusione corretto al trasporto; nella terza deriviamo il sistema di equazioni dell’approssimazione $P_3$ insieme alle relative condizioni al contorno.
+In questa sezione affrontiamo il problema delle condizioni al contorno nel metodo delle armoniche sferiche e studiamo le approssimazioni $P_1$ e $P_3$ in geometria piano-parallela. La sezione è organizzata in tre parti: nella prima introduciamo le condizioni di superficie libera (vuoto) e di superficie riflessiva, discutendo le condizioni al contorno di Mark e di Marshak; nella seconda deriviamo l'approssimazione $P_1$ e mostriamo che essa equivale all'equazione di diffusione con il coefficiente di diffusione corretto al trasporto; nella terza deriviamo il sistema di equazioni dell'approssimazione $P_3$ insieme alle relative condizioni al contorno.
 
 \subsubsection{Condizioni al contorno}
 Consideriamo una lastra di spessore $a$ esposta al vuoto su entrambi i lati, in condizioni stazionarie e con neutroni monocinetici. Le condizioni al contorno corrette sarebbero imporre che la densità angolare dei neutroni si annulli per tutte le direzioni entranti:
@@ -829,11 +829,11 @@ Consideriamo una lastra di spessore $a$ esposta al vuoto su entrambi i lati, in 
 	n(0,\mu)=0 \quad \forall\,\mu>0; \qquad n(a,\mu)=0 \quad \forall\,\mu<0, \qquad (\mu=\Omega_x).
 	\label{eq:bc-esatte}
 \end{equation}
-Tuttavia, poiché la dipendenza angolare è stata sostituita da uno sviluppo in polinomi di Legendre troncato all’ordine $N$, risulta impossibile soddisfare esattamente le condizioni precedenti: una discontinuità così forte della densità angolare non può essere rappresentata da un polinomio di ordine relativamente basso. Si possono allora concepire solo condizioni al contorno approssimate.
+Tuttavia, poiché la dipendenza angolare è stata sostituita da uno sviluppo in polinomi di Legendre troncato all'ordine $N$, risulta impossibile soddisfare esattamente le condizioni precedenti: una discontinuità così forte della densità angolare non può essere rappresentata da un polinomio di ordine relativamente basso. Si possono allora concepire solo condizioni al contorno approssimate.
 
-Per un’approssimazione $P_N$ con $N$ dispari sono ragionevoli due scelte.
+Per un'approssimazione $P_N$ con $N$ dispari sono ragionevoli due scelte.
 
-Le \emph{condizioni di Mark} consistono nello scegliere $\tfrac{1}{2}(N+1)$ valori positivi e $\tfrac{1}{2}(N+1)$ valori negativi di $\mu_i$ e imporre esattamente le condizioni della \eqref{eq:bc-esatte} in tali valori:
+Le \underline{\emph{condizioni di Mark}} consistono nello scegliere $\tfrac{1}{2}(N+1)$ valori positivi e $\tfrac{1}{2}(N+1)$ valori negativi di $\mu_i$ e imporre esattamente le condizioni della \eqref{eq:bc-esatte} in tali valori:
 \[
 n(0,\mu_i)=0 \quad \forall\,\mu_i>0; \qquad n(a,\mu_i)=0 \quad \forall\,\mu_i<0.
 \]
@@ -843,14 +843,14 @@ Queste condizioni sono equivalenti a sostituire il vuoto con un mezzo puramente 
 	\label{eq:mark-radici}
 \end{equation}
 
-Le \emph{condizioni di Marshak} consistono nel rendere $n(0,\mu)$ ortogonale a $\tfrac{1}{2}(N+1)$ funzioni $f_l(\mu)$ definite in $0<\mu\leqslant 1$ e $n(a,\mu)$ ortogonale a $\tfrac{1}{2}(N+1)$ funzioni $g_l(\mu)$ definite in $-1\leqslant\mu<0$:
+Le \underline{\emph{condizioni di Marshak}} consistono nel rendere $n(0,\mu)$ ortogonale a $\tfrac{1}{2}(N+1)$ funzioni $f_l(\mu)$ definite in $0<\mu\leqslant 1$ e $n(a,\mu)$ ortogonale a $\tfrac{1}{2}(N+1)$ funzioni $g_l(\mu)$ definite in $-1\leqslant\mu<0$:
 \begin{equation}
 	\int_0^1 n(0,\mu)\,f_l(\mu)\,d\mu=0, \qquad \int_{-1}^0 n(a,\mu)\,g_l(\mu)\,d\mu=0, \qquad l=1,2,\dots,\tfrac{1}{2}(N+1).
 	\label{eq:marshak-generali}
 \end{equation}
 Per ottenere una buona approssimazione delle \eqref{eq:bc-esatte}, le funzioni $f_l$ e $g_l$ vanno scelte fra le funzioni di un insieme completo e ortogonale nel rispettivo intervallo di $\mu$; per $N\to\infty$ si ottiene di fatto la condizione esatta.
 
-Sia nell’intervallo $0\leqslant\mu\leqslant 1$ sia in $-1\leqslant\mu\leqslant 0$ i polinomi di Legendre di ordine pari e quelli di ordine dispari formano un insieme completo e ortogonale (non lo sono invece sull’intero intervallo $-1\leqslant\mu\leqslant 1$). In linea di principio si potrebbe usare uno qualsiasi di questi insiemi; si preferisce però quello di ordine dispari, che ha il vantaggio di includere la condizione di corrente entrante nulla. Scegliendo allora
+Sia nell'intervallo $0\leqslant\mu\leqslant 1$ sia in $-1\leqslant\mu\leqslant 0$ i polinomi di Legendre di ordine pari e quelli di ordine dispari formano un insieme completo e ortogonale (non lo sono invece sull'intero intervallo $-1\leqslant\mu\leqslant 1$). In linea di principio si potrebbe usare uno qualsiasi di questi insiemi; si preferisce però quello di ordine dispari, che ha il vantaggio di includere la condizione di corrente entrante nulla. Scegliendo allora
 \begin{equation}
 	f_l(\mu)=g_l(\mu)=P_l(\mu), \qquad l=1,3,\dots,N,
 	\label{eq:marshak-scelta}
@@ -861,9 +861,9 @@ per $l=1$ si ottiene proprio
 	\label{eq:corrente-entrante-nulla}
 \end{equation}
 
-Sia le condizioni di Mark sia quelle di Marshak sono correntemente usate. A favore di quelle di Marshak c’è il fatto che esse includono, per $l=1$, la condizione di corrente entrante nulla. Si è inoltre trovato che le condizioni di Marshak sono preferibili nel caso di approssimazioni $P_N$ di ordine basso; aumentando però l’ordine $N$ dell’approssimazione, l’accuratezza dei risultati cresce più rapidamente se si usano le condizioni di Mark (di solito già superiori per $N\geqslant 7$).
+Sia le condizioni di Mark sia quelle di Marshak sono correntemente usate. A favore di quelle di Marshak c'è il fatto che esse includono, per $l=1$, la condizione di corrente entrante nulla. Si è inoltre trovato che le condizioni di Marshak sono preferibili nel caso di approssimazioni $P_N$ di ordine basso; aumentando però l'ordine $N$ dell'approssimazione, l'accuratezza dei risultati cresce più rapidamente se si usano le condizioni di Mark (di solito già superiori per $N\geqslant 7$).
 
-Consideriamo ora una superficie puramente riflessiva (albedo uguale a 1). In tal caso è richiesto che
+Consideriamo ora una \underline{superficie puramente riflessiva} (albedo uguale a 1). In tal caso è richiesto che
 \[
 n(0,\mu)=n(0,-\mu) \quad (0<\mu\leqslant 1); \qquad n(a,\mu)=n(a,-\mu) \quad (-1\leqslant\mu<0).
 \]
@@ -891,7 +891,7 @@ Sviluppando i due valori di $l$ (e omettendo la dipendenza da $x$) si ottiene
 \frac{d n_1}{dx}+\Sigma_t\,n_0=\Sigma_s\,n_0+s_0,
 \]
 \[
-\frac{1}{3}\frac{d n_0}{dx}+\frac{2}{3}\frac{d n_2}{dx}+\Sigma_t\,n_1=\Sigma_s\,\bar{\mu}_0\,n_1+s_1.
+\frac{1}{3}\frac{d n_0}{dx}+\cancel{\frac{2}{3}\frac{d n_2}{dx}}+\Sigma_t\,n_1=\Sigma_s\,\bar{\mu}_0\,n_1+s_1.
 \]
 Il termine contenente il momento $n_2$ va eliminato dalla seconda equazione, poiché stiamo considerando uno sviluppo $P_1$; inoltre, assumendo una sorgente isotropa, va eliminato anche il termine $s_1$. Dalla seconda equazione segue allora
 \begin{equation}
@@ -914,14 +914,14 @@ dove $D$ è il coefficiente di diffusione con la correzione al trasporto:
 	\label{eq:D-trasporto}
 \end{equation}
 
-Sostituendo le \eqref{eq:p1-fick-aux}--\eqref{eq:D-trasporto} nella prima equazione del sistema e ristabilendo la dipendenza da $x$, si ottiene la forma classica dell’equazione di diffusione
+Sostituendo le \eqref{eq:p1-fick-aux}--\eqref{eq:D-trasporto} nella prima equazione del sistema e ristabilendo la dipendenza da $x$, si ottiene la forma classica dell'equazione di diffusione
 \begin{equation}
 	\frac{d}{dx}\left[D(x)\,\frac{d\phi(x)}{dx}\right]-\Sigma_a(x)\,\phi(x)+s_0(x)=0.
 	\label{eq:diffusione}
 \end{equation}
-In conclusione, l’approssimazione $P_1$ è equivalente all’equazione di diffusione con la correzione al trasporto per il coefficiente di diffusione.
+In conclusione, l'approssimazione $P_1$ è equivalente all'equazione di diffusione con la correzione al trasporto per il coefficiente di diffusione.
 
-Consideriamo ora uno strato isolato di spessore $a$ (cioè $0\leqslant x\leqslant a$). Le condizioni al contorno di Marshak richiedono, nel caso $P_1$ (cioè $N=1$, per cui $i=1$ è l’unico valore possibile),
+Consideriamo ora uno strato isolato di spessore $a$ (cioè $0\leqslant x\leqslant a$). Le condizioni al contorno di Marshak richiedono, nel caso $P_1$ (cioè $N=1$, per cui $i=1$ è l'unico valore possibile),
 \begin{equation}
 	\int_0^1 \mu\,\phi(0,\mu)\,d\mu=0, \qquad \int_{-1}^0 \mu\,\phi(a,\mu)\,d\mu=0.
 	\label{eq:marshak-p1}
@@ -942,10 +942,10 @@ ovvero, in modo equivalente, usando la legge di Fick,
 	\frac{1}{4}\phi(a)+\frac{1}{2}D\left.\frac{d\phi}{dx}\right|_a=0,
 	\label{eq:marshak-p1-diff}
 \end{equation}
-che, nell’ipotesi $\Sigma_s\approx\Sigma_t$, corrispondono a imporre correnti parziali entranti nulle, cioè $J_x^+(0)=0$ e $J_x^-(a)=0$.
+che, nell'ipotesi $\Sigma_s\approx\Sigma_t$, corrispondono a imporre correnti parziali entranti nulle, cioè $J_x^+(0)=0$ e $J_x^-(a)=0$.
 
 \subsection{Approssimazione $P_3$}
-Le ipotesi sono: condizioni stazionarie, neutroni monocinetici, geometria piano-parallela, scattering linearmente anisotropo, sorgente isotropa. In queste condizioni, l’approssimazione $P_3$ della densità neutronica (qui coincidente con il flusso) è
+Le ipotesi sono: condizioni stazionarie, neutroni monocinetici, geometria piano-parallela, scattering linearmente anisotropo, sorgente isotropa. In queste condizioni, l'approssimazione $P_3$ della densità neutronica (qui coincidente con il flusso) è
 \begin{equation}
 	n(x,\mu)=\sum_{l=0}^{3}\frac{2l+1}{2}n_l(x)P_l(\mu)
 	=\frac{1}{2}n_0(x)+\frac{3}{2}\mu\,n_1(x)+\frac{5}{4}(3\mu^2-1)\,n_2(x)+\frac{7}{4}(5\mu^3-3\mu)\,n_3(x).
@@ -998,7 +998,7 @@ Definendo
 \[
 D_0=\frac{1}{3\Sigma_{a1}}, \qquad D_2=\frac{9}{35\Sigma_t},
 \]
-il problema si riduce alla soluzione di un sistema di due equazioni di tipo diffusivo (con upscattering) nelle due incognite $\tilde{n}_0$ e $\tilde{n}_2$:
+il problema si riduce alla soluzione di un sistema di due equazioni di tipo diffusivo (con up-scattering) nelle due incognite $\tilde{n}_0$ e $\tilde{n}_2$:
 \begin{equation}
 	\begin{aligned}
 		D_0\frac{d^2\tilde{n}_0}{dx^2}-\Sigma_{a0}\,\tilde{n}_0+2\Sigma_{a0}\,\tilde{n}_2+s_0&=0,\\
@@ -1024,7 +1024,7 @@ cioè quattro condizioni in totale. Tenendo conto della \eqref{eq:p3-espansione}
 	\label{eq:marshak-p3-svolto}
 \end{equation}
 
-Nel caso dell’approssimazione $P_3$, le condizioni di Mark si ottengono scegliendo i $\mu_i$ come radici di $P_4$:
+Nel caso dell'approssimazione $P_3$, le condizioni di Mark si ottengono scegliendo i $\mu_i$ come radici di $P_4$:
 \begin{equation}
 	P_4(\mu)=0 \;\Longrightarrow\; \frac{1}{8}\left(35\mu^4-30\mu^2+3\right)=0,
 	\label{eq:mark-p4}
@@ -1043,4 +1043,339 @@ Imponendo $n(0,\mu_i)=0$ per $\mu_i>0$ e $n(a,\mu_i)=0$ per $\mu_i<0$, si ottien
 	\end{aligned}
 	\label{eq:mark-p3-sistema}
 \end{equation}
+
+
+
+
+
+
+
+\section{Forma integrale dell'equazione di trasporto e metodo delle probabilità di collisione}
+In questo capitolo trasformiamo l'equazione di trasporto integro-differenziale in una forma integrale, valida per un dominio convesso arbitrario. Dopo aver derivato la forma integrale generale, la applichiamo al caso di un corpo isolato ottenendo l'equazione di Peierls, e infine presentiamo il metodo delle probabilità di collisione per la soluzione numerica, esteso al caso della cella di combustibile con riflessione diffusa. Il capitolo è organizzato in tre parti: nella prima deriviamo la forma integrale dell'equazione di trasporto; nella seconda deduciamo l'equazione di Peierls per un corpo isolato; nella terza descriviamo il metodo delle probabilità di collisione e il suo adattamento alla cella di combustibile.
+
+\subsection{Derivazione della forma integrale dell'equazione di trasporto}
+\begin{multicols}{2}
+	L'equazione di trasporto integro-differenziale può essere trasformata in un'equazione integrale. Consideriamo un dominio convesso $V$, un punto $\boldsymbol{r}$ al suo interno e una direzione $\boldsymbol{\Omega}$. La densità neutronica $n(\boldsymbol{r}-s\boldsymbol{\Omega}, v\boldsymbol{\Omega})$ è il numero di neutroni per unità di volume che si muovono lungo la direzione $\boldsymbol{\Omega}$ con velocità $v$ in un punto anticipato di una distanza $s$ lungo la stessa direzione $\boldsymbol{\Omega}$.
+
+	Calcoliamo la derivata della densità neutronica rispetto alla coordinata $s$ lungo la direzione $\boldsymbol{\Omega}$, che insieme al vettore posizione $\boldsymbol{r}$ è ora considerata fissata. Essendo
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=5cm]{img/55-1.png}
+	\label{551}
+\end{figure}
+\end{multicols}
+
+
+\[
+\boldsymbol{r}-s\boldsymbol{\Omega}=(x-s\Omega_x,\,y-s\Omega_y,\,z-s\Omega_z)=(x',y',z'),
+\]
+si ha
+\[
+\frac{d}{ds}n(\boldsymbol{r}-s\boldsymbol{\Omega},v\boldsymbol{\Omega})
+=\frac{\partial n}{\partial x'}\frac{dx'}{ds}+\frac{\partial n}{\partial y'}\frac{dy'}{ds}+\frac{\partial n}{\partial z'}\frac{dz'}{ds}
+=-\left(\frac{\partial n}{\partial x'}\Omega_x+\frac{\partial n}{\partial y'}\Omega_y+\frac{\partial n}{\partial z'}\Omega_z\right).
+\]
+Ponendo $s=0$ (cioè $x'=x$, $dx'=dx$, ecc.) segue
+\begin{equation}
+	\left.\frac{d}{ds}n(\boldsymbol{r}-s\boldsymbol{\Omega},v\boldsymbol{\Omega})\right|_{s=0}
+	=-\left(\frac{\partial n}{\partial x}\Omega_x+\frac{\partial n}{\partial y}\Omega_y+\frac{\partial n}{\partial z}\Omega_z\right)
+	=-\boldsymbol{\Omega}\cdot\nabla_{\boldsymbol{r}}n(\boldsymbol{r},v\boldsymbol{\Omega}).
+	\label{eq:derivata-s}
+\end{equation}
+
+L'equazione di trasporto integro-differenziale stazionaria si può scrivere come
+\begin{equation}
+	v\boldsymbol{\Omega}\cdot\nabla_{\boldsymbol{r}}n(\boldsymbol{r},v\boldsymbol{\Omega})+v\Sigma_t(\boldsymbol{r},v)\,n(\boldsymbol{r},v\boldsymbol{\Omega})=q(\boldsymbol{r},v\boldsymbol{\Omega}),
+	\label{eq:trasporto-id}
+\end{equation}
+dove la densità di emissione $q(\boldsymbol{r},v\boldsymbol{\Omega})$ è
+\begin{equation}
+	q(\boldsymbol{r},v\boldsymbol{\Omega})=\int_{4\pi}\int_0^{\infty}v'\,\Sigma_s(\boldsymbol{r},v'\boldsymbol{\Omega}'\to v\boldsymbol{\Omega})\,n(\boldsymbol{r},v'\boldsymbol{\Omega}')\,dv'\,d\Omega'+S(\boldsymbol{r},v\boldsymbol{\Omega}).
+	\label{eq:emissione}
+\end{equation}
+
+Grazie alla \eqref{eq:derivata-s}, la \eqref{eq:trasporto-id} diventa
+\[
+-v\left.\frac{d}{ds}n(\boldsymbol{r}-s\boldsymbol{\Omega},v\boldsymbol{\Omega})\right|_{s=0}+v\Sigma_t(\boldsymbol{r},v)\,n(\boldsymbol{r},v\boldsymbol{\Omega})=q(\boldsymbol{r},v\boldsymbol{\Omega}),
+\]
+e si può generalizzare come segue (basta porre $s=0$ per ritrovare l'equazione precedente):
+\[
+-v\frac{d}{ds}n(\boldsymbol{r}-s\boldsymbol{\Omega},v\boldsymbol{\Omega})+v\Sigma_t(\boldsymbol{r}-s\boldsymbol{\Omega},v)\,n(\boldsymbol{r}-s\boldsymbol{\Omega},v\boldsymbol{\Omega})=q(\boldsymbol{r}-s\boldsymbol{\Omega},v\boldsymbol{\Omega}).
+\]
+
+\begin{multicols}{2}
+	Ma essendo $\boldsymbol{r}$ e $\boldsymbol{\Omega}$ assegnati, questa equazione può essere vista come un'equazione differenziale ordinaria non omogenea nella variabile $s$:
+	\begin{equation}
+		-v\frac{d}{ds}n(s)+v\Sigma_t(s)\,n(s)=q(s).
+		\label{eq:edo-s}
+	\end{equation}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=5cm]{img/55-2.png}
+		\label{552}
+	\end{figure}
+	
+\end{multicols}
+
+
+
+Assumendo noto il flusso sulla frontiera del dominio $V$, integriamo la \eqref{eq:edo-s} sull'intervallo $[0,s_0]$. Consideriamo dapprima l'equazione omogenea associata:
+\[
+-v\frac{d}{ds}n_h(s)+v\Sigma_t(s)\,n_h(s)=0.
+\]
+La funzione
+\[
+g(s)=\int_s^{s_0}\Sigma_t(s')\,ds'
+\]
+è tale che $\frac{d}{ds}g(s)=-\Sigma_t(s)$, e dall'equazione omogenea segue
+\[
+\frac{d}{ds}\left[n_h(s)\,e^{g(s)}\right]=0 \quad\Longrightarrow\quad n_h(s)=C\,e^{-g(s)},
+\]
+cioè l'integrale generale dell'omogenea è
+\[
+n_h(s)=C\,e^{-\int_s^{s_0}\Sigma_t(s')\,ds'}.
+\]
+
+Cerchiamo ora un integrale particolare dell'equazione non omogenea \eqref{eq:edo-s} nella forma
+\[
+n_i(s)=\tilde{n}(s)\,K(s), \qquad K(s)=e^{-\int_s^{s_0}\Sigma_t(s')\,ds'}.
+\]
+Sostituendo nella \eqref{eq:edo-s} e ricordando che $\frac{d}{ds}K(s)=\Sigma_t(s)\,K(s)$, si ottiene
+\[
+-vK(s)\frac{d}{ds}\tilde{n}(s)=q(s),
+\]
+da cui
+\[
+\frac{d}{ds}\tilde{n}(s)=-\frac{1}{v}q(s)\,K^{-1}(s)=-\frac{1}{v}q(s)\,e^{\int_s^{s_0}\Sigma_t(s')\,ds'},
+\]
+e quindi
+\begin{equation}
+	n_i(s)=\frac{1}{v}\int_s^{s_0}q(s')\,e^{-\int_s^{s'}\Sigma_t(s'')\,ds''}\,ds'.
+	\label{eq:particolare}
+\end{equation}
+
+La soluzione della \eqref{eq:edo-s} è allora
+\[
+n(s)=n_h(s)+n_i(s)=C\,e^{-\int_s^{s_0}\Sigma_t(s')\,ds'}+\frac{1}{v}\int_s^{s_0}q(s')\,e^{-\int_s^{s'}\Sigma_t(s'')\,ds''}\,ds'.
+\]
+Per determinare la costante $C$ imponiamo la condizione al contorno, cioè che per $s=s_0$ la densità $n(s_0)$ sia nota: segue immediatamente $C=n(s_0)$. Ripristinando tutte le dipendenze,
+\[
+\begin{aligned}
+	n(\boldsymbol{r}-s\boldsymbol{\Omega},v\boldsymbol{\Omega})&=n(\boldsymbol{r}-s_0\boldsymbol{\Omega},v\boldsymbol{\Omega})\,e^{-\int_s^{s_0}\Sigma_t(\boldsymbol{r}-s'\boldsymbol{\Omega},v)\,ds'}\\
+	&\quad+\int_s^{s_0}e^{-\int_s^{s'}\Sigma_t(\boldsymbol{r}-s''\boldsymbol{\Omega},v)\,ds''}\,\frac{1}{v}q(\boldsymbol{r}-s'\boldsymbol{\Omega},v\boldsymbol{\Omega})\,ds'.
+\end{aligned}
+\]
+Infine, ponendo $s=0$ si ottiene la \underline{forma integrale dell'equazione di trasporto}:
+\begin{equation}
+	\begin{aligned}
+		n(\boldsymbol{r},v\boldsymbol{\Omega})&=n(\boldsymbol{r}-s_0\boldsymbol{\Omega},v\boldsymbol{\Omega})\,e^{-\int_0^{s_0}\Sigma_t(\boldsymbol{r}-s'\boldsymbol{\Omega},v)\,ds'}\\
+		&\quad+\int_0^{s_0}e^{-\int_0^{s'}\Sigma_t(\boldsymbol{r}-s''\boldsymbol{\Omega},v)\,ds''}\,\frac{1}{v}q(\boldsymbol{r}-s'\boldsymbol{\Omega},v\boldsymbol{\Omega})\,ds'.
+	\end{aligned}
+	\label{eq:forma-integrale}
+\end{equation}
+
+La densità angolare è data da due contributi: il primo è dovuto ai neutroni che dal punto di frontiera $\boldsymbol{r}-s_0\boldsymbol{\Omega}$, muovendosi con velocità $v$ lungo la direzione $\boldsymbol{\Omega}$, possono raggiungere la posizione $\boldsymbol{r}$ senza aver subito collisioni; il secondo è dovuto ai neutroni che in un punto qualsiasi $\boldsymbol{r}-s'\boldsymbol{\Omega}$ (con $s'\in[0,s_0]$) vengono emessi con la velocità $v$ e nella direzione corretta $\boldsymbol{\Omega}$ e raggiungono il punto $\boldsymbol{r}$ senza collisioni.
+
+\subsection{Corpo isolato: l'equazione di Peierls}
+Per un corpo isolato deve valere
+\[
+n(\boldsymbol{r},v\boldsymbol{\Omega})=0 \quad \forall\,\boldsymbol{\Omega}:\boldsymbol{\Omega}\cdot\boldsymbol{u}_e<0, \quad \forall\,\boldsymbol{r}\in\partial V,
+\]
+dove $\boldsymbol{u}_e$ è la normale esterna alla superficie. Considerando la \eqref{eq:forma-integrale}, questa condizione richiede che il primo termine si annulli. Infatti, per ogni punto $\boldsymbol{r}$ interno a $V$, ogni direzione $\boldsymbol{\Omega}$ rappresenta nel punto $\boldsymbol{r}-s_0\boldsymbol{\Omega}$ una direzione entrante, e quindi
+\[
+n(\boldsymbol{r}-s_0\boldsymbol{\Omega},v\boldsymbol{\Omega})=0.
+\]
+Per il corpo isolato la \eqref{eq:forma-integrale} si riduce allora a
+\begin{equation}
+	n(\boldsymbol{r},v\boldsymbol{\Omega})=\int_0^{s_0(\boldsymbol{r},\boldsymbol{\Omega})}e^{-\int_0^{s'}\Sigma_t(\boldsymbol{r}-s''\boldsymbol{\Omega},v)\,ds''}\,\frac{1}{v}q(\boldsymbol{r}-s'\boldsymbol{\Omega},v\boldsymbol{\Omega})\,ds'.
+	\label{eq:corpo-isolato}
+\end{equation}
+
+Facciamo ora le seguenti ipotesi: scattering isotropo, $\Sigma_s(\boldsymbol{r},v'\boldsymbol{\Omega}'\to v\boldsymbol{\Omega})=\frac{1}{4\pi}\Sigma_s(\boldsymbol{r},v'\to v)$, e sorgenti indipendenti isotrope, $S(\boldsymbol{r},v\boldsymbol{\Omega})=\frac{1}{4\pi}S(\boldsymbol{r},v)$. Ne consegue che la densità di emissione è ora indipendente da $\boldsymbol{\Omega}$, cioè $q(\boldsymbol{r},v\boldsymbol{\Omega})\equiv q(\boldsymbol{r},v)$.
+
+Integrando la \eqref{eq:corpo-isolato} su tutto l'angolo solido si ottiene
+\[
+\rho(\boldsymbol{r},v)=\int_{4\pi}d\Omega\int_0^{s_0(\boldsymbol{r},\boldsymbol{\Omega})}e^{-\int_0^{s'}\Sigma_t(\boldsymbol{r}-s''\boldsymbol{\Omega},v)\,ds''}\,\frac{1}{v}q(\boldsymbol{r}-s'\boldsymbol{\Omega},v)\,ds'.
+\]
+
+\begin{multicols}{2}
+	Poniamo ora
+	\[
+	\boldsymbol{r}'=\boldsymbol{r}-s'\boldsymbol{\Omega}, \qquad s'=|\boldsymbol{r}-\boldsymbol{r}'|, \qquad dV'=s'^2\,d\Omega\,ds',
+	\]
+	da cui
+	\[
+	\boldsymbol{\Omega}=\frac{\boldsymbol{r}-\boldsymbol{r}'}{s'}=\frac{\boldsymbol{r}-\boldsymbol{r}'}{|\boldsymbol{r}-\boldsymbol{r}'|}, \qquad d\Omega\,ds'=\frac{dV'}{s'^2}=\frac{dV'}{|\boldsymbol{r}-\boldsymbol{r}'|^2}.
+	\]
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=5cm]{img/55-3.png}
+		\label{553}
+	\end{figure}
+\end{multicols}
+
+Introduciamo il \textbf{percorso ottico}:
+\begin{equation}
+	\tau(\boldsymbol{r},\boldsymbol{r}',v)=\int_0^{s'}\Sigma_t(\boldsymbol{r}-s''\boldsymbol{\Omega},v)\,ds'',
+	\label{eq:percorso-ottico}
+\end{equation}
+che rappresenta il numero di cammini medi liberi totali contenuti nell'intervallo di integrazione. Nel caso di un volume omogeneo $V$, il percorso ottico si riduce a
+\[
+\tau(\boldsymbol{r},\boldsymbol{r}',v)=\Sigma_t(v)\,s'=\Sigma_t(v)\,|\boldsymbol{r}-\boldsymbol{r}'|=\frac{|\boldsymbol{r}-\boldsymbol{r}'|}{l_t(v)}.
+\]
+Il termine $e^{-\tau(\boldsymbol{r},\boldsymbol{r}',v)}$ è la probabilità che un neutrone con velocità $v$ percorra, senza collidere, la distanza fra il punto $\boldsymbol{r}'$ e il punto $\boldsymbol{r}$.
+
+Con queste definizioni, l'equazione per $\rho$ diventa
+\[
+\rho(\boldsymbol{r},v)=\int_V e^{-\tau(\boldsymbol{r},\boldsymbol{r}',v)}\,\frac{1}{v}\,q(\boldsymbol{r}',v)\,\frac{dV'}{|\boldsymbol{r}-\boldsymbol{r}'|^2}.
+\]
+
+Introducendo in questa equazione la forma della densità di emissione data dalla \eqref{eq:emissione} nelle ipotesi di scattering isotropo e sorgente isotropa,
+\[
+q(\boldsymbol{r}',v)=\int_0^{\infty}v'\,\frac{1}{4\pi}\Sigma_s(\boldsymbol{r}',v'\to v)\,\rho(\boldsymbol{r}',v')\,dv'+\frac{1}{4\pi}S(\boldsymbol{r}',v),
+\]
+si ottiene
+\[
+\rho(\boldsymbol{r},v)=\int_V\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',v)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\left[\int_0^{\infty}\frac{v'}{v}\Sigma_s(\boldsymbol{r}',v'\to v)\,\rho(\boldsymbol{r}',v')\,dv'+\frac{1}{v}S(\boldsymbol{r}',v)\right]dV'.
+\]
+
+
+
+Moltiplicando entrambi i membri per $v$ e ricordando che $\phi(\boldsymbol{r},v)=v\rho(\boldsymbol{r},v)$, segue l'equazione di \underline{Peierls}:
+\begin{equation}
+	\phi(\boldsymbol{r},v)=\int_V\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',v)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\left[\int_0^{\infty}\Sigma_s(\boldsymbol{r}',v'\to v)\,\phi(\boldsymbol{r}',v')\,dv'+S(\boldsymbol{r}',v)\right]dV',
+	\label{eq:peierls}
+\end{equation}
+che nel caso monocinetico si riduce a
+\begin{equation}
+	\phi(\boldsymbol{r})=\int_V\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}')}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\left[\Sigma_s(\boldsymbol{r}')\,\phi(\boldsymbol{r}')+S(\boldsymbol{r}')\right]dV'.
+	\label{eq:peierls-monocinetica}
+\end{equation}
+
+Osserviamo che la \eqref{eq:peierls-monocinetica} comporta un integrale di volume sul dominio $V$ (e sulla velocità, se non monocinetico); il flusso neutronico nel punto $\boldsymbol{r}$ è dovuto ai contributi della densità di emissione degli elementi di volume $dV'$ intorno a $\boldsymbol{r}'$; l'intensità della densità di emissione è pesata dalla probabilità di viaggiare senza collisioni da $\boldsymbol{r}'$ a $\boldsymbol{r}$, data dal percorso ottico \eqref{eq:percorso-ottico}, e dall'attenuazione geometrica, cioè dal fattore $1/(4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2)$.
+
+\subsection{Il metodo delle probabilità di collisione}
+\begin{multicols}{2}
+	Un possibile approccio per la soluzione numerica dell'equazione integrale di trasporto si ottiene dividendo il dominio di integrazione $V$ in un numero adeguato $N$ di volumi di controllo omogenei, all'interno dei quali si assume che il flusso neutronico e le sorgenti siano uniformi. In altre parole, in ciascun volume di controllo il flusso neutronico è posto uguale al suo valore medio effettivo:
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=4.5cm]{img/55-4.png}
+		\label{554}
+	\end{figure}
+\end{multicols}
+\begin{equation}
+	\phi_i=\frac{1}{V_i}\int_{V_i}\phi(\boldsymbol{r})\,dV, \qquad \boldsymbol{r}\in V_i \quad (i=1,\dots,N).
+	\label{eq:flusso-medio}
+\end{equation}
+
+Consideriamo dapprima il corpo isolato. Sostituendo nella \eqref{eq:flusso-medio} il flusso $\phi(\boldsymbol{r})$ con la forma data dalla \eqref{eq:peierls-monocinetica} (neutroni monocinetici),
+\[
+\phi_i=\frac{1}{V_i}\int_{V_i}\left[\int_V\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}')}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\left[\Sigma_s(\boldsymbol{r}')\phi(\boldsymbol{r}')+S(\boldsymbol{r}')\right]dV'\right]dV.
+\]
+Considerando che il volume $V$ è stato diviso in $N$ volumi di controllo, l'integrale su $V$ può essere sostituito da una sommatoria sugli $N$ volumi di controllo:
+\begin{equation}
+	\phi_i=\sum_{j=1}^{N}\left[\frac{1}{V_i}\int_{V_i}dV\int_{V_j}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}')}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\,dV'\right](\Sigma_{sj}\phi_j+S_j), \qquad (i,j=1,\dots,N).
+	\label{eq:sistema-pre-A}
+\end{equation}
+
+Definiamo i coefficienti
+\begin{equation}
+	A_{ij}=\frac{1}{V_i}\int_{V_i}dV\int_{V_j}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}')}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\,dV', \qquad (i,j=1,\dots,N).
+	\label{eq:Aij}
+\end{equation}
+Le \eqref{eq:sistema-pre-A} assumono allora la forma
+\begin{equation}
+	\phi_i=\sum_{j=1}^{N}A_{ij}(\Sigma_{sj}\phi_j+S_j)=\sum_{j=1}^{N}A_{ij}\Sigma_{sj}\phi_j+q_i, \qquad (i=1,\dots,N),
+	\label{eq:sistema-A}
+\end{equation}
+con $q_i=\sum_{j=1}^{N}A_{ij}S_j$. Le \eqref{eq:sistema-A} sono un sistema di equazioni lineari nelle $N$ incognite $\phi_i$, e come tale può essere risolto con una qualsiasi delle classiche tecniche numeriche.
+
+Riguardo ai coefficienti $A_{ij}$, è interessante osservare che essi sono legati alla probabilità di prima collisione $P^{(0)}_{j\to i}$. Per definizione, nell'ipotesi di flusso e sorgenti uniformi,
+\[
+P^{(0)}_{j\to i}=\frac{\text{neutroni prodotti in } j \text{ che collidono in } i}{\text{neutroni prodotti in } j}=\frac{V_i\Sigma_{ti}\phi_{j\to i}}{V_j[\Sigma_{sj}\phi_j+S_j]},
+\]
+dove $\phi_{j\to i}$ è data dalla \eqref{eq:sistema-pre-A} con la sommatoria sostituita dal solo contributo del volume di controllo $j$-esimo. Sviluppando si ottiene
+\[
+P^{(0)}_{j\to i}=\frac{1}{V_j}\Sigma_{ti}\int_{V_i}dV\int_{V_j}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}')}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\,dV'.
+\]
+Confrontando con la definizione dei coefficienti $A_{ij}$ data dalla \eqref{eq:Aij}, segue
+\begin{equation}
+	A_{ij}=\frac{V_j}{V_i\Sigma_{ti}}\,P^{(0)}_{j\to i},
+	\label{eq:A-P}
+\end{equation}
+una relazione che permette di riscrivere il sistema \eqref{eq:sistema-A} come
+\[
+\phi_i=\sum_{j=1}^{N}\frac{V_j}{V_i\Sigma_{ti}}P^{(0)}_{j\to i}\left[\Sigma_{sj}\phi_j+S_j\right],
+\]
+ovvero
+\begin{equation}
+	V_i\Sigma_{ti}\phi_i=\sum_{j=1}^{N}V_j\,P^{(0)}_{j\to i}\left[\Sigma_{sj}\phi_j+S_j\right], \qquad (i=1,\dots,N).
+	\label{eq:sistema-P}
+\end{equation}
+La soluzione del problema del corpo isolato richiede dunque soltanto la conoscenza delle probabilità di prima collisione $P^{(0)}_{j\to i}$ ($i,j=1,\dots,N$).
+
+Consideriamo ora il caso della cella di combustibile. La forma integrale dell'equazione di trasporto è stata spesso usata per eseguire calcoli di cella volti a determinare il flusso neutronico dettagliato in energia, necessario per definire correttamente le costanti di gruppo. Il dominio di calcolo però ora non è isolato e sulla superficie esterna della cella deve essere definita una condizione al contorno riflessiva appropriata. Se la cella di combustibile è ridotta, tramite l'approssimazione di Wigner-Seitz, a un dominio cilindrico, la condizione al contorno corretta è la riflessione diffusa (o “bianca”) anziché quella speculare: infatti, nel caso della cella di Wigner-Seitz, la riflessione speculare dei neutroni che urtano la superficie con un angolo di incidenza elevato ridurrebbe la loro probabilità di raggiungere la barretta di combustibile, permettendo così una sovrastima del flusso neutronico periferico.
+
+\begin{multicols}{2}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[height=4cm]{img/55-5.png}
+		\label{555}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[height=3cm]{img/55-6.png}
+		\label{556}
+	\end{figure}
+	
+\end{multicols}
+
+
+Come visto, nel caso di corpo isolato il problema si riduce alla soluzione del sistema di equazioni lineari dato dalla \eqref{eq:sistema-P}, qui riportata nell'approssimazione multigruppo:
+\begin{equation}
+	V_i\Sigma_{ti,g}\phi_{i,g}=\sum_{j=1}^{N}V_j\,P^{(0)}_{j\to i,g}\left[\sum_{g'\neq g}\Sigma_{sj,g'\to g}\phi_{j,g'}+S_{j,g}\right],
+	\label{eq:multigruppo}
+\end{equation}
+per $i=1,\dots,N$ e $g=1,\dots,G$.
+
+Queste equazioni possono essere facilmente adattate al caso di una cella di combustibile con condizione al contorno di riflessione diffusa. A questo scopo introduciamo la probabilità $P^{(0)}_{j\to S,g}$ che un neutrone del gruppo $g$ raggiunga la superficie $S$ durante il suo volo:
+\begin{equation}
+	P^{(0)}_{j\to S,g}=1-\sum_{i=1}^{N}P^{(0)}_{j\to i,g},
+	\label{eq:PjS}
+\end{equation}
+infatti, se non cade in nessuno degli $N$ volumi di controllo, deve aver raggiunto la superficie.
+
+Definiamo inoltre la probabilità che un neutrone riflesso dalla superficie cada nei volumi di controllo $i$:
+\begin{equation}
+	P^{(0)}_{S\to i,g}=\frac{4V_i\Sigma_{ti,g}}{S}\,P^{(0)}_{i\to S,g},
+	\label{eq:PSi}
+\end{equation}
+e quella che raggiunga di nuovo la superficie:
+\begin{equation}
+	P^{(0)}_{S\to S,g}=1-\sum_{i=1}^{N}P^{(0)}_{S\to i,g}.
+	\label{eq:PSS}
+\end{equation}
+Infine, la probabilità che un neutrone emesso dal volume di controllo $j$ cada nel volume di controllo $i$, tenendo conto delle possibili riflessioni sulla superficie, è data dalla serie
+\begin{equation}
+	\tilde{P}^{(0)}_{j\to i,g}=P^{(0)}_{j\to i,g}+P^{(0)}_{j\to S,g}P^{(0)}_{S\to i,g}+P^{(0)}_{j\to S,g}P^{(0)}_{S\to S,g}P^{(0)}_{S\to i,g}+P^{(0)}_{j\to S,g}\left(P^{(0)}_{S\to S,g}\right)^2P^{(0)}_{S\to i,g}+\dots
+	\label{eq:serie-riflessioni}
+\end{equation}
+ovvero, raccogliendo i termini
+\begin{equation}
+	\tilde{P}^{(0)}_{j\to i,g}=P^{(0)}_{j\to i,g}+P^{(0)}_{j\to S,g}P^{(0)}_{S\to i,g}\left[1+P^{(0)}_{S\to S,g}+\left(P^{(0)}_{S\to S,g}\right)^2+\left(P^{(0)}_{S\to S,g}\right)^3+\dots\right].
+	\label{eq:serie-sommata}
+\end{equation}
+La somma della serie fra parentesi quadre, essendo $P^{(0)}_{S\to S,g}<1$, è finita e vale $1/(1-P^{(0)}_{S\to S,g})$. La \eqref{eq:serie-sommata} si riduce allora a
+\begin{equation}
+	\tilde{P}^{(0)}_{j\to i,g}=P^{(0)}_{j\to i,g}+\frac{P^{(0)}_{j\to S,g}\,P^{(0)}_{S\to i,g}}{1-P^{(0)}_{S\to S,g}}.
+	\label{eq:P-tilde}
+\end{equation}
+
+Il problema è allora ricondotto di nuovo alla forma della \eqref{eq:multigruppo}, dove alle probabilità $P^{(0)}_{j\to i,g}$ si sostituiscono ora le $\tilde{P}^{(0)}_{j\to i,g}$ delle \eqref{eq:PjS}--\eqref{eq:P-tilde}. Il calcolo delle probabilità di collisione non è un compito facile: si rimanda al testo di Stamm'ler e Abbate citato in bibliografia.\footnote{Stamm'ler e Abbate, \emph{Methods of Steady State Reactor Physics in Nuclear Design}, pag. 117 e seguenti.}
+
 	

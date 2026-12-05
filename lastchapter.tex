@@ -1,0 +1,698 @@
+\chapter{L'equazione integrale di trasporto per problemi 1D e 2D}
+In questo capitolo applichiamo l'equazione integrale di trasporto a problemi a dimensionalità ridotta: la geometria piano-parallela (1D) e la simmetria cilindrica (2D). Mostreremo che, benché il problema abbia dimensionalità ridotta, i neutroni si muovono comunque in uno spazio 3D, e che l'integrazione sul volume si riduce a integrali che coinvolgono le funzioni speciali dell'integrale esponenziale $E_1$ (caso 1D) e di Bickley-Naylor $Ki_1$ (caso 2D). Il capitolo è organizzato in otto parti: nella prima trattiamo la geometria piano-parallela, nella seconda la simmetria cilindrica, nella terza l'approssimazione asintotica spaziale delle armoniche sferiche (approssimazioni $P_N$ e $B_N$), nella quarta l'approssimazione a doppia $P_N$ ($DP_N$), nella quinta il metodo degli ordinati discreti $S_N$ in geometria piana e sferica, nella sesta il metodo $S_N$ in coordinate cartesiane 3D, nella settima il metodo delle caratteristiche, nell'ottava un breve riepilogo.
+
+\section{Geometria piano-parallela (1D)}
+Consideriamo una lastra di spessore $a$ lungo l'asse $x$, illimitata lungo $y$ e $z$. Nell'ipotesi di scattering isotropo e sorgente isotropa, l'equazione integrale di trasporto
+\begin{equation}
+	\phi(\boldsymbol{r},E)=\int_V\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\left[\int_0^{\infty}\Sigma_{s0}(\boldsymbol{r}',E'\to E)\,\phi(\boldsymbol{r}',E')\,dE'+S_0(\boldsymbol{r}',E)\right]dV
+	\label{eq:peierls-energia}
+\end{equation}
+assume la forma piano-parallela
+\begin{equation}
+	\phi(x,E)=\int_V\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\left[\int_0^{\infty}\Sigma_{s0}(x',E'\to E)\,\phi(x',E')\,dE'+S_0(x',E)\right]dV.
+	\label{eq:piastrina}
+\end{equation}
+Anche se il problema è piano-parallelo, i neutroni si muovono comunque in uno spazio 3D, e la probabilità di andare dal punto $\boldsymbol{r}'$ al punto $\boldsymbol{r}$ dipende dalla distanza effettiva $|\boldsymbol{r}-\boldsymbol{r}'|$.
+
+La eq.\ref{eq:piastrina} può essere scritta in modo equivalente come
+\begin{equation}
+	\begin{aligned}
+		\phi(x,E)&=\int_0^a\left[\int_0^{\infty}\Sigma_{s0}(x',E'\to E)\,\phi(x',E')\,dE'+S_0(x',E)\right]dx'\\
+		&\quad\cdot\int_{-\infty}^{\infty}dy'\int_{-\infty}^{\infty}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\,dz'.
+	\end{aligned}
+	\label{eq:scomposizione}
+\end{equation}
+
+Per eseguire i due integrali in $y'$ e $z'$ conviene introdurre un cambio di variabili, passando sul piano $y'z'$ a un sistema di coordinate polari $p$-$\varphi$. Si ha allora
+\begin{equation}
+	\int_{-\infty}^{\infty}dy'\int_{-\infty}^{\infty}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\,dz'
+	=\int_0^{2\pi}d\varphi\int_0^{\infty}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi[(x-x')^2+p^2]}\,p\,dp,
+	\label{eq:polari}
+\end{equation}
+essendo
+\[
+|\boldsymbol{r}-\boldsymbol{r}'|=\left[(x-x')^2+y'^2+z'^2\right]^{1/2}=\left[(x-x')^2+p^2\right]^{1/2}.
+\]
+Inoltre, detta $\theta$ l'inclinazione della traiettoria del neutrone rispetto all'asse $x$, vale
+\[
+|x-x'|=|\boldsymbol{r}-\boldsymbol{r}'|\cdot|\cos\theta|,
+\]
+per cui definiamo la nuova variabile
+\begin{equation}
+	t=\frac{1}{|\cos\theta|}=\frac{|\boldsymbol{r}-\boldsymbol{r}'|}{|x-x'|}=\frac{\left[(x-x')^2+p^2\right]^{1/2}}{|x-x'|}, \qquad (1\leqslant t<\infty).
+	\label{eq:var-t}
+\end{equation}
+
+Differenziando la \eqref{eq:var-t} ($x$ e $x'$ sono fissati) si ottiene
+\[
+dt=\frac{1}{|x-x'|}\frac{p\,dp}{\left[(x-x')^2+p^2\right]^{1/2}},
+\]
+e quindi
+\[
+\frac{dt}{t}=\frac{p\,dp}{(x-x')^2+p^2}.
+\]
+Il membro destro della \eqref{eq:polari} può allora essere scritto come
+\begin{equation}
+	\int_0^{2\pi}d\varphi\int_0^{\infty}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi[(x-x')^2+p^2]}\,p\,dp
+	=\frac{1}{2}\int_1^{\infty}e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}\,\frac{dt}{t}
+	=\frac{1}{2}\int_1^{\infty}e^{-\tau(x,x',E)\,t}\,\frac{dt}{t}.
+	\label{eq:integrale-t}
+\end{equation}
+L'ultimo passaggio è stato possibile perché
+\begin{equation}
+	\tau(\boldsymbol{r},\boldsymbol{r}',E)=\frac{\tau(x,x',E)}{|\cos\theta|}=\tau(x,x',E)\,t,
+	\label{eq:tau-proiettato}
+\end{equation}
+infatti, se la traiettoria del neutrone è inclinata di un angolo $\theta$, il percorso ottico proiettato sull'asse $x$ è ridotto di un fattore $|\cos\theta|$ rispetto al percorso ottico effettivo.
+
+Considerando la \eqref{eq:integrale-t} e la definizione della funzione integrale esponenziale
+\begin{equation}
+	E_n(z)=\int_1^{\infty}e^{-zt}\,\frac{dt}{t^n},
+	\label{eq:En-def}
+\end{equation}
+la \eqref{eq:scomposizione} assume infine la forma
+\begin{equation}
+	\phi(x,E)=\frac{1}{2}\int_0^a E_1\left[\tau(x,x',E)\right]\left[\int_0^{\infty}\Sigma_{s0}(x',E'\to E)\,\phi(x',E')\,dE'+S_0(x',E)\right]dx'.
+	\label{eq:eq-1D}
+\end{equation}
+
+Nel caso monocinetico e per una lastra omogenea, la \eqref{eq:eq-1D} si semplifica in
+\begin{equation}
+	\phi(x)=\frac{1}{2}\int_0^a E_1\left[\Sigma_t\,|x-x'|\right]\left[\Sigma_{s0}\,\phi(x')+S_0(x')\right]dx',
+	\label{eq:eq-1D-mono}
+\end{equation}
+essendo
+\[
+\tau(x,x')=\Sigma_t\,|x-x'|.
+\]
+
+\section{Simmetria cilindrica (2D)}
+Consideriamo un cilindro generalizzato infinito (non necessariamente a sezione circolare), la cui intersezione con il piano $xy$ ha area $A_0$. Anche in questo caso assumiamo scattering isotropo e sorgente isotropa. L'equazione integrale di trasporto \eqref{eq:peierls-energia} diventa ora
+\begin{equation}
+	\begin{aligned}
+		\phi(x,y,E)&=\int_{A_0}\left[\int_0^{\infty}\Sigma_{s0}(x',y',E'\to E)\,\phi(x',y',E')\,dE'+S_0(x',y',E)\right]dx'\,dy'\\
+		&\quad\cdot\int_{-\infty}^{\infty}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\,dz'.
+	\end{aligned}
+	\label{eq:eq-2D-pre}
+\end{equation}
+Anche in questo caso un opportuno cambio di variabili permette di esprimere la quantità $|\boldsymbol{r}-\boldsymbol{r}'|$ in una forma che aiuta a calcolare l'integrazione in $z'$.
+
+\begin{multicols}{2}
+	Indicando con $\boldsymbol{r}_0=(x,y,0)$ il punto sul piano $xy$ e ponendo
+	\[
+	R_0=\left[(x-x')^2+(y-y')^2\right]^{1/2},
+	\]
+	si ha
+	\[
+	R(R_0,z')=\left(R_0^2+z'^2\right)^{1/2}=\frac{R_0}{|\cos\theta|}.
+	\]
+	Da cui segue
+	\[
+	z'^2=\frac{R_0^2}{\cos^2\theta}-R_0^2=R_0^2\,\tan^2\theta,
+	\]
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=5cm]{img/61.png}
+		\label{cilindro}
+	\end{figure}
+\end{multicols}
+
+cioè
+\[
+z'=R_0\tan\theta \quad\Longrightarrow\quad dz'=\frac{R_0}{\cos^2\theta}\,d\theta.
+\]
+
+In particolare, per un cilindro omogeneo l'integrale in $z'$ nella \eqref{eq:eq-2D-pre} vale
+\begin{equation}
+	\begin{aligned}
+		\int_{-\infty}^{\infty}\frac{e^{-\tau(\boldsymbol{r},\boldsymbol{r}',E)}}{4\pi|\boldsymbol{r}-\boldsymbol{r}'|^2}\,dz'
+		&=\int_{-\infty}^{\infty}\frac{e^{-\Sigma_t(E)\,R(R_0,z')}}{4\pi R^2(R_0,z')}\,dz'\\
+		&=\int_{-\pi/2}^{\pi/2}\frac{e^{-\frac{\Sigma_t(E)R_0}{|\cos\theta|}}}{4\pi\left(\frac{R_0}{|\cos\theta|}\right)^2}\frac{R_0}{\cos^2\theta}\,d\theta\\
+		&=\frac{1}{4\pi R_0}\int_{-\pi/2}^{\pi/2}e^{-\frac{\Sigma_t(E)R_0}{|\cos\theta|}}\,d\theta
+		=\frac{1}{2\pi R_0}\int_0^{\pi/2}e^{-\frac{\Sigma_t(E)R_0}{\cos\theta}}\,d\theta\\
+		&=\frac{1}{2\pi R_0}\,Ki_1\left(\Sigma_t(E)\,R_0\right),
+	\end{aligned}
+	\label{eq:Ki1-risultato}
+\end{equation}
+dove si è usata la funzione di Bickley-Naylor $Ki_1$.
+
+Le funzioni di Bickley-Naylor sono definite come
+\begin{equation}
+	Ki_n(x)=\int_0^{\pi/2}e^{-\frac{x}{\cos\theta}}\,(\cos\theta)^{n-1}\,d\theta
+	=\int_1^{\infty}\frac{e^{-xt}}{t^n\sqrt{t^2-1}}\,dt, \qquad (n=1,2,\dots).
+	\label{eq:Kin-def}
+\end{equation}
+
+Usando la \eqref{eq:Ki1-risultato}, la \eqref{eq:eq-2D-pre} per un cilindro omogeneo diventa
+\begin{equation}
+	\phi(\boldsymbol{r}_0,E)=\int_{A_0}\frac{Ki_1\left(\Sigma_t(E)\,|\boldsymbol{r}_0-\boldsymbol{r}_0'|\right)}{2\pi|\boldsymbol{r}_0-\boldsymbol{r}_0'|}\left[\int_0^{\infty}\Sigma_{s0}(E'\to E)\,\phi(\boldsymbol{r}_0',E')\,dE'+S_0(\boldsymbol{r}_0',E)\right]dA_0',
+	\label{eq:eq-2D-omo}
+\end{equation}
+mentre, in caso di non omogeneità,
+\begin{equation}
+	\phi(\boldsymbol{r}_0,E)=\int_{A_0}\frac{Ki_1\left(\tau(\boldsymbol{r}_0,\boldsymbol{r}_0',E)\right)}{2\pi|\boldsymbol{r}_0-\boldsymbol{r}_0'|}\left[\int_0^{\infty}\Sigma_{s0}(\boldsymbol{r}_0',E'\to E)\,\phi(\boldsymbol{r}_0',E')\,dE'+S_0(\boldsymbol{r}_0',E)\right]dA_0'.
+	\label{eq:eq-2D-gen}
+\end{equation}
+
+\section{Approssimazione asintotica spaziale}
+Per produrre un insieme adeguato di costanti di gruppo neutroniche (cioè le sezioni d'urto multigruppo) è necessario determinare un flusso neutronico dettagliato in energia. Nelle regioni omogenee è possibile evitare la discretizzazione spaziale facendo ipotesi sulla dipendenza spaziale del flusso: in regioni non moltiplicanti si può usare una forma esponenziale del flusso come buona approssimazione della distribuzione effettiva, mentre nelle regioni che contengono una sorgente di fissione si può usare una forma sinusoidale. In quest'ultimo caso, per comodità matematica, si usa spesso una forma esponenziale immaginaria del flusso neutronico: al termine del calcolo, se il flusso risulta a valori complessi, si conserva solo la parte reale scartando quella immaginaria.
+
+Consideriamo l'equazione di trasporto neutronica energi-dipendente per un problema piano-parallelo in condizioni stazionarie e con scattering generale:
+\begin{equation}
+	\mu\frac{\partial}{\partial x}\phi(x,E,\mu)+\Sigma_t(x,E)\,\phi(x,E,\mu)=\int_{4\pi}\int_0^{\infty}\Sigma_s(x,E'\to E,\mu_0)\,\phi(x,E',\mu')\,dE'\,d\Omega'+S(x,E,\mu),
+	\label{eq:trasporto-energia}
+\end{equation}
+dove $\mu=\Omega_x=\boldsymbol{\Omega}\cdot\boldsymbol{i}$ e $\mu_0=\boldsymbol{\Omega}\cdot\boldsymbol{\Omega}'$ è il coseno dell'angolo di scattering. Sviluppando la sezione d'urto di scattering in polinomi di Legendre,
+\[
+\Sigma_s(x,E'\to E,\mu_0)=\sum_{k=0}^{\infty}\frac{2k+1}{4\pi}\Sigma_{sk}(x,E'\to E)\,P_k(\mu_0),
+\]
+ed espandendo il flusso in polinomi di Legendre con sorgente isotropa,
+\[
+\phi(x,E,\mu)=\sum_{n=0}^{\infty}\frac{2n+1}{4\pi}\phi_n(x,E)\,P_n(\mu), \qquad S(x,E,\mu)=\frac{S(x,E)}{4\pi},
+\]
+dopo aver usato il teorema di addizione dei polinomi di Legendre,
+\[
+P_k(\mu_0)=P_k(\mu)P_k(\mu')+2\sum_{l=1}^{k}\frac{(k-l)!}{(k+l)!}P_k^l(\mu)P_k^l(\mu')\cos[l(\varphi-\varphi')],
+\]
+(l'integrazione in $d\varphi'$ annulla la sommatoria contenente il coseno) e l'ortogonalità dei polinomi di Legendre, moltiplicando per $P_m(\mu)$ e integrando in $d\mu$ fra $-1$ e $1$ si ottiene il sistema generale delle armoniche sferiche:
+\begin{equation}
+	\frac{n}{2n+1}\frac{\partial}{\partial x}\phi_{n-1}(x,E)+\frac{n+1}{2n+1}\frac{\partial}{\partial x}\phi_{n+1}(x,E)+\Sigma_t(x,E)\,\phi_n(x,E)
+	=\int_0^{\infty}\Sigma_{sn}(x,E'\to E)\,\phi_n(x,E')\,dE'+S(x,E)\,\delta_{0n}, \qquad (n=0,\dots,\infty).
+	\label{eq:PN-generale}
+\end{equation}
+
+Assumiamo ora una forma spaziale specifica per il flusso angolare. Poiché ci si attende una forma sinusoidale o esponenziale del flusso rispettivamente nei mezzi moltiplicanti o non moltiplicanti, una scelta opportuna è un'esponenziale immaginaria. Assumiamo allora per flusso e sorgente la dipendenza spaziale
+\begin{equation}
+	\phi_n(x,E)=\varphi_n(E)\,e^{-\mathrm{i}Bx}; \qquad S(x,E)=S(E)\,e^{-\mathrm{i}Bx}.
+	\label{eq:forma-asintotica}
+\end{equation}
+Sostituendo la \eqref{eq:forma-asintotica} nella \eqref{eq:PN-generale} e assumendo una regione omogenea si ottiene il sistema delle equazioni delle armoniche sferiche nell'approssimazione asintotica spaziale:
+\begin{equation}
+	-\mathrm{i}B\frac{n}{2n+1}\varphi_{n-1}(E)-\mathrm{i}B\frac{n+1}{2n+1}\varphi_{n+1}(E)+\Sigma_t(E)\,\varphi_n(E)
+	=\int_0^{\infty}\Sigma_{sn}(E'\to E)\,\varphi_n(E')\,dE'+S(E)\,\delta_{0n}, \qquad (n=0,\dots,\infty).
+	\label{eq:PN-asintotico}
+\end{equation}
+Secondo la \eqref{eq:forma-asintotica}, $B^2$ corrisponde al buckling geometrico assunto. Le \eqref{eq:PN-asintotico} vengono trattate con un approccio multigruppo che usa un numero molto grande di gruppi energetici, in modo da ottenere una dettagliata dipendenza dall'energia; tramite poi la \eqref{eq:forma-asintotica} e lo sviluppo del flusso si ricava il flusso spazio-angolare-energetico $\phi(x,E,\mu)$.
+
+L'approssimazione $P_0$ consiste in una singola equazione, in cui il termine contenente $\varphi_1(E)$ va scartato:
+\begin{equation}
+	\Sigma_t(E)\,\varphi_0(E)=\int_0^{\infty}\Sigma_{s0}(E'\to E)\,\varphi_0(E')\,dE'+S(E).
+	\label{eq:P0}
+\end{equation}
+Osservazione: per un mezzo infinito e omogeneo, essendo $\Sigma_{s0}(E'\to E)$ coincidente con $\Sigma_s(E'\to E)$ e $\varphi_0(E)$ uguale al flusso scalare, la \eqref{eq:P0}, se limitata al range sopra-termico, coincide con l'equazione di slowing down studiata nel modulo di Fisica dei Reattori.
+
+L'approssimazione $P_1$ è data dalle due equazioni
+\begin{align}
+	\Sigma_t(E)\,\varphi_0(E)-\mathrm{i}B\,\varphi_1(E)&=\int_0^{\infty}\Sigma_{s0}(E'\to E)\,\varphi_0(E')\,dE'+S(E), \label{eq:P1-a}\\
+	\Sigma_t(E)\,\varphi_1(E)-\frac{\mathrm{i}B}{3}\varphi_0(E)&=\int_0^{\infty}\Sigma_{s1}(E'\to E)\,\varphi_1(E')\,dE', \label{eq:P1-b}
+\end{align}
+(dopo aver eliminato il termine contenente $\varphi_2(E)$).
+
+Per l'approssimazione $B_N$ sostituiamo flusso e sorgente con le forme della \eqref{eq:forma-asintotica} nell'equazione di trasporto e raccogliamo:
+\[
+(\Sigma_t(x,E)-\mathrm{i}\mu B)\sum_{n=0}^{\infty}(2n+1)P_n(\mu)\varphi_n(E)=\sum_{n=0}^{\infty}(2n+1)P_n(\mu)\int_0^{\infty}\Sigma_{sn}(x,E'\to E)\,\varphi_n(E')\,dE'+S(E).
+\]
+Moltiplicando per $P_l(\mu)$, integrando in $d\mu$ fra $-1$ e $1$, assumendo regione omogenea e moltiplicando per $\Sigma_t(E)$:
+\begin{equation}
+	\Sigma_t(E)\,\varphi_l(E)=\sum_{n=0}^{\infty}\frac{2n+1}{2}\int_{-1}^{1}\frac{P_n(\mu)P_l(\mu)}{\left(1-\mathrm{i}\mu\frac{B}{\Sigma_t(E)}\right)}d\mu\cdot\int_0^{\infty}\Sigma_{sn}(E'\to E)\,\varphi_n(E')\,dE'+\frac{1}{2}S(E)\int_{-1}^{1}\frac{P_l(\mu)}{\left(1-\mathrm{i}\mu\frac{B}{\Sigma_t(E)}\right)}d\mu.
+	\label{eq:BN-pre}
+\end{equation}
+Posto
+\begin{equation}
+	A_{n,l}(z)=\frac{1}{2}\int_{-1}^{1}\frac{P_n(\mu)P_l(\mu)}{1-\mathrm{i}\mu z}\,d\mu,
+	\label{eq:A-def}
+\end{equation}
+e troncando la somma a destra al valore $N$, si ottengono le equazioni dell'approssimazione $B_N$:
+\begin{equation}
+	\Sigma_t(E)\,\varphi_l(E)=\sum_{n=0}^{N}(2n+1)\,A_{n,l}\!\left(\frac{B}{\Sigma_t(E)}\right)\int_0^{\infty}\Sigma_{sn}(E'\to E)\,\varphi_n(E')\,dE'+S(E)\,A_{0,l}\!\left(\frac{B}{\Sigma_t(E)}\right), \qquad (l=0,\dots,L;\ N\leqslant L).
+	\label{eq:BN}
+\end{equation}
+I coefficienti $A_{n,l}(z)$ godono della proprietà di simmetria $A_{n,l}(z)=A_{l,n}(z)$ e si possono calcolare con la formula di ricorrenza
+\[
+\frac{1}{\mathrm{i}z}(2n+1)A_{n,l}(z)-(n+1)A_{n,l+1}(z)-nA_{n,l-1}(z)=\frac{\delta_{nl}}{\mathrm{i}z},
+\]
+a partire da
+\begin{equation}
+	A_{0,0}(z)=\frac{1}{z}\arctan z \quad\left(\approx 1-\frac{z^2}{3}+\frac{z^4}{5}-\frac{z^6}{7}+\dots \text{ per } z\approx 0\right),
+	\label{eq:A00}
+\end{equation}
+e dalle relazioni $A_{0,1}(z)=A_{1,0}(z)=\frac{1}{\mathrm{i}z}[A_{0,0}(z)-1]$ e $A_{1,1}(z)=\frac{1}{\mathrm{i}z}A_{0,1}(z)$.
+
+L'approssimazione $B_0$ si ottiene ponendo $N=0$ nella \eqref{eq:BN} (ed è equivalente a uno scattering isotropo, $\Sigma_{sn}(E'\to E)=0$ per $n\geqslant 1$): per $l=0$ permette di ottenere “esattamente” $\varphi_0(E)$, senza dover scartare termini di ordine superiore:
+\begin{equation}
+	\Sigma_t(E)\,\varphi_0(E)=A_{0,0}\!\left(\frac{B}{\Sigma_t(E)}\right)\int_0^{\infty}\Sigma_{s0}(E'\to E)\,\varphi_0(E')\,dE'+S(E)\,A_{0,0}\!\left(\frac{B}{\Sigma_t(E)}\right).
+	\label{eq:B0}
+\end{equation}
+I momenti del flusso di ordine superiore, necessari per ricostruire il flusso angolare con l'accuratezza desiderata, si ottengono poi dalla \eqref{eq:BN}.
+
+L'approssimazione $B_1$ si ottiene con $N=1$ (ed è equivalente a uno scattering linearmente anisotropo, $\Sigma_{sn}(E'\to E)=0$ per $n\geqslant 2$):
+\begin{equation}
+	\Sigma_t(E)\,\varphi_l(E)=A_{0,l}\!\left(\frac{B}{\Sigma_t(E)}\right)\int_0^{\infty}\Sigma_{s0}(E'\to E)\,\varphi_0(E')\,dE'+3A_{1,l}\!\left(\frac{B}{\Sigma_t(E)}\right)\int_0^{\infty}\Sigma_{s1}(E'\to E)\,\varphi_1(E')\,dE'+S(E)\,A_{0,l}\!\left(\frac{B}{\Sigma_t(E)}\right),
+	\label{eq:B1}
+\end{equation}
+per $l=0,\dots,L$. Le prime due equazioni ($l=0,1$) formano un sistema lineare nelle due incognite $\varphi_0(E)$ e $\varphi_1(E)$, sufficiente a determinarle. Introducendo $I_{s0}(\varphi_0)=\int_0^{\infty}\Sigma_{s0}(E'\to E)\varphi_0(E')\,dE'$ e $I_{s1}(\varphi_1)=\int_0^{\infty}\Sigma_{s1}(E'\to E)\varphi_1(E')\,dE'$, il sistema si scrive
+\begin{align}
+	\Sigma_t(E)\,\varphi_0(E)&=A_{0,0}\,I_{s0}(\varphi_0)+3A_{1,0}\,I_{s1}(\varphi_1)+S(E)\,A_{0,0}, \label{eq:B1-sistema-a}\\
+	\Sigma_t(E)\,\varphi_1(E)&=A_{0,1}\,I_{s0}(\varphi_0)+3A_{1,1}\,I_{s1}(\varphi_1)+S(E)\,A_{0,1}, \label{eq:B1-sistema-b}
+\end{align}
+(dove è sottintesa la dipendenza dei coefficienti $A_{n,l}$ da $B/\Sigma_t(E)$).
+
+Confrontiamo ora $P_1$ e $B_1$. Dalla \eqref{eq:B1-sistema-b} si ricava $I_{s1}(\varphi_1)$ e, sostituendo nella \eqref{eq:B1-sistema-a}, usando le relazioni $A_{1,0}A_{0,1}/A_{1,1}=A_{0,0}-1$ e $A_{1,0}/A_{1,1}=\mathrm{i}z=\mathrm{i}B/\Sigma_t(E)$, la prima equazione della $B_1$ ridiventa
+\begin{equation}
+	\Sigma_t(E)\,\varphi_0(E)-\mathrm{i}B\,\varphi_1(E)=\int_0^{\infty}\Sigma_{s0}(E'\to E)\,\varphi_0(E')\,dE'+S(E),
+	\label{eq:P1-conf}
+\end{equation}
+cioè la stessa forma della prima equazione $P_1$ (\eqref{eq:P1-a}). Per la seconda equazione, definendo
+\begin{equation}
+	\gamma(z)=\frac{z^2}{3}\,\frac{A_{0,0}}{(1-A_{0,0})},
+	\label{eq:gamma}
+\end{equation}
+si ottiene
+\begin{equation}
+	\gamma(z)\,\Sigma_t(E)\,\varphi_1(E)-\frac{\mathrm{i}B}{3}\varphi_0(E)=\int_0^{\infty}\Sigma_{s1}(E'\to E)\,\varphi_1(E')\,dE'.
+	\label{eq:B1-conf}
+\end{equation}
+In sintesi, l'approssimazione $P_1$ è data dalle \eqref{eq:P1-a} e \eqref{eq:P1-b}, mentre la $B_1$ dalle \eqref{eq:P1-conf} e \eqref{eq:B1-conf}: le due approssimazioni differiscono cioè solo per il coefficiente $\gamma(z)$ che compare nella seconda equazione (e vale $\gamma\approx 1$ per $z\approx 0$, recuperando la $P_1$). Si è trovato che l'approssimazione $B_N$ converge molto più rapidamente della corrispondente $P_N$. Inoltre la $B_N$ gode della proprietà di finalità (decoupling delle equazioni): in $P_N$, dato un ordine $N$ e uno scattering limitato all'ordine $L<N$, le equazioni della \eqref{eq:PN-asintotico} sono completamente accoppiate e vanno risolte simultaneamente; in $B_N$, secondo la \eqref{eq:BN}, per uno scattering di ordine $N$ solo le prime $N$ equazioni sono accoppiate, e il calcolo dei momenti di ordine $l>N$ non altera il valore dei momenti inferiori.
+
+\section{L'approssimazione $DP_N$ (doppia $P_N$, metodo di Yvon)}
+In un problema piano-parallelo il flusso angolare su un'interfaccia piana fra due mezzi diversi è discontinuo attraverso $\mu=0$: dato un punto sull'interfaccia, i neutroni con $\mu>0$ possono provenire solo dal mezzo a sinistra, mentre quelli con $\mu<0$ solo dal mezzo a destra; essendo i due mezzi diversi, sarà diverso anche il flusso angolare proveniente da essi, e tale differenza induce una discontinuità proprio per $\mu=0$. La stessa cosa non vale per un'interfaccia curva, perché non tutti i punti arretrati lungo $\boldsymbol{\Omega}$ appartengono allo stesso mezzo. La discontinuità è manifesta nel caso di un'interfaccia con il vuoto, dove $\phi(\boldsymbol{r},\mu)\neq 0$ se $\mu>0$ e $\phi(\boldsymbol{r},\mu)=0$ se $\mu<0$ per ogni $\boldsymbol{r}\in\partial V$. Come già discusso, il metodo delle armoniche sferiche a ordini relativamente bassi non è adatto a riprodurre variazioni così forti del flusso angolare. Un possibile rimedio, almeno per i problemi piano-paralleli, è dato dall'approssimazione a doppia $P_N$ ($DP_N$), detta anche metodo di Yvon.
+
+Si definiscono due sviluppi diversi del flusso angolare, uno nell'intervallo $-1\leqslant\mu<0$ e uno in $0<\mu\leqslant 1$:
+\begin{equation}
+	\phi(x,\mu)=\sum_{n=0}^{N}(2n+1)\left[\phi_n^+(x)\,P_n^+(2\mu-1)+\phi_n^-(x)\,P_n^-(2\mu+1)\right],
+	\label{eq:DPN-espansione}
+\end{equation}
+con
+\[
+P_n^+(2\mu-1)=\begin{cases}P_n(2\mu-1), & 0\leqslant\mu\leqslant 1\\ 0, & -1\leqslant\mu<0\end{cases}
+\qquad
+P_n^-(2\mu+1)=\begin{cases}P_n(2\mu+1), & -1\leqslant\mu<0\\ 0, & 0\leqslant\mu\leqslant 1\end{cases}
+\]
+(l'argomento di entrambi i polinomi varia allora da $-1$ a $1$).
+
+Per illustrare il metodo consideriamo l'equazione di trasporto stazionaria e monocinetica in geometria piana, con scattering generale e senza sorgente:
+\begin{equation}
+	\mu\frac{\partial}{\partial x}\phi(x,\mu)+\Sigma_t(x)\,\phi(x,\mu)=\sum_{l=0}^{\infty}\frac{2l+1}{4\pi}\int_{4\pi}\Sigma_{sl}(x)\,P_l(\mu_0)\,\phi(x,\mu')\,d\Omega'.
+	\label{eq:DPN-trasporto}
+\end{equation}
+Usando il teorema di addizione dei polinomi di Legendre e integrando in $d\Omega'$, la \eqref{eq:DPN-trasporto} si riduce a
+\begin{equation}
+	\mu\frac{\partial}{\partial x}\phi(x,\mu)+\Sigma_t(x)\,\phi(x,\mu)=\sum_{l=0}^{\infty}\frac{2l+1}{2}\Sigma_{sl}(x)\,P_l(\mu)\int_{-1}^{1}\phi(x,\mu')\,P_l(\mu')\,d\mu'.
+	\label{eq:DPN-ridotta}
+\end{equation}
+
+Inseriamo ora lo sviluppo \eqref{eq:DPN-espansione} nella \eqref{eq:DPN-ridotta} e integriamo in $\mu$ da $-1$ a $1$, dopo aver moltiplicato entrambi i membri una volta per $P_m^+(2\mu-1)$ e una volta per $P_m^-(2\mu+1)$. Nel caso del prodotto per $P_m^+(2\mu-1)$, il primo termine della \eqref{eq:DPN-ridotta} diventa (posto $\xi=2\mu-1$)
+\[
+\frac{d}{dx}\sum_{n=0}^{N}(2n+1)\int_0^1\mu\,\phi_n^+(x)\,P_n(2\mu-1)P_m(2\mu-1)\,d\mu
+=\frac{1}{2}\left[\frac{m}{2m+1}\frac{d}{dx}\phi_{m-1}^+(x)+\frac{m+1}{2m+1}\frac{d}{dx}\phi_{m+1}^+(x)+\frac{d}{dx}\phi_m^+(x)\right],
+\]
+dove si è usata la relazione di ricorrenza dei polinomi di Legendre per sostituire $\xi P_n(\xi)$ con una combinazione lineare di $P_{n+1}(\xi)$ e $P_{n-1}(\xi)$. Se invece si moltiplica per $P_m^-(2\mu+1)$, il primo termine si riduce a
+\[
+\frac{1}{2}\left[\frac{m}{2m+1}\frac{d}{dx}\phi_{m-1}^-(x)+\frac{m+1}{2m+1}\frac{d}{dx}\phi_{m+1}^-(x)-\frac{d}{dx}\phi_m^-(x)\right].
+\]
+Ripetendo il procedimento per tutti gli altri termini della \eqref{eq:DPN-ridotta} si ottengono le due equazioni
+\begin{equation}
+	\frac{m}{2m+1}\frac{d}{dx}\phi_{m-1}^{\pm}(x)+\frac{m+1}{2m+1}\frac{d}{dx}\phi_{m+1}^{\pm}(x)\pm\frac{d}{dx}\phi_m^{\pm}(x)+2\Sigma_t(x)\,\phi_m^{\pm}(x)
+	=\sum_{l=0}^{\infty}(2l+1)\,p_{lm}^{\pm}\,\Sigma_{sl}(x)\sum_{n=0}^{N}(2n+1)\left[p_{ln}^+\phi_n^+(x)+p_{ln}^-\phi_n^-(x)\right],
+	\label{eq:DPN-equazioni}
+\end{equation}
+con
+\begin{equation}
+	p_{rs}^{\pm}=\int_{-1}^{1}P_r(\mu)\,P_s^{\pm}(2\mu\mp 1)\,d\mu.
+	\label{eq:DPN-p}
+\end{equation}
+Si noti che, se lo scattering è limitato all'ordine $l=L<N$, la somma sull'indice $n$ al membro destro della \eqref{eq:DPN-equazioni} è automaticamente limitata ai primi $L$ termini.
+
+Con l'approssimazione $DP_N$ è possibile soddisfare esattamente la condizione al contorno di superficie libera. Immaginando una lastra che si estende da $x=0$ a $x=a$, la condizione di superficie libera sui due lati si ottiene semplicemente imponendo
+\begin{equation}
+	\phi_n^+(0)=0; \qquad \phi_n^-(a)=0 \qquad (n=0,\dots,N).
+	\label{eq:DPN-bc}
+\end{equation}
+In geometria piana il metodo $DP_N$ è rimarchevolmente accurato: l'approssimazione $DP_1$ è risultata sistematicamente migliore della $P_3$ (Bell e Glasstone, \emph{Nuclear Reactor Theory}). Il metodo può essere esteso ad altre geometrie, ma senza particolari vantaggi.
+
+\section{Il metodo degli ordinati discreti $S_N$}
+Uno dei metodi di soluzione più riusciti per l'equazione di trasporto integro-differenziale è il metodo degli ordinati discreti $S_N$ (dove $S$ sta per \emph{segmented}), in cui la variabile angolare viene discretizzata in modo analogo a quelle spaziali. Introdotto da Chandrasekhar negli anni Quaranta per il trasferimento radiativo nelle atmosfere planetarie e proposto nel 1953 da Carlson per l'equazione di trasporto dei neutroni, il metodo $S_N$ è rimarchevolmente efficiente e l'accuratezza della soluzione può essere alzata a piacere aumentando il numero delle direzioni angolari considerate.
+
+Consideriamo un problema piano-parallelo in cui flusso e proprietà nucleari dipendono solo da $x$ e da $\mu=\Omega_x$, con neutroni monoenergetici e scattering isotropo. L'equazione di trasporto integro-differenziale assume la forma
+\begin{equation}
+	\mu\frac{\partial}{\partial x}\phi(x,\mu)+\Sigma_t(x)\,\phi(x,\mu)=\frac{\Sigma_s(x)}{2}\int_{-1}^{1}\phi(x,\mu')\,d\mu'+S(x,\mu).
+	\label{eq:SN-trasporto}
+\end{equation}
+Discretizziamo ora la variabile angolare, assumendo un numero finito $M$ di direzioni $\boldsymbol{\Omega}$ e quindi di valori $\mu_m$, con pesi $w_m$ tali che
+\begin{equation}
+	\sum_{m=1}^{M}w_m\,\phi(x,\mu_m)\approx\int_{-1}^{1}\phi(x,\mu')\,d\mu'.
+	\label{eq:SN-quadratura}
+\end{equation}
+La versione discretizzata in angolo della \eqref{eq:SN-trasporto} è allora
+\begin{equation}
+	\mu_m\frac{\partial}{\partial x}\phi(x,\mu_m)+\Sigma_t(x)\,\phi(x,\mu_m)=\frac{\Sigma_s(x)}{2}\sum_{m=1}^{M}w_m\,\phi(x,\mu_m)+S(x,\mu_m), \qquad (m=1,2,\dots,M).
+	\label{eq:SN-discretizzata}
+\end{equation}
+In generale si sceglie un numero pari $M$ di direzioni, simmetriche rispetto a $\mu=0$, con lo stesso peso per direzioni simmetriche:
+\begin{equation}
+	\mu_m>0; \quad \mu_{M+1-m}=-\mu_m; \quad w_{M+1-m}=w_m \qquad \left(m=1,2,\dots,\tfrac{M}{2}\right).
+	\label{eq:SN-simmetria}
+\end{equation}
+La scelta di coseni simmetrici con pesi uguali dà la stessa importanza ai neutroni che viaggiano lungo direzioni simmetriche; in alcuni casi (es. problemi di schermaggio) può essere più opportuna una scelta non simmetrica. Il numero pari di direzioni permette inoltre di evitare il valore $\mu_m=0$: in geometria piana $\mu=0$ corrisponde proprio alla direzione attraverso cui il flusso angolare è discontinuo, e il termine derivativo si annullerebbe richiedendo un trattamento speciale. Un insieme simmetrico facilita anche l'imposizione delle condizioni al contorno: riflessione pura, per esempio a $x=0$,
+\[
+\phi(0,\mu_m)=\phi(0,\mu_{M+1-m}) \qquad (m=1,2,\dots,M/2),
+\]
+e superficie libera, per esempio a $x=a$,
+\begin{equation}
+	\phi(a,\mu_m)=0 \qquad (m=M/2+1,\dots,M).
+	\label{eq:SN-bc-libera}
+\end{equation}
+
+I pesi $w_m$ e le direzioni $\mu_m$ vanno scelti in modo da dare una buona quadratura del flusso scalare (\eqref{eq:SN-quadratura}) e tali da integrare esattamente su $[-1,1]$ tutti i polinomi fino al massimo ordine possibile. Imponendo che sia
+\[
+\sum_{m=1}^{M}w_m\,\mu_m^n=\int_{-1}^{1}\mu^n\,d\mu=\begin{cases}\frac{2}{n+1} & \forall n \text{ pari}\\ 0 & \forall n \text{ dispari}\end{cases},
+\label{eq:SN-momenti}
+\]
+le condizioni per $n$ dispari sono automaticamente soddisfatte dalla simmetria \eqref{eq:SN-simmetria}. Poiché $M$ è pari, restano $M$ paramètres indipendenti e si possono imporre le condizioni della \eqref{eq:SN-momenti} per i valori pari $n=0,2,\dots,2M-2$: i $\mu_m$ e $w_m$ permettono allora di integrare esattamente ogni polinomio fino all'ordine $2M-1$. Per esempio con $M=4$ si ottiene $\mu_1=0.8611$, $\mu_2=0.3399$, $\mu_3=-0.3399$, $\mu_4=-0.8611$ e $w_1=w_4=0.3478$, $w_2=w_3=0.6521$; in generale i $\mu_m$ risultano le radici del polinomio di Legendre di ordine $M$,
+\begin{equation}
+	P_M(\mu_m)=0
+	\label{eq:SN-gauss}
+\end{equation}
+(condizione di Wick-Chandrasekhar), e le coppie $(\mu_m,w_m)$ formano i parametri della quadratura di Gauss-Legendre. Poiché il flusso scalare deve essere positivo, si richiede inoltre $w_m>0$ per ogni $m$.
+
+Passiamo ora alla discretizzazione spazio-angolo. Diviso il dominio spaziale in $I$ sottointervalli di ampiezza $\Delta x_i$ con proprietà uniformi, e definita la densità di emissione
+\[
+q(x,\mu_m)=\frac{\Sigma_s(x)}{2}\sum_{m=1}^{M}w_m\,\phi(x,\mu_m)+S(x,\mu_m),
+\]
+l'equazione \eqref{eq:SN-discretizzata}, discretizzata anche in $x$ con una differenza finita centrale, assume la forma classica
+\begin{equation}
+	\mu_m\frac{\phi(x_{i+\frac12},\mu_m)-\phi(x_{i-\frac12},\mu_m)}{\Delta x_i}+\Sigma_t\,\phi(x_i,\mu_m)=q(x_i,\mu_m), \qquad (m=1,\dots,M;\ i=1,\dots,I).
+	\label{eq:SN-spazio}
+\end{equation}
+Con la notazione compatta $\phi(x_i,\mu_m)\equiv\phi_{i,m}$, $q(x_i,\mu_m)\equiv q_{i,m}$, si può definire il seguente procedimento iterativo (con $t$ indice di iterazione):
+\begin{equation}
+	\begin{cases}
+		\mu_m\dfrac{\phi_{i+\frac12,m}^{(t+1)}-\phi_{i-\frac12,m}^{(t+1)}}{\Delta x_i}+\Sigma_{t,i}\,\phi_{i,m}^{(t+1)}=q_{i,m}^{(t)} & (m=1,\dots,M)\\[2ex]
+		q_{i,m}^{(t+1)}=\dfrac{\Sigma_{s,i}}{2}\displaystyle\sum_{m=1}^{M}w_m\,\phi_{i,m}^{(t)}+S_{i,m} & (i=1,\dots,I)
+	\end{cases}
+	\label{eq:SN-iterativo}
+\end{equation}
+Il sistema \eqref{eq:SN-iterativo} è fatto di $I\times M$ equazioni: per ogni nodo $i$ ci sono $M$ equazioni da risolvere. Poiché contengono, oltre al flusso centrale $\phi_{i,m}$, anche i due flussi di interfaccia $\phi_{i\pm\frac12,m}$, occorre una relazione ausiliaria: la più usata è la regola del diamante (\emph{diamond rule})
+\begin{equation}
+	\phi_{i,m}=\frac{\phi_{i+\frac12,m}+\phi_{i-\frac12,m}}{2}.
+	\label{eq:SN-diamond}
+\end{equation}
+La strategia di soluzione è allora la seguente. Preso un valore positivo di $\mu_m$, il calcolo procede spazzolando i nodi da sinistra a destra (cioè nella direzione di propagazione di quei neutroni): per il primo nodo il flusso sull'interfaccia sinistra è dato dalla condizione al contorno; il flusso sull'interfaccia destra si ottiene con la diamond rule in termini del flusso centrale e di quello sull'interfaccia sinistra,
+\[
+\phi_{i+\frac12,m}=2\phi_{i,m}-\phi_{i-\frac12,m},
+\]
+e dalla \eqref{eq:SN-iterativo} segue
+\begin{equation}
+	\phi_{i,m}=\frac{\phi_{i-\frac12,m}+\frac{\Delta x}{2\mu_m}q_{i,m}}{1+\frac{\Delta x}{2\mu_m}\Sigma_{t,i}}.
+	\label{eq:SN-sweep-pos}
+\end{equation}
+Noto $\phi_{i,m}$, si ricava $\phi_{i+\frac12,m}$, che è anche il flusso sull'interfaccia sinistra per il nodo successivo; il calcolo procede così per tutti i nodi e per tutti i $\mu_m>0$. Per i $\mu_m<0$ i nodi vengono spazzolati da destra a sinistra: partendo dall'ultimo nodo ($i=I$), il flusso sull'interfaccia destra è dato dalla condizione al contorno, e
+\begin{equation}
+	\phi_{i,m}=\frac{\phi_{i+\frac12,m}+\frac{\Delta x}{2|\mu_m|}q_{i,m}}{1+\frac{\Delta x}{2|\mu_m|}\Sigma_{t,i}}.
+	\label{eq:SN-sweep-neg}
+\end{equation}
+
+L'ordine di accuratezza del procedimento si verifica facilmente in una regione omogenea con densità di emissione nulla: la soluzione esatta è $\phi(x,\mu_m)=\phi(x_0,\mu_m)e^{-\Sigma_t(x-x_0)/\mu_m}$, mentre lo schema numerico fornisce l'approssimazione $e^{-h}\approx\frac{1-h/2}{1+h/2}$, che è del secondo ordine. Un inconveniente è però che il flusso di interfaccia $\phi_{i+\frac12,m}$ può risultare negativo quando
+\begin{equation}
+	\frac{\Delta x}{\mu_m}\Sigma_{t,i}>2.
+	\label{eq:SN-negativi}
+\end{equation}
+Più $\mu_m$ è vicino a 0, più piccolo deve essere $\Delta x$ per evitare flussi negativi; una forte sorgente di scattering attenua il problema, ma nei calcoli reali il problema è serio e vanno prese azioni correttive (\emph{fix-up rules}) per ristabilire un flusso non negativo ovunque. Nel metodo a passo (\emph{step method}), se $\phi_{i+\frac12,m}<0$ (caso $\mu_m>0$) si impone $\phi_{i+\frac12,m}=\phi_{i,m}$ e si ricalcola $\phi_{i,m}$ dalla \eqref{eq:SN-iterativo}; nel metodo a zero (\emph{set-to-zero}) il flusso di interfaccia negativo viene posto a zero e il flusso centrale viene ricalcolato di conseguenza. Purtroppo, con le fix-up l'accuratezza del metodo scende dal secondo al primo ordine.
+
+Il metodo $S_N$ è particolarmente adatto a trattare l'anisotropia dello scattering. Scritta la \eqref{eq:SN-trasporto} con una sezione d'urto di scattering generale $\Sigma_s(x,\mu\to\mu')$ sviluppata fino all'ordine $L$, $\Sigma_s(x,\mu\to\mu')=\sum_{l=0}^{L}\frac{2l+1}{4\pi}\Sigma_{sl}(x)P_l(\mu_0)$, e usando il teorema di addizione di Legendre dopo integrazione in $d\varphi$, si ottiene, discretizzando in spazio e in angolo su sottointervalli omogenei,
+\begin{equation}
+	\mu_m\frac{\phi_{i+\frac12,m}-\phi_{i-\frac12,m}}{\Delta x_i}+\Sigma_{t,i}\,\phi_{i,m}=\sum_{l=0}^{L}\frac{2l+1}{2}\Sigma_{s,i,l}\,P_{l,m}\sum_{n=1}^{M}w_n\,\phi_{i,n}\,P_{l,n}+S_{i,m},
+	\label{eq:SN-aniso}
+\end{equation}
+per $i=1,\dots,I$ e $m=1,\dots,M$, con $P_{k,j}=P_k(\mu_j)$.
+
+Con questa scelta di direzioni e pesi si può dimostrare che il metodo degli ordinati discreti di ordine $M$ è equivalente al metodo delle armoniche sferiche di ordine $M-1$: sviluppando il flusso in polinomi di Legendre fino a $M-1$ e usando il fatto che la quadratura integra esattamente i polinomi fino a $2M-1$ e che $P_M(\mu_m)=0$, l'equazione discretizzata si riduce al sistema
+\begin{equation}
+	\frac{l}{2l+1}\frac{d}{dx}\phi_{l-1}(x)+\frac{l+1}{2l+1}\frac{d}{dx}\phi_{l+1}(x)+\Sigma_t(x)\,\phi_l(x)=\Sigma_s(x)\,\phi_0(x)\,\delta_{l0}+S_l(x), \qquad (l=0,1,\dots,M-1),
+	\label{eq:SN-PMeq}
+\end{equation}
+cioè proprio l'approssimazione $P_{M-1}$ dell'equazione di trasporto integro-differenziale.
+
+Consideriamo infine il caso 1D in coordinate sferiche. In geometria piana il coseno $\mu$ della direzione $\boldsymbol{\Omega}$ non cambia durante il volo del neutrone, quindi nel termine di streaming non compaiono derivate angolari. In coordinate sferiche (o in generale curvilinee) non è così: quando il neutrone si sposta da $\boldsymbol{r}_1$ a $\boldsymbol{r}_2$, l'angolo fra $\boldsymbol{r}$ e $\boldsymbol{\Omega}$ cambia, e il flusso angolare dipende sia da $\boldsymbol{r}$ sia dall'angolo fra $\boldsymbol{r}$ e $\boldsymbol{\Omega}$. Scrivendo $\boldsymbol{r}=\boldsymbol{r}_0+s\boldsymbol{\Omega}$ e $\mu=\boldsymbol{\Omega}\cdot\boldsymbol{r}/r$, si ricavano $\frac{dr}{ds}=\mu$ e $\frac{d\mu}{ds}=\frac{1-\mu^2}{r}$, da cui
+\begin{equation}
+	\boldsymbol{\Omega}\cdot\nabla\phi=\mu\frac{\partial\phi}{\partial r}+\frac{1-\mu^2}{r}\frac{\partial\phi}{\partial\mu}.
+	\label{eq:SN-streaming-sfera}
+\end{equation}
+Questo termine aggiuntivo è detto \emph{angular redistribution}. L'equazione di trasporto stazionaria monocinetica in geometria sferica con scattering isotropo è allora
+\[
+\mu\frac{\partial}{\partial r}\phi(r,\mu)+\frac{1-\mu^2}{r}\frac{\partial}{\partial\mu}\phi(r,\mu)+\Sigma_t(r)\,\phi(r,\mu)=\frac{\Sigma_s(r)}{2}\int_{-1}^{1}\phi(r,\mu')\,d\mu'+S(r,\mu).
+\]
+Conviene però spesso dare al termine di streaming la forma conservativa,
+\begin{equation}
+	\boldsymbol{\Omega}\cdot\nabla\phi=\frac{\mu}{r^2}\frac{\partial}{\partial r}(r^2\phi)+\frac{1}{r}\frac{\partial}{\partial\mu}\left[(1-\mu^2)\phi\right],
+	\label{eq:SN-conservativa}
+\end{equation}
+equivalente alla \eqref{eq:SN-streaming-sfera}: integrando su un volume $V$ e su tutto l'angolo solido si ottiene infatti $\int_V\int_{4\pi}\boldsymbol{\Omega}\cdot\nabla\phi\,d\Omega\,dV=4\pi r_2^2 J(r_2)-4\pi r_1^2 J(r_1)$, cioè la perdita netta di neutroni attraverso le superfici della shell sferica. L'equazione di trasporto in forma conservativa è allora
+\begin{equation}
+	\frac{\mu}{r^2}\frac{\partial}{\partial r}\left[r^2\phi(r,\mu)\right]+\frac{1}{r}\frac{\partial}{\partial\mu}\left[(1-\mu^2)\phi(r,\mu)\right]+\Sigma_t(r)\,\phi(r,\mu)=q(r,\mu),
+	\label{eq:SN-sfera}
+\end{equation}
+con $q(r,\mu)=\frac{\Sigma_s(r)}{2}\int_{-1}^{1}\phi(r,\mu')\,d\mu'+S(r,\mu)$.
+
+Discretizziamo ora sia $r$ sia $\mu$ su una griglia $r$-$\mu$ con $r_{1/2}=0$, $r_{I+1/2}=R$, $\mu_{1/2}=-1$, $\mu_{M+1/2}=1$. Integrando la \eqref{eq:SN-sfera} sulla cella di fase (intervallo $[r_{i-1/2},r_{i+1/2}]$ e elemento angolare $\Delta\Omega_m$ con $\Delta\Omega_m=4\pi w_m$, $w_m=\frac12(\mu_{m+1/2}-\mu_{m-1/2})$), e introducendo i flussi medi $\phi_{i\pm1/2,m}$, $\phi_{i,m\pm1/2}$, $\phi_{i,m}$ e $q_{i,m}$, si ottiene l'equazione discretizzata
+\begin{equation}
+	\mu_m\left[A_{i+\frac12}\phi_{i+\frac12,m}-A_{i-\frac12}\phi_{i-\frac12,m}\right]+\frac{1}{w_m}\left[a_{m+\frac12}\phi_{i,m+\frac12}-a_{m-\frac12}\phi_{i,m-\frac12}\right]+V_i\left(\Sigma_{t,i}\phi_{i,m}-q_{i,m}\right)=0,
+	\label{eq:SN-cella-sfera}
+\end{equation}
+dove $A_{i\pm1/2}$ è l'area dell'interfaccia, $V_i=\frac43\pi(r_{i+1/2}^3-r_{i-1/2}^3)$ e i coefficienti $a_{m\pm1/2}=\pi(1-\mu_{m\pm1/2}^2)(r_{i+1/2}^2-r_{i-1/2}^2)$ (con $a_{1/2}=a_{M+1/2}=0$) si determinano per ricorrenza imponendo la consistenza con un flusso uniforme in mezzo infinito:
+\begin{equation}
+	a_{m-\frac12}-a_{m+\frac12}=w_m\mu_m\left[A_{i+\frac12}-A_{i-\frac12}\right].
+	\label{eq:SN-a-ricorrenza}
+\end{equation}
+
+Se il dominio sferico è circondato dal vuoto, la condizione al contorno è
+\begin{equation}
+	\phi_{I+\frac12,m}=0 \qquad \forall m:\mu_m<0,
+	\label{eq:SN-bc-sfera}
+\end{equation}
+mentre al centro della sfera si può imporre la condizione di simmetria $\phi_{\frac12,M+1-m}=\phi_{\frac12,m}$ (che a volte causa un affossamento non fisico del flusso angolare al centro; per lisciarlo si è suggerita una condizione di flusso angolare uniforme in tutte le direzioni). La strategia di spazzolamento parte dalla direzione $\mu_{1/2}=-1$ e da $r_{I+1/2}=R$, aumentando l'indice $\mu$ e diminuendo l'indice $r$: per $\mu_{1/2}=-1$ il secondo termine della \eqref{eq:SN-sfera} si annulla e resta la stessa forma del caso piano-parallelo, risolta con la diamond rule. Per tutti i $\mu_m<0$ si usa poi la diamond rule generalizzata
+\begin{equation}
+	\phi_{i-\frac12,m}=2\phi_{i,m}-\phi_{i+\frac12,m}; \qquad \phi_{i,m+\frac12}=2\phi_{i,m}-\phi_{i,m-\frac12},
+	\label{eq:SN-diamond-sfera}
+\end{equation}
+che permette di scrivere $\phi_{i,m}$ in funzione dei flussi noti $\phi_{i+\frac12,m}$ e $\phi_{i,m-\frac12}$ dalla \eqref{eq:SN-cella-sfera}. Calcolati tutti i flussi per $\mu_m<0$, al centro si usa la condizione di simmetria per ottenere i flussi con $\mu_m>0$, e il calcolo procede dal centro alla periferia con entrambi gli indici crescenti. Anche in geometria sferica la diamond rule può indurre flussi negativi, quindi servono comunque le fix-up rules.
+
+\section{Il metodo $S_N$ in coordinate cartesiane 3D}
+Deriviamo ora la forma delle equazioni agli ordinati discreti per una geometria cartesiana 3D, partendo dall'equazione di trasporto integro-differenziale stazionaria
+\begin{equation}
+	\nabla\cdot[\boldsymbol{\Omega}\,\phi(\boldsymbol{r},\boldsymbol{\Omega})]+\Sigma_t(\boldsymbol{r})\,\phi(\boldsymbol{r},\boldsymbol{\Omega})-q(\boldsymbol{r},\boldsymbol{\Omega})=0
+	\label{eq:SN3D-trasporto}
+\end{equation}
+(ricordando che $\boldsymbol{\Omega}\cdot\nabla\phi=\nabla\cdot(\boldsymbol{\Omega}\phi)$). La discretizzazione richiede la scelta di $M$ direzioni $\boldsymbol{\Omega}_m\equiv(\mu_m,\eta_m,\zeta_m)$; a ciascuna direzione è associata una frazione dell'intero angolo solido, $\Delta\Omega_m=4\pi w_m$, con
+\begin{equation}
+	\sum_{m=1}^{M}w_m=1.
+	\label{eq:SN3D-pesi}
+\end{equation}
+
+Integriamo l'equazione \eqref{eq:SN3D-trasporto} sull'elemento di angolo solido $\Delta\Omega_m$ e sul volume del nodo $V_{ijk}$. Il termine di streaming, tramite il teorema della divergenza, diventa un integrale sulla superficie $\partial V_{ijk}$: detta $\phi_{i\pm\frac12,jk,m}$ la media del flusso sulla faccia $A_{i\pm\frac12,jk}$ lungo la direzione $\boldsymbol{\Omega}_m$ (e analogamente per le altre facce), e dette $A_{i\pm\frac12,jk}=\Delta y_j\Delta z_k$, $A_{i,j\pm\frac12,k}=\Delta x_i\Delta z_k$, $A_{ij,k\pm\frac12}=\Delta x_i\Delta y_j$, si ottiene, dopo aver eliminato il fattore comune $4\pi w_m V_{ijk}$, l'equazione discretizzata della cella:
+\begin{equation}
+	\mu_m\frac{\phi_{i+\frac12,jk,m}-\phi_{i-\frac12,jk,m}}{\Delta x_i}+\eta_m\frac{\phi_{i,j+\frac12,k,m}-\phi_{i,j-\frac12,k,m}}{\Delta y_j}+\zeta_m\frac{\phi_{ij,k+\frac12,m}-\phi_{ij,k-\frac12,m}}{\Delta z_k}+\Sigma_{t,ijk}\,\phi_{ijk,m}=q_{ijk,m},
+	\label{eq:SN3D-cella}
+\end{equation}
+per $i=1,\dots,I$, $j=1,\dots,J$, $k=1,\dots,K$, $m=1,\dots,M$, dove $\phi_{ijk,m}$ e $q_{ijk,m}$ sono le medie del flusso e della densità di emissione sul volume $V_{ijk}$ e sull'elemento $\Delta\Omega_m$.
+
+L'algoritmo di soluzione segue i neutroni lungo le direzioni considerate: se per esempio $\mu_m>0$ l'asse $x$ viene percorso nel verso positivo, e viceversa per $\mu_m<0$; lo stesso vale per $\eta_m$ e $\zeta_m$. I flussi di interfaccia necessari nella \eqref{eq:SN3D-cella} si valutano con la diamond rule, per esempio
+\begin{equation}
+	\begin{cases}
+		\mu_m>0: & \phi_{i+\frac12,jk,m}=2\phi_{ijk,m}-\phi_{i-\frac12,jk,m}\\
+		\mu_m<0: & \phi_{i-\frac12,jk,m}=2\phi_{ijk,m}-\phi_{i+\frac12,jk,m}
+	\end{cases}
+	\label{eq:SN3D-diamond}
+\end{equation}
+e relazioni analoghe valgono per le direzioni $\eta_m$ e $\zeta_m$. Nel caso, per esempio, di $\mu_m>0$, $\eta_m>0$, $\zeta_m>0$, la \eqref{eq:SN3D-cella} con le diamond rule fornisce il flusso al centro del nodo in funzione dei soli flussi entranti:
+\begin{equation}
+	\phi_{ijk,m}=\frac{\frac{2\mu_m}{\Delta x_i}\phi_{i-\frac12,jk,m}+\frac{2\eta_m}{\Delta y_j}\phi_{i,j-\frac12,k,m}+\frac{2\zeta_m}{\Delta z_k}\phi_{ij,k-\frac12,m}+q_{ijk,m}}{\frac{2\mu_m}{\Delta x_i}+\frac{2\eta_m}{\Delta y_j}+\frac{2\zeta_m}{\Delta z_k}+\Sigma_{t,ijk}}.
+	\label{eq:SN3D-flusso}
+\end{equation}
+
+Quanto alla scelta delle direzioni, in linea di principio c'è grande libertà, ma devono valere alcune proprietà: per ogni direzione deve evidentemente valere
+\[
+\mu_m^2+\eta_m^2+\zeta_m^2=1,
+\]
+e, per poter imporre facilmente condizioni al contorno riflettenti, se è scelta una terna $(\mu_m,\eta_m,\zeta_m)$ devono essere incluse anche le terne ottenute cambiando segno a uno o più coseni direzionali, cioè $(-\mu_m,\eta_m,\zeta_m)$, $(\mu_m,-\eta_m,\zeta_m)$, $(\mu_m,\eta_m,-\zeta_m)$. Le direzioni si possono allora definire in un solo ottante: quelle degli altri ottanti si ottengono cambiando segno a uno o più coseni. Gli insiemi di coseni più usati sono le quadrature \emph{level-symmetric}: nel primo ottante si usa lo stesso insieme di $M/2$ coseni positivi $0<t_1<t_2<\dots<t_{M/2}<1$ su ciascuno dei tre assi. Imponendo la normalizzazione $t_i^2+t_j^2+t_k^2=1$ a tutte le combinazioni si ricava la ricorrenza
+\[
+t_k^2-t_{k-1}^2=C, \qquad C=\frac{2(1-3t_1^2)}{M-2},
+\]
+(dove si richiede $t_1\leqslant\sqrt{1/3}$ perché sia $C\geqslant 0$; il caso $t_1=\sqrt{1/3}$ corrisponde a $S_2$). Fissato $t_1$, tutti gli altri valori sono determinati. Il numero totale di direzioni per ottante è $\frac{M(M+2)}{8}$, cioè $M(M+2)$ sull'intero angolo solido. I pesi sono normalizzati su ciascun ottante, $\sum_{m=1}^{M(M+2)/8}w_m=1$, le direzioni ottenute per permutazione dei coseni hanno lo stesso peso, e il flusso scalare si ottiene come quadratura del flusso angolare:
+\begin{equation}
+	\phi_{ijk}=\frac{1}{8}\sum_{m=1}^{M(M+2)}w_m\,\phi_{ijk,m}.
+	\label{eq:SN3D-scalare}
+\end{equation}
+I valori delle quadrature level-symmetric $LQ_n$ (per $S_4$, $S_6$, $S_8$, $S_{12}$, $S_{16}$, ...) sono tabulati (Lewis e Miller, \emph{Computational Methods of Neutron Transport}); per esempio per $S_4$: $\mu_1=0.3500212$, $\mu_2=0.8688903$, con $w=1/3$.
+
+Il processo iterativo per risolvere l'equazione discretizzata è analogo a quello visto in 1D:
+\begin{equation}
+	\begin{aligned}
+		&\left[\mu_m\frac{\phi_{i+\frac12,jk,m}^{(t+1)}-\phi_{i-\frac12,jk,m}^{(t+1)}}{\Delta x_i}+\eta_m\frac{\phi_{i,j+\frac12,k,m}^{(t+1)}-\phi_{i,j-\frac12,k,m}^{(t+1)}}{\Delta y_j}+\zeta_m\frac{\phi_{ij,k+\frac12,m}^{(t+1)}-\phi_{ij,k-\frac12,m}^{(t+1)}}{\Delta z_k}\right]\\
+		&\qquad+\Sigma_{t,ijk}\,\phi_{ijk,m}^{(t+1)}=q_{ijk,m}^{(t)},\\
+		&q_{ijk,m}^{(t+1)}=\Sigma_{s,ijk}\sum_{l=1}^{M(M+2)}\frac{w_l}{8}\,\phi_{ijk,l}^{(t)}+S_{ijk,m}.
+	\end{aligned}
+	\label{eq:SN3D-iterativo}
+\end{equation}
+Il processo richiede però di iterare sulla sorgente di scattering: in presenza di regioni otticamente spesse e forte scattering intagruppo (specie con pochi gruppi termici o gruppi larghi nel range veloce con nuclidi pesanti) la convergenza può diventare molto lenta, e servono tecniche di accelerazione.
+
+Il \emph{coarse-mesh rebalance} impone il bilancio neutronico alla soluzione approssimata, ma su una griglia più rada: detta $V_m$ la generica regione della griglia grossa, il bilancio su di essa, espresso con le correnti parziali entranti e uscenti $J^+$, $J^-$ attraverso le interfacce $\Gamma_{mm'}$, è
+\begin{equation}
+	\sum_{m'}\int_{\Gamma_{mm'}}f_m\,\tilde{J}^{+,l}(\boldsymbol{r})\,d\Gamma-\sum_{m'}\int_{\Gamma_{mm'}}f_{m'}\,\tilde{J}^{-,l}(\boldsymbol{r})\,d\Gamma+\int_{V_m}\Sigma_r(\boldsymbol{r})\,f_m\,\tilde{\phi}^{l}(\boldsymbol{r})\,dV=\int_{V_m}S(\boldsymbol{r})\,dV,
+	\label{eq:SN3D-rebalance}
+\end{equation}
+dove $\tilde{\phi}^l$ e $\tilde{J}^{\pm,l}$ sono flusso scalare e correnti parziali valutati sul flusso angolare dell'$l$-esima iterazione $S_N$. Le \eqref{eq:SN3D-rebalance} sono un sistema di $N_m$ equazioni nelle incognite $f_m$: tramite i fattori $f_m$ si scala il flusso angolare in ciascuna regione $V_m$ senza alterarne la dipendenza spazio-angolare, e i fattori servono a riscalare la sorgente di scattering prima della nuova iterazione; all'aumentare delle iterazioni $f_m\to 1$.
+
+L'\emph{accelerazione sintetica di diffusione} (DSA) usa un'approssimazione di ordine basso dell'operatore di trasporto, cioè l'operatore di diffusione, per accelerare la convergenza della sorgente di scattering. Detta $A$ l'operatore di trasporto e $A_0$ l'operatore di diffusione $A_0\cdot=\frac{\partial}{\partial x}D\frac{\partial}{\partial x}\cdot-\Sigma_a\cdot$, il passo intermedio dell'iterazione e l'equazione corretta portano alla semplice equazione di diffusione
+\begin{equation}
+	A_0\left(\Phi^{t+1}(x)-\Phi^{t+\frac12}(x)\right)=-\Sigma_s\left(\Phi^{t+\frac12}(x)-\Phi^{t}(x)\right),
+	\label{eq:SN3D-dsa}
+\end{equation}
+nell'incognita $\Phi^{t+1}-\Phi^{t+\frac12}$, con sorgente fittizia pari a $\Sigma_s(\Phi^{t+\frac12}-\Phi^t)$; ottenuto il nuovo flusso scalare $\Phi^{t+1}$, si può iniziare una nuova iterazione di trasporto. A convergenza le due differenze nella \eqref{eq:SN3D-dsa} si annullano.
+
+Infine i \emph{ray effects}: in mezzi otticamente sottili con poca diffusione e in presenza di sorgenti localizzate, la discretizzazione angolare produce oscillazioni non fisiche del flusso scalare (i punti a stessa distanza dalla sorgente non ricevono tutti la stessa frazione di direzioni che intersecano la sorgente). I ray effects sono una conseguenza diretta della discretizzazione angolare: non si eliminano, ma si mitigano aumentando l'ordine $N$ dell'approssimazione e sono meno evidenti quando i neutroni diffusi contribuiscono in modo rilevante al flusso scalare.
+
+\section{Il metodo delle caratteristiche}
+
+Il metodo delle caratteristiche risolve l'equazione di trasporto lungo fasci di rette parallele, orientate secondo un numero finito di direzioni angolari: lungo queste rette, dette caratteristiche, il termine di streaming si riduce a una derivata totale. Il dominio geometrico viene suddiviso in zone a proprietà uniformi, entro cui si assume una densità di emissione uniforme (regioni a sorgente piatta); l'intervallo di energia è discretizzato con l'approssimazione multigruppo e l'intero angolo solido è discretizzato considerando un insieme finito di direzioni. Si assume inoltre emissione isotropa, cioè scattering e sorgenti di fissione isotropi.
+
+Partiamo dall'equazione di Boltzmann stazionaria per i neutroni,
+\begin{equation}
+	\boldsymbol{\Omega}\cdot\nabla\phi(\mathbf{r},\boldsymbol{\Omega},E)+\Sigma_t(\mathbf{r},E)\,\phi(\mathbf{r},\boldsymbol{\Omega},E)=\int_0^\infty dE'\int_{4\pi}\Sigma_s(\mathbf{r},\boldsymbol{\Omega}'\to\boldsymbol{\Omega},E'\to E)\,\phi(\mathbf{r},\boldsymbol{\Omega}',E')\,d\boldsymbol{\Omega}'+\frac{1}{k}\frac{\chi(\mathbf{r},E)}{4\pi}\int_0^\infty dE'\int_{4\pi}\nu\Sigma_f(\mathbf{r},E')\,\phi(\mathbf{r},\boldsymbol{\Omega}',E')\,d\boldsymbol{\Omega}',
+\end{equation}
+e definiamo densità di emissione totale $Q(\mathbf{r},\boldsymbol{\Omega},E)$ il secondo membro, così che l'equazione assuma la forma compatta
+\begin{equation}
+	\boldsymbol{\Omega}\cdot\nabla\phi(\mathbf{r},\boldsymbol{\Omega},E)+\Sigma_t(\mathbf{r},E)\,\phi(\mathbf{r},\boldsymbol{\Omega},E)=Q(\mathbf{r},\boldsymbol{\Omega},E).
+\end{equation}
+
+Per semplicità consideriamo un problema 2D. Come nella derivazione della forma integrale, scriviamo il vettore posizione come $\mathbf{r}=\mathbf{r}_0+s\boldsymbol{\Omega}=(x_0+s\Omega_x,\,y_0+s\Omega_y)=(x(s),y(s))$: fissati $\mathbf{r}_0$ e $\boldsymbol{\Omega}$, la densità di emissione dipende solo da $s$, $Q=Q(s,\boldsymbol{\Omega},E)$, e il termine di streaming diventa la derivata totale rispetto a $s$. Si ottiene così la forma caratteristica dell'equazione di trasporto,
+\begin{equation}
+	\frac{d}{ds}\phi(s,\boldsymbol{\Omega},E)+\Sigma_t(s,E)\,\phi(s,\boldsymbol{\Omega},E)=Q(s,\boldsymbol{\Omega},E),
+	\label{eq:MOC-caratteristica}
+\end{equation}
+che, integrata, dà la soluzione analitica
+\begin{equation}
+	\phi(s,\boldsymbol{\Omega},E)=\phi(\mathbf{r}_0,\boldsymbol{\Omega},E)\,e^{-\int_0^s\Sigma_t(s',E)\,ds'}+\int_0^s e^{-\int_{s''}^s\Sigma_t(s',E)\,ds'}\,Q(s'',\boldsymbol{\Omega},E)\,ds''.
+\end{equation}
+
+La variabile energia si elimina con l'approssimazione multigruppo. Indicato con $g$ il generico gruppo ($g=1,\dots,G$), la densità di emissione diventa
+\begin{equation}
+	Q_g(s,\boldsymbol{\Omega})=\sum_{g'=1}^{G}\int_{4\pi}\Sigma_{s,g'\to g}(s,\boldsymbol{\Omega}'\to\boldsymbol{\Omega})\,\phi_{g'}(s,\boldsymbol{\Omega}')\,d\boldsymbol{\Omega}'+\frac{1}{k}\frac{\chi_g(s)}{4\pi}\sum_{g'=1}^{G}\nu\Sigma_{f,g'}(s)\int_{4\pi}\phi_{g'}(s,\boldsymbol{\Omega}')\,d\boldsymbol{\Omega}',
+	\label{eq:MOC-emissione-multigruppo}
+\end{equation}
+mentre la \eqref{eq:MOC-caratteristica} si riduce al sistema di $G$ equazioni
+\begin{equation}
+	\frac{d}{ds}\phi_g(s,\boldsymbol{\Omega})+\Sigma_{t,g}(s)\,\phi_g(s,\boldsymbol{\Omega})=Q_g(s,\boldsymbol{\Omega})\qquad(g=1,\dots,G),
+\end{equation}
+la cui soluzione è
+\begin{equation}
+	\phi_g(s,\boldsymbol{\Omega})=\phi_g(\mathbf{r}_0,\boldsymbol{\Omega})\,e^{-\int_0^s\Sigma_{t,g}(s')\,ds'}+\int_0^s Q_g(s'',\boldsymbol{\Omega})\,e^{-\int_{s''}^s\Sigma_{t,g}(s')\,ds'}\,ds''\qquad(g=1,\dots,G).
+	\label{eq:MOC-soluzione-multigruppo}
+\end{equation}
+I parametri di gruppo sono le usuali medie pesate con il flusso nel gruppo, ad esempio per la sezione d'urto totale
+\begin{equation}
+	\Sigma_{t,g}(s)=\frac{\int_{E_g}^{E_{g-1}}\Sigma_t(s,E')\,\phi(s,\boldsymbol{\Omega},E')\,dE'}{\int_{E_g}^{E_{g-1}}\phi(s,\boldsymbol{\Omega},E')\,dE'},
+\end{equation}
+e analogamente per $\Sigma_{f,g}$, per $\Sigma_{s,g'\to g}$ e per lo spettro di fissione $\chi_g=\sum_{g'=1}^{G}\chi_{g'\to g}$.
+
+Per eliminare la dipendenza angolare esplicita si introduce l'approssimazione degli ordinati discreti: un insieme di $M$ direzioni discrete $\boldsymbol{\Omega}_m$ ($m=1,\dots,M$), ciascuna con peso $w_m$ normalizzato a 1, tale che il flusso scalare si approssima con la quadratura
+\begin{equation}
+	\Phi_g(s)=\int_{4\pi}\phi_g(s,\boldsymbol{\Omega})\,d\boldsymbol{\Omega}\approx 4\pi\sum_{m=1}^{M}w_m\,\phi_g(s,\boldsymbol{\Omega}_m).
+	\label{eq:MOC-quadratura-angolare}
+\end{equation}
+La densità di emissione della \eqref{eq:MOC-emissione-multigruppo} si approssima allora come
+\begin{equation}
+	Q_{m,g}(s)=\sum_{g'=1}^{G}\sum_{m'=1}^{M}w_{m'}\,\Sigma_{s,g'\to g}(s,\boldsymbol{\Omega}_{m'}\to\boldsymbol{\Omega}_m)\,\phi_{g'}(s,\boldsymbol{\Omega}_{m'})+\frac{1}{k}\frac{\chi_g(s)}{4\pi}\sum_{g'=1}^{G}\sum_{m'=1}^{M}w_{m'}\,\nu\Sigma_{f,g'}(s)\,\phi_{g'}(s,\boldsymbol{\Omega}_{m'}),
+	\label{eq:MOC-emissione-discreta}
+\end{equation}
+e, inserendo questa espressione nella \eqref{eq:MOC-soluzione-multigruppo}, si ottiene la soluzione discretizzata in energia e in angolo per ciascuna direzione, con $\phi_{m,g}(s)\approx\phi_g(s,\boldsymbol{\Omega}_m)$:
+\begin{equation}
+	\phi_{m,g}(s)=\phi_{m,g}(\mathbf{r}_0)\,e^{-\int_0^s\Sigma_{t,g}(s')\,ds'}+\int_0^s Q_{m,g}(s'')\,e^{-\int_{s''}^s\Sigma_{t,g}(s')\,ds'}\,ds''.
+	\label{eq:MOC-soluzione-discreta}
+\end{equation}
+
+Con scattering isotropo la \eqref{eq:MOC-emissione-discreta} si riduce a
+\begin{equation}
+	Q_g(s)=\frac{1}{4\pi}\left(\sum_{g'=1}^{G}\Sigma_{s,g'\to g}(s)\,\Phi_{g'}(s)+\frac{\chi_g(s)}{k}\sum_{g'=1}^{G}\nu\Sigma_{f,g'}(s)\,\Phi_{g'}(s)\right),
+\end{equation}
+cioè la sorgente non dipende più dalla direzione. Assumiamo ora che il dominio sia formato da $I$ regioni uniformi, entro ciascuna delle quali la densità di emissione sia uniforme: lungo una qualsiasi caratteristica $k$ che entra nella regione $i$ in $s_{in}$ e ne esce in $s_{out}$ la sorgente resta costante, $Q_g(s)=Q_g^i$ per $s\in[s_{in},s_{out}]$. Se le regioni non sono uniformi si definiscono comunque per ciascuna sezioni d'urto mediate sull'area pesate con il flusso, e si introducono il flusso scalare e la densità di emissione mediati sull'area $A_i$ della regione:
+\begin{equation}
+	\Phi_g^i=\frac{1}{A_i}\int_{A_i}\Phi_g(\mathbf{r})\,dA,\qquad
+	Q_g^i=\frac{1}{A_i}\int_{A_i}Q_g(\mathbf{r})\,dA=\frac{1}{4\pi}\left(\sum_{g'=1}^{G}\Sigma_{s,g'\to g}^i\,\Phi_{g'}^i+\frac{\chi_g^i}{k}\sum_{g'=1}^{G}\nu\Sigma_{f,g'}^i\,\Phi_{g'}^i\right).
+	\label{eq:MOC-medi-regione}
+\end{equation}
+
+Ciascuna caratteristica $k$ (una retta di direzione $\boldsymbol{\Omega}_m$) si divide in segmenti nei singoli tratti di attraversamento delle regioni. Specificando la \eqref{eq:MOC-soluzione-discreta} al segmento che attraversa la regione $i$ da $s_{in}$ a $s_{out}$, e definendo lo spessore ottico del segmento
+\begin{equation}
+	\tau_{k,g}^i=\Sigma_{t,g}^i\,(s_{out}-s_{in}),
+	\label{eq:MOC-spessore-ottico}
+\end{equation}
+si ottiene, con la \eqref{eq:MOC-spessore-ottico},
+\begin{equation}
+	\phi_{k,g}(s_{out})=\phi_{k,g}(s_{in})\,e^{-\tau_{k,g}^i}+\frac{Q_g^i}{\Sigma_{t,g}^i}\left(1-e^{-\tau_{k,g}^i}\right),
+\end{equation}
+da cui segue la differenza di flusso angolare fra ingresso e uscita dal segmento:
+\begin{equation}
+	\Delta\phi_{k,g}^i=\phi_{k,g}(s_{in})-\phi_{k,g}(s_{out})=\left(1-e^{-\tau_{k,g}^i}\right)\left[\phi_{k,g}(s_{in})-\frac{Q_g^i}{\Sigma_{t,g}^i}\right].
+	\label{eq:MOC-delta-flusso}
+\end{equation}
+
+Per aggiornare la sorgente $Q_g^i$ tramite la \eqref{eq:MOC-medi-regione} serve il flusso scalare medio sulla regione. Introduciamo allora il flusso angolare medio lungo la caratteristica $k$ nella regione $i$,
+\begin{equation}
+	\overline{\phi}_{k,g}^i=\frac{1}{l_k^i}\int_{s_{in}}^{s_{out}}\phi_{k,g}^i(s)\,ds,\qquad l_k^i=s_{out}-s_{in},
+\end{equation}
+dove $\phi_{k,g}^i(s)=\phi_{k,g}(s_{in})\,e^{-\Sigma_{t,g}^i(s-s_{in})}+\frac{Q_g^i}{\Sigma_{t,g}^i}\left(1-e^{-\Sigma_{t,g}^i(s-s_{in})}\right)$. Integrando si trova
+\begin{equation}
+	\overline{\phi}_{k,g}^i=\frac{1}{l_k^i}\left[\frac{\phi_{k,g}(s_{in})}{\Sigma_{t,g}^i}\left(1-e^{-\tau_{k,g}^i}\right)+\frac{l_k^i\,Q_g^i}{\Sigma_{t,g}^i}\left(1-\frac{1-e^{-\tau_{k,g}^i}}{\tau_{k,g}^i}\right)\right].
+	\label{eq:MOC-media-corsa}
+\end{equation}
+
+Il flusso angolare medio sulla regione per la direzione $m$ si stima raccogliendo tutte le tracce $k$ parallele a $\boldsymbol{\Omega}_m$ che attraversano $A_i$, pesate con la larghezza effettiva $\omega_k$ di ciascuna traccia:
+\begin{equation}
+	\overline{\phi}_{m,g}^i=\frac{1}{A_i}\sum_{k\parallel\boldsymbol{\Omega}_m\in A_i}\omega_k\,l_k^i\,\overline{\phi}_{k,g}^i.
+\end{equation}
+Per la \eqref{eq:MOC-quadratura-angolare}, il flusso scalare medio sulla regione è
+\begin{equation}
+	\Phi_g^i=4\pi\sum_{m=1}^{M}w_m\,\overline{\phi}_{m,g}^i=\frac{4\pi}{A_i}\sum_{k\in A_i}w_{m(k)}\,\omega_k\,l_k^i\,\overline{\phi}_{k,g}^i,
+\end{equation}
+dove l'area della regione si approssima con la somma delle aree dei segmenti, $A_i\approx\sum_{k\in A_i}\omega_k\,l_k^i$. Sostituendo la \eqref{eq:MOC-media-corsa} e usando la \eqref{eq:MOC-delta-flusso} si ricava la formula finale del flusso scalare in funzione delle differenze di flusso angolare sui segmenti:
+\begin{equation}
+	\Phi_g^i=\frac{4\pi}{\Sigma_{t,g}^i}\left[Q_g^i+\frac{1}{A_i}\sum_{k\in A_i}w_{m(k)}\,\omega_k\,\Delta\phi_{k,g}^i\right].
+	\label{eq:MOC-flusso-scalare}
+\end{equation}
+
+Resta da costruire l'insieme delle tracce. Gli angoli azimutali vanno scelti con cura per imporre le condizioni al contorno: per il vuoto basta imporre flusso entrante nullo su ciascuna traccia che emerge dal bordo, ma per le condizioni riflettenti gli angoli devono essere complementari ($\varphi_i\to\pi-\varphi_i$) e la spaziatura $t_s$ deve essere tale che le tracce di angoli complementari si incontrino sulle superfici di bordo. Per questo si usano tracce cicliche, cioè che si sovrappongono ciclicamente. Una stessa traccia può essere percorsa in entrambi i sensi, quindi a essa corrispondono due direzioni opposte: gli angoli $\varphi_{M/2+m}$ e $\varphi_m$ ($m=1,\dots,M/2$) giacciono sulla stessa traccia, e i restanti $M/2$ angoli azimutali si determinano dividendo $[0,2\pi]$ nel modo più uniforme possibile:
+\begin{equation}
+	\tilde{\varphi}_m=\frac{2\pi}{M}\left(m-\frac{1}{2}\right),\qquad m=1,\dots,\frac{M}{2}.
+\end{equation}
+Il numero di tracce lungo gli assi $x$ e $y$ è allora
+\begin{equation}
+	n_{x,m}=\left\lceil\frac{l_x\sin\tilde{\varphi}_m}{\tilde{t}_s}\right\rceil,\qquad
+	n_{y,m}=\left\lceil\frac{l_y\cos\tilde{\varphi}_m}{\tilde{t}_s}\right\rceil,
+\end{equation}
+dove il troncamento all'intero superiore garantisce un numero intero di tracce. Poiché il troncamento altera angoli e spaziatura, questi vanno corretti in modo coerente con $n_{x,m}$ e $n_{y,m}$:
+\begin{equation}
+	\varphi_m=\arctan\left(\frac{\delta_{x,m}}{\delta_{y,m}}\right),\qquad
+	t_{s,m}=\delta_{x,m}\sin\varphi_m,\qquad
+	\delta_{x,m}=\frac{l_x}{n_{x,m}},\quad\delta_{y,m}=\frac{l_y}{n_{y,m}}.
+\end{equation}
+Ad esempio, per $M=8$, $l_x=l_y=10$ mm e $\tilde{t}_s=\sqrt{2}$ mm si ottengono angoli corretti che si discostano di pochi gradi da quelli ideali e spaziature effettive dell'ordine di $1{,}37$-$1{,}39$ mm.
+
+Per un problema 3D bisogna definire anche $P$ angoli polari, in genere con una quadratura di Gauss-Legendre sull'ottante della sfera unitaria; anche gli angoli polari vanno poi corretti per garantire le tracce cicliche. La \eqref{eq:MOC-flusso-scalare} si generalizza allora a
+\begin{equation}
+	\Phi_g^i=\frac{4\pi}{\Sigma_{t,g}^i}\left[Q_g^i+\frac{1}{A_i}\sum_{k\in A_i}\sum_{p=1}^{P}\omega_k\,\omega_p\,w_{m(k)}\,\Delta\phi_{k,p,g}^i\right],
+	\label{eq:MOC-flusso-scalare-3D}
+\end{equation}
+con
+\begin{equation}
+	\Delta\phi_{k,p,g}^i=\left(1-e^{-\tau_{k,p,g}^i}\right)\left[\phi_{k,p,g}(s_{in})-\frac{Q_g^i}{\Sigma_{t,g}^i}\right],\qquad
+	\tau_{k,p,g}^i=\Sigma_{t,g}^i\,l_{k,p}^i,\qquad
+	l_{k,p}^i=\frac{l_k^i}{\sin\theta_p}.
+	\label{eq:MOC-delta-3D}
+\end{equation}
+
+Infine la strategia di visita (sweeping): per ogni direzione le tracce vengono percorse in ordine, ciascuna prima in avanti e poi all'indietro, in modo che il flusso entrante in ogni segmento sia sempre già noto quando il segmento viene processato. Il ciclo di calcolo ripete allora, fino a convergenza, i seguenti passi: lunghezze dei segmenti $l_{k,p}^i$ di ciascuna traccia in ciascuna regione, differenze di flusso $\Delta\phi_{k,p,g}^i$ dalla \eqref{eq:MOC-delta-3D}, flussi scalari $\Phi_g^i$ dalla \eqref{eq:MOC-flusso-scalare-3D} e densità di emissione $Q_g^i$ aggiornate tramite la \eqref{eq:MOC-medi-regione}.
+
+\section{Riepilogo}
+Anche se il problema da risolvere ha dimensionalità ridotta, non bisogna dimenticare che i neutroni si muovono e sono prodotti sempre in uno spazio 3D: il calcolo della probabilità di collisione in geometria piano-parallela 1D e in simmetria cilindrica 2D comporta infatti l'uso delle funzioni dell'integrale esponenziale $E_1$ (\eqref{eq:En-def}) e delle funzioni di Bickley-Naylor $Ki_1$ (\eqref{eq:Kin-def}). Benché queste funzioni non siano funzioni analitiche elementari, esistono tabulazioni per entrambe, che ne permettent l'uso nei calcoli pratici.

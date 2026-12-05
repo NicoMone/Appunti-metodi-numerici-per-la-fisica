@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=lualatex 2026.5.22)  3 DEC 2026 19:14
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=lualatex 2026.5.22)  5 DEC 2026 11:17
  restricted system commands enabled.
 **MAIN-MetodiNumerici.tex
 (./MAIN-MetodiNumerici.tex
@@ -1351,7 +1351,7 @@ Missing character: There is no – (U+2013) in font ec-lmr12!
 ]
 Missing character: There is no – (U+2013) in font ec-lmr12!
 Missing character: There is no – (U+2013) in font ec-lmr12!
-<img/random1.png, id=966, 439.6425pt x 613.29124pt>
+<img/random1.png, id=1027, 439.6425pt x 613.29124pt>
 File: img/random1.png Graphic file (type png)
 <use img/random1.png>
 Package luatex.def Info: img/random1.png  used on input line 62.
@@ -1381,7 +1381,7 @@ Underfull \vbox (badness 3460) has occurred while \output is active []
  [15])
 Missing character: There is no – (U+2013) in font ec-lmr12!
 Missing character: There is no – (U+2013) in font ec-lmr12!
-<img/logisticcurve.png, id=1027, 336.25626pt x 250.9375pt>
+<img/logisticcurve.png, id=1087, 336.25626pt x 250.9375pt>
 File: img/logisticcurve.png Graphic file (type png)
 <use img/logisticcurve.png>
 Package luatex.def Info: img/logisticcurve.png  used on input line 107.
@@ -1412,14 +1412,14 @@ Missing character: There is no − (U+2212) in font cmr8!
 Missing character: There is no – (U+2013) in font ec-lmr12!
 Missing character: There is no – (U+2013) in font ec-lmr12!
 ] [18] [19]
-<img/cartesian_rand_transform.png, id=1078, 308.352pt x 115.632pt>
+<img/cartesian_rand_transform.png, id=1139, 308.352pt x 115.632pt>
 File: img/cartesian_rand_transform.png Graphic file (type png)
 <use img/cartesian_rand_transform.png>
 Package luatex.def Info: img/cartesian_rand_transform.png  used on input line 2
 88.
 (luatex.def)             Requested size: 284.52756pt x 106.70032pt.
  [20<./img/cartesian_rand_transform.png>] [21]
-<img/rejection.png, id=1096, 889.3225pt x 650.43pt>
+<img/rejection.png, id=1157, 889.3225pt x 650.43pt>
 File: img/rejection.png Graphic file (type png)
 <use img/rejection.png>
 Package luatex.def Info: img/rejection.png  used on input line 374.
@@ -1434,7 +1434,7 @@ LaTeX Warning: Reference `rejection img' on page 22 undefined on input line 384
 .
 
 [22<./img/rejection.png>]
-<img/gamma_function.png, id=1107, 848.16875pt x 615.29875pt>
+<img/gamma_function.png, id=1168, 848.16875pt x 615.29875pt>
 File: img/gamma_function.png Graphic file (type png)
 <use img/gamma_function.png>
 Package luatex.def Info: img/gamma_function.png  used on input line 443.
@@ -1452,19 +1452,19 @@ Missing character: There is no π (U+03C0) in font ec-lmtt10!
 ) [24
 Missing character: There is no π (U+03C0) in font ec-lmtt10!
 ]
-<img/MonteCarloIntegration.png, id=1168, 532.99126pt x 413.545pt>
+<img/MonteCarloIntegration.png, id=1228, 532.99126pt x 413.545pt>
 File: img/MonteCarloIntegration.png Graphic file (type png)
 <use img/MonteCarloIntegration.png>
 Package luatex.def Info: img/MonteCarloIntegration.png  used on input line 495.
 
 (luatex.def)             Requested size: 199.16928pt x 154.53pt.
-<img/pie.png, id=1169, 453.695pt x 445.665pt>
+<img/pie.png, id=1229, 453.695pt x 445.665pt>
 File: img/pie.png Graphic file (type png)
 <use img/pie.png>
 Package luatex.def Info: img/pie.png  used on input line 538.
 (luatex.def)             Requested size: 142.26378pt x 139.74599pt.
  [25<./img/MonteCarloIntegration.png><./img/pie.png>]
-<img/MCintegral.png, id=1183, 548.0475pt x 529.98pt>
+<img/MCintegral.png, id=1243, 548.0475pt x 529.98pt>
 File: img/MCintegral.png Graphic file (type png)
 <use img/MCintegral.png>
 Package luatex.def Info: img/MCintegral.png  used on input line 579.
@@ -1502,37 +1502,37 @@ Missing character: There is no ∫ (U+222B) in font ec-lmtt10!
 
 ]
 Capitolo 2.
-<img/roots1.png, id=1374, 823.075pt x 566.115pt>
+<img/roots1.png, id=1434, 823.075pt x 566.115pt>
 File: img/roots1.png Graphic file (type png)
 <use img/roots1.png>
 Package luatex.def Info: img/roots1.png  used on input line 30.
 (luatex.def)             Requested size: 204.85974pt x 140.89781pt.
 [31<./img/roots1.png>]
-<img/roots2.png, id=1383, 748.7975pt x 528.97626pt>
+<img/roots2.png, id=1443, 748.7975pt x 528.97626pt>
 File: img/roots2.png Graphic file (type png)
 <use img/roots2.png>
 Package luatex.def Info: img/roots2.png  used on input line 60.
 (luatex.def)             Requested size: 199.16928pt x 140.70268pt.
  [32<./img/roots2.png>]
-<img/roots14.png, id=1392, 586.19pt x 414.54875pt>
+<img/roots14.png, id=1452, 586.19pt x 414.54875pt>
 File: img/roots14.png Graphic file (type png)
 <use img/roots14.png>
 Package luatex.def Info: img/roots14.png  used on input line 143.
 (luatex.def)             Requested size: 199.16928pt x 140.84982pt.
  [33<./img/roots14.png>]
-<img/roots15.png, id=1401, 629.35126pt x 441.65pt>
+<img/roots15.png, id=1461, 629.35126pt x 441.65pt>
 File: img/roots15.png Graphic file (type png)
 <use img/roots15.png>
 Package luatex.def Info: img/roots15.png  used on input line 191.
 (luatex.def)             Requested size: 199.16928pt x 139.76743pt.
  [34<./img/roots15.png>]
-<img/roots16.png, id=1412, 833.1125pt x 591.20876pt>
+<img/roots16.png, id=1473, 833.1125pt x 591.20876pt>
 File: img/roots16.png Graphic file (type png)
 <use img/roots16.png>
 Package luatex.def Info: img/roots16.png  used on input line 266.
 (luatex.def)             Requested size: 170.71652pt x 121.14444pt.
  [35<./img/roots16.png>] [36]
-<img/roots18.png, id=1425, 803.0pt x 519.9425pt>
+<img/roots18.png, id=1486, 803.0pt x 519.9425pt>
 File: img/roots18.png Graphic file (type png)
 <use img/roots18.png>
 Package luatex.def Info: img/roots18.png  used on input line 358.
@@ -1542,7 +1542,7 @@ Package luatex.def Info: img/roots18.png  used on input line 358.
 
 ]
 Capitolo 3.
-<img/integration_1.png, id=1437, 489.83pt x 283.0575pt>
+<img/integration_1.png, id=1498, 489.83pt x 283.0575pt>
 File: img/integration_1.png Graphic file (type png)
 <use img/integration_1.png>
 Package luatex.def Info: img/integration_1.png  used on input line 33.
@@ -1644,7 +1644,7 @@ Package hyperref Warning: Difference (2) between bookmark levels is greater
 [51
 
 ] [52]
-<img/errorh.png, id=1652, 417.56pt x 296.10625pt>
+<img/errorh.png, id=1713, 417.56pt x 296.10625pt>
 File: img/errorh.png Graphic file (type png)
 <use img/errorh.png>
 Package luatex.def Info: img/errorh.png  used on input line 127.
@@ -1654,41 +1654,41 @@ Overfull \hbox (4.60747pt too wide) detected at line 185
 \OML/cmm/m/it/12 [] \OT1/cmr/m/n/12 = []    \OML/cmm/m/it/12 ;
  []
 
-<img/venn.png, id=1672, 608.2725pt x 474.77374pt>
+<img/venn.png, id=1732, 608.2725pt x 474.77374pt>
 File: img/venn.png Graphic file (type png)
 <use img/venn.png>
 Package luatex.def Info: img/venn.png  used on input line 190.
 (luatex.def)             Requested size: 155.83475pt x 121.63438pt.
 [55<./img/venn.png>]
-<img/stability.png, id=1680, 530.98375pt x 380.42125pt>
+<img/stability.png, id=1740, 530.98375pt x 380.42125pt>
 File: img/stability.png Graphic file (type png)
 <use img/stability.png>
 Package luatex.def Info: img/stability.png  used on input line 215.
 (luatex.def)             Requested size: 222.62206pt x 159.4972pt.
-<img/example.png, id=1681, 370.38374pt x 264.99pt>
+<img/example.png, id=1741, 370.38374pt x 264.99pt>
 File: img/example.png Graphic file (type png)
 <use img/example.png>
 Package luatex.def Info: img/example.png  used on input line 240.
 (luatex.def)             Requested size: 199.16928pt x 142.49808pt.
-<img/example2.png, id=1682, 369.38pt x 262.9825pt>
+<img/example2.png, id=1742, 369.38pt x 262.9825pt>
 File: img/example2.png Graphic file (type png)
 <use img/example2.png>
 Package luatex.def Info: img/example2.png  used on input line 247.
 (luatex.def)             Requested size: 199.16928pt x 141.79976pt.
  [56<./img/stability.png><./img/example.png><./img/example2.png>]
-<img/example_RK.png, id=1694, 751.80875pt x 530.98375pt>
+<img/example_RK.png, id=1754, 751.80875pt x 530.98375pt>
 File: img/example_RK.png Graphic file (type png)
 <use img/example_RK.png>
 Package luatex.def Info: img/example_RK.png  used on input line 321.
 (luatex.def)             Requested size: 455.24411pt x 321.53378pt.
  [57]
-<img/rk4.png, id=1703, 759.83875pt x 582.175pt>
+<img/rk4.png, id=1763, 759.83875pt x 582.175pt>
 File: img/rk4.png Graphic file (type png)
 <use img/rk4.png>
 Package luatex.def Info: img/rk4.png  used on input line 346.
 (luatex.def)             Requested size: 178.09831pt x 136.45581pt.
  [58<./img/example_RK.png><./img/rk4.png>] [59]
-<img/richardson-extr.png, id=1720, 597.23125pt x 496.85625pt>
+<img/richardson-extr.png, id=1780, 597.23125pt x 496.85625pt>
 File: img/richardson-extr.png Graphic file (type png)
 <use img/richardson-extr.png>
 Package luatex.def Info: img/richardson-extr.png  used on input line 464.
@@ -1715,34 +1715,34 @@ Underfull \hbox (badness 10000) in paragraph at lines 780--782
  []
 
 [67]
-<img/PDE-FTCS.png, id=1776, 368.37625pt x 350.30875pt>
+<img/PDE-FTCS.png, id=1837, 368.37625pt x 350.30875pt>
 File: img/PDE-FTCS.png Graphic file (type png)
 <use img/PDE-FTCS.png>
 Package luatex.def Info: img/PDE-FTCS.png  used on input line 807.
 (luatex.def)             Requested size: 156.49014pt x 148.81242pt.
  [68<./img/PDE-FTCS.png>]
-<img/PDE-LAX.jpg, id=1789, 187.902pt x 184.2885pt>
+<img/PDE-LAX.jpg, id=1850, 187.902pt x 184.2885pt>
 File: img/PDE-LAX.jpg Graphic file (type jpg)
 <use img/PDE-LAX.jpg>
 Package luatex.def Info: img/PDE-LAX.jpg  used on input line 847.
 (luatex.def)             Requested size: 156.49014pt x 153.48807pt.
-<img/PDE-leap-frog.jpg, id=1790, 184.2885pt x 178.266pt>
+<img/PDE-leap-frog.jpg, id=1851, 184.2885pt x 178.266pt>
 File: img/PDE-leap-frog.jpg Graphic file (type jpg)
 <use img/PDE-leap-frog.jpg>
 Package luatex.def Info: img/PDE-leap-frog.jpg  used on input line 869.
 (luatex.def)             Requested size: 170.71652pt x 165.14098pt.
  [69<./img/PDE-LAX.jpg><./img/PDE-leap-frog.jpg>]
-<img/PDE-LW.jpg, id=1803, 190.91325pt x 181.8795pt>
+<img/PDE-LW.jpg, id=1863, 190.91325pt x 181.8795pt>
 File: img/PDE-LW.jpg Graphic file (type jpg)
 <use img/PDE-LW.jpg>
 Package luatex.def Info: img/PDE-LW.jpg  used on input line 880.
 (luatex.def)             Requested size: 170.71652pt x 162.64375pt.
-<img/PDE-CN.jpg, id=1804, 169.8345pt x 166.221pt>
+<img/PDE-CN.jpg, id=1864, 169.8345pt x 166.221pt>
 File: img/PDE-CN.jpg Graphic file (type jpg)
 <use img/PDE-CN.jpg>
 Package luatex.def Info: img/PDE-CN.jpg  used on input line 899.
 (luatex.def)             Requested size: 170.71652pt x 167.08798pt.
-<img/PDE-Implicit.jpg, id=1805, 171.64125pt x 165.61874pt>
+<img/PDE-Implicit.jpg, id=1865, 171.64125pt x 165.61874pt>
 File: img/PDE-Implicit.jpg Graphic file (type jpg)
 <use img/PDE-Implicit.jpg>
 Package luatex.def Info: img/PDE-Implicit.jpg  used on input line 906.
@@ -1755,7 +1755,7 @@ Underfull \vbox (badness 2828) has occurred while \output is active []
  [72]
 (./test3.cpp [73])) [74] (./Differenze-Finite.tex
 Capitolo 6.
-<img/finitedifferences.png, id=1971, 602.25pt x 317.185pt>
+<img/finitedifferences.png, id=2032, 602.25pt x 317.185pt>
 File: img/finitedifferences.png Graphic file (type png)
 <use img/finitedifferences.png>
 Package luatex.def Info: img/finitedifferences.png  used on input line 47.
@@ -1771,7 +1771,7 @@ Overfull \vbox (9.97214pt too high) has occurred while \output is active []
 ]
 Capitolo 7.
 [79] [80]
-<img/ryzen.png, id=2008, 503.8825pt x 367.3725pt>
+<img/ryzen.png, id=2068, 503.8825pt x 367.3725pt>
 File: img/ryzen.png Graphic file (type png)
 <use img/ryzen.png>
 Package luatex.def Info: img/ryzen.png  used on input line 134.
@@ -1788,12 +1788,12 @@ con-nes-si da $\OMS/cmsy/m/n/12 f\OML/cmm/m/it/12 a[];  a[]; [] ;  a[]\OMS/cmsy
 /m/n/12 g$\T1/lmr/m/n/12 ,
  []
 
-<img/graph-connected.png, id=2043, 183.68625pt x 184.69pt>
+<img/graph-connected.png, id=2103, 183.68625pt x 184.69pt>
 File: img/graph-connected.png Graphic file (type png)
 <use img/graph-connected.png>
 Package luatex.def Info: img/graph-connected.png  used on input line 266.
 (luatex.def)             Requested size: 142.26378pt x 143.05153pt.
-<img/graph-not-connected.png, id=2044, 165.61874pt x 164.615pt>
+<img/graph-not-connected.png, id=2104, 165.61874pt x 164.615pt>
 File: img/graph-not-connected.png Graphic file (type png)
 <use img/graph-not-connected.png>
 Package luatex.def Info: img/graph-not-connected.png  used on input line 273.
@@ -1823,12 +1823,12 @@ Missing character: There is no ’ (U+2019) in font ec-lmr12!
 [89
 Missing character: There is no ’ (U+2019) in font ec-lmr12!
 ]
-<img/Jacobi.png, id=2067, 450.68375pt x 452.69125pt>
+<img/Jacobi.png, id=2127, 450.68375pt x 452.69125pt>
 File: img/Jacobi.png Graphic file (type png)
 <use img/Jacobi.png>
 Package luatex.def Info: img/Jacobi.png  used on input line 455.
 (luatex.def)             Requested size: 199.16928pt x 200.0551pt.
-<img/gs2.png, id=2068, 898.35625pt x 258.9675pt>
+<img/gs2.png, id=2128, 898.35625pt x 258.9675pt>
 File: img/gs2.png Graphic file (type png)
 <use img/gs2.png>
 Package luatex.def Info: img/gs2.png  used on input line 487.
@@ -1851,13 +1851,13 @@ Capitolo 9.
 warning  (pdf backend): ignoring duplicate destination with the name 'equation.9
 .1'
 ]
-<img/gs1.png, id=2098, 904.37875pt x 477.785pt>
+<img/gs1.png, id=2159, 904.37875pt x 477.785pt>
 File: img/gs1.png Graphic file (type png)
 <use img/gs1.png>
 Package luatex.def Info: img/gs1.png  used on input line 90.
 (luatex.def)             Requested size: 199.16928pt x 105.21509pt.
  [94<./img/gs1.png>] [95] [96]
-<img/gs3.png, id=2118, 681.54625pt x 389.455pt>
+<img/gs3.png, id=2179, 681.54625pt x 389.455pt>
 File: img/gs3.png Graphic file (type png)
 <use img/gs3.png>
 Package luatex.def Info: img/gs3.png  used on input line 210.
@@ -1868,7 +1868,7 @@ Overfull \hbox (4.99998pt too wide) in paragraph at lines 210--212
  []
 
 [97<./img/gs3.png>]
-<img/gs4.png, id=2127, 618.31pt x 312.16624pt>
+<img/gs4.png, id=2187, 618.31pt x 312.16624pt>
 File: img/gs4.png Graphic file (type png)
 <use img/gs4.png>
 Package luatex.def Info: img/gs4.png  used on input line 265.
@@ -1878,7 +1878,7 @@ Overfull \hbox (4.99998pt too wide) in paragraph at lines 265--267
  [][] 
  []
 
-<img/gs5.png, id=2128, 607.26875pt x 319.1925pt>
+<img/gs5.png, id=2188, 607.26875pt x 319.1925pt>
 File: img/gs5.png Graphic file (type png)
 <use img/gs5.png>
 Package luatex.def Info: img/gs5.png  used on input line 272.
@@ -1889,7 +1889,7 @@ Overfull \hbox (4.99998pt too wide) in paragraph at lines 272--274
  []
 
 [98<./img/gs4.png><./img/gs5.png>]
-<img/gs6.png, id=2139, 762.85pt x 407.5225pt>
+<img/gs6.png, id=2199, 762.85pt x 407.5225pt>
 File: img/gs6.png Graphic file (type png)
 <use img/gs6.png>
 Package luatex.def Info: img/gs6.png  used on input line 361.
@@ -1900,7 +1900,7 @@ Capitolo 10.
 [101
 
 ] [102]
-<img/exampleADI.png, id=2162, 761.84625pt x 232.87pt>
+<img/exampleADI.png, id=2222, 761.84625pt x 232.87pt>
 File: img/exampleADI.png Graphic file (type png)
 <use img/exampleADI.png>
 Package luatex.def Info: img/exampleADI.png  used on input line 141.
@@ -1932,7 +1932,7 @@ Capitolo 11.
 [109
 
 ] [110]
-<img/gradient1.png, id=2206, 620.3175pt x 260.975pt>
+<img/gradient1.png, id=2267, 620.3175pt x 260.975pt>
 File: img/gradient1.png Graphic file (type png)
 <use img/gradient1.png>
 Package luatex.def Info: img/gradient1.png  used on input line 143.
@@ -1953,17 +1953,17 @@ LaTeX Warning: Reference `eq:errore3' on page 114 undefined on input line 331.
 [114]
 Missing character: There is no ’ (U+2019) in font ec-lmr12!
 Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<img/gradient2.png, id=2257, 607.26875pt x 406.51875pt>
+<img/gradient2.png, id=2317, 607.26875pt x 406.51875pt>
 File: img/gradient2.png Graphic file (type png)
 <use img/gradient2.png>
 Package luatex.def Info: img/gradient2.png  used on input line 351.
 (luatex.def)             Requested size: 170.71652pt x 114.27728pt.
-<img/gradient3.png, id=2258, 993.7125pt x 428.60126pt>
+<img/gradient3.png, id=2318, 993.7125pt x 428.60126pt>
 File: img/gradient3.png Graphic file (type png)
 <use img/gradient3.png>
 Package luatex.def Info: img/gradient3.png  used on input line 357.
 (luatex.def)             Requested size: 213.39566pt x 92.03629pt.
-<img/gradient4.png, id=2259, 850.17625pt x 529.98pt>
+<img/gradient4.png, id=2319, 850.17625pt x 529.98pt>
 File: img/gradient4.png Graphic file (type png)
 <use img/gradient4.png>
 Package luatex.def Info: img/gradient4.png  used on input line 367.
@@ -1971,12 +1971,12 @@ Package luatex.def Info: img/gradient4.png  used on input line 367.
 [115
 Missing character: There is no ’ (U+2019) in font ec-lmr12!
 <./img/gradient2.png><./img/gradient3.png><./img/gradient4.png>]
-<img/gradient5.png, id=2271, 512.91624pt x 505.89pt>
+<img/gradient5.png, id=2331, 512.91624pt x 505.89pt>
 File: img/gradient5.png Graphic file (type png)
 <use img/gradient5.png>
 Package luatex.def Info: img/gradient5.png  used on input line 383.
 (luatex.def)             Requested size: 142.26378pt x 140.31279pt.
-<img/gradient6.png, id=2272, 976.64874pt x 207.77625pt>
+<img/gradient6.png, id=2332, 976.64874pt x 207.77625pt>
 File: img/gradient6.png Graphic file (type png)
 <use img/gradient6.png>
 Package luatex.def Info: img/gradient6.png  used on input line 391.
@@ -2024,7 +2024,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 [119
 
 ] [120] [121]
-<img/Arnoldi_matrix.png, id=2348, 402.50375pt x 189.70876pt>
+<img/Arnoldi_matrix.png, id=2408, 402.50375pt x 189.70876pt>
 File: img/Arnoldi_matrix.png Graphic file (type png)
 <use img/Arnoldi_matrix.png>
 Package luatex.def Info: img/Arnoldi_matrix.png  used on input line 183.
@@ -2034,7 +2034,7 @@ Package luatex.def Info: img/Arnoldi_matrix.png  used on input line 183.
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 [122]
-<img/Arnoldi_matrix2.png, id=2361, 574.145pt x 261.97874pt>
+<img/Arnoldi_matrix2.png, id=2421, 574.145pt x 261.97874pt>
 File: img/Arnoldi_matrix2.png Graphic file (type png)
 <use img/Arnoldi_matrix2.png>
 Package luatex.def Info: img/Arnoldi_matrix2.png  used on input line 216.
@@ -2054,7 +2054,7 @@ Overfull \hbox (3.30502pt too wide) detected at line 82
 [] > k[]  :
  []
 
-<img/wielandt.png, id=2426, 1179.40625pt x 814.04124pt>
+<img/wielandt.png, id=2487, 1179.40625pt x 814.04124pt>
 File: img/wielandt.png Graphic file (type png)
 <use img/wielandt.png>
 Package luatex.def Info: img/wielandt.png  used on input line 91.
@@ -2064,13 +2064,13 @@ Package luatex.def Info: img/wielandt.png  used on input line 91.
 ]
 Capitolo 14.
 [133]
-<img/chebyshev1.png, id=2442, 1195.46625pt x 641.39626pt>
+<img/chebyshev1.png, id=2503, 1195.46625pt x 641.39626pt>
 File: img/chebyshev1.png Graphic file (type png)
 <use img/chebyshev1.png>
 Package luatex.def Info: img/chebyshev1.png  used on input line 80.
 (luatex.def)             Requested size: 284.52756pt x 152.65616pt.
  [134]
-<img/chebyshev2.png, id=2448, 1576.89125pt x 834.11626pt>
+<img/chebyshev2.png, id=2508, 1576.89125pt x 834.11626pt>
 File: img/chebyshev2.png Graphic file (type png)
 <use img/chebyshev2.png>
 Package luatex.def Info: img/chebyshev2.png  used on input line 103.
@@ -2092,7 +2092,7 @@ Missing character: There is no ’ (U+2019) in font ec-lmr12!
 [138]
 Missing character: There is no ’ (U+2019) in font ec-lmr12!
 Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<img/coarse-mesh1.png, id=2469, 1068.99374pt x 466.74374pt>
+<img/coarse-mesh1.png, id=2529, 1068.99374pt x 466.74374pt>
 File: img/coarse-mesh1.png Graphic file (type png)
 <use img/coarse-mesh1.png>
 Package luatex.def Info: img/coarse-mesh1.png  used on input line 116.
@@ -2197,74 +2197,43 @@ Overfull \hbox (26.06609pt too wide) in paragraph at lines 3--3
 |[]\T1/lmr/bx/n/17.28 Equa-zio-ne Integro-Differenziale del Tra-spor-to Neu-
  []
 
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[147
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-] [148]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[149
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-]
-<img/integrodifferential1.png, id=2541, 191.71625pt x 194.7275pt>
+[147] [148] [149]
+<img/integrodifferential1.png, id=2601, 191.71625pt x 194.7275pt>
 File: img/integrodifferential1.png Graphic file (type png)
 <use img/integrodifferential1.png>
 Package luatex.def Info: img/integrodifferential1.png  used on input line 159.
 (luatex.def)             Requested size: 133.57458pt x 135.68135pt.
-
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<img/integrodifferential2.png, id=2542, 167.62625pt x 197.73875pt>
+<img/integrodifferential2.png, id=2602, 167.62625pt x 197.73875pt>
 File: img/integrodifferential2.png Graphic file (type png)
 <use img/integrodifferential2.png>
 Package luatex.def Info: img/integrodifferential2.png  used on input line 184.
 (luatex.def)             Requested size: 89.04745pt x 105.0424pt.
-[150
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<./img/integrodifferential1.png><./img/integrodifferential2.png>]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-
+ [150<./img/integrodifferential1.png><./img/integrodifferential2.png>]
 Overfull \hbox (9.74763pt too wide) detected at line 209
 [][][][][]
  []
 
-<img/integrodifferential3.png, id=2558, 165.61874pt x 192.72pt>
+<img/integrodifferential3.png, id=2618, 165.61874pt x 192.72pt>
 File: img/integrodifferential3.png Graphic file (type png)
 <use img/integrodifferential3.png>
 Package luatex.def Info: img/integrodifferential3.png  used on input line 212.
 (luatex.def)             Requested size: 89.04745pt x 103.61731pt.
-<img/integrodifferential4.png, id=2561, 513.92pt x 255.95625pt>
+<img/integrodifferential4.png, id=2621, 513.92pt x 255.95625pt>
 File: img/integrodifferential4.png Graphic file (type png)
 <use img/integrodifferential4.png>
 Package luatex.def Info: img/integrodifferential4.png  used on input line 256.
 (luatex.def)             Requested size: 318.66948pt x 158.71466pt.
-[151
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<./img/integrodifferential3.png>]
+[151<./img/integrodifferential3.png>]
 Overfull \hbox (8.98956pt too wide) in paragraph at lines 263--263
 |[]\T1/lmr/bx/n/14.4 Equi-va-len-za tra equa-zio-ne del tra-spor-to neu-tro-ni-c
 o e equa-
  []
 
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[152
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<./img/integrodifferential4.png>]
+[152<./img/integrodifferential4.png>]
 
 LaTeX Warning: Reference `eq:trasporto_energia' on page 153 undefined on input 
 line 326.
 
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
 
 Overfull \hbox (19.28897pt too wide) in paragraph at lines 354--355
 \T1/lmr/m/n/12 L'e-qua-zio-ne integro-differenziale del tra-spor-to neu-tro-ni-c
@@ -2286,50 +2255,17 @@ OT1/cmr/m/n/12 ) = [][] [](\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; [][] \OMS/cmsy
 \OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
  []
 
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<img/legendre1.png, id=2595, 369.38pt x 252.945pt>
+<img/legendre1.png, id=2655, 369.38pt x 252.945pt>
 File: img/legendre1.png Graphic file (type png)
 <use img/legendre1.png>
 Package luatex.def Info: img/legendre1.png  used on input line 374.
 (luatex.def)             Requested size: 83.92606pt x 57.4698pt.
-<img/legendre2.png.png, id=2596, 484.81125pt x 387.4475pt>
+<img/legendre2.png.png, id=2656, 484.81125pt x 387.4475pt>
 File: img/legendre2.png.png Graphic file (type png)
 <use img/legendre2.png.png>
 Package luatex.def Info: img/legendre2.png.png  used on input line 388.
 (luatex.def)             Requested size: 214.81836pt x 171.67755pt.
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[153
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[154
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-<./img/legendre1.png><./img/legendre2.png.png>]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmbx12!
-Missing character: There is no ’ (U+2019) in font ec-lmbx12!
-Missing character: There is no ’ (U+2019) in font ec-lmbx12!
-[155
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmbx12!
-]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[156
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-]
+[153] [154<./img/legendre1.png><./img/legendre2.png.png>] [155] [156]
 Overfull \hbox (1.01183pt too wide) in paragraph at lines 560--561
 \T1/lmr/m/n/12 Par-tia-mo dal-l'e-qua-zio-ne di tra-spor-to integro-differenzial
 e sta-zio-na-ria e mo-no-ci-ne-ti-ca, scrit-
@@ -2396,44 +2332,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 823.
 
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[162
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[163
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-]
+[162] [163]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 877.
@@ -2455,21 +2354,7 @@ L/cmm/m/it/12 x\OT1/cmr/m/n/12 ) [] + \OML/cmm/m/it/12 s[]\OT1/cmr/m/n/12 (\OML
 m/m/it/12 ; \OT1/cmr/m/n/12 1\OML/cmm/m/it/12 :
  []
 
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[164
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
+[164]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 947.
@@ -2482,21 +2367,331 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 947.
 
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-[165
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-] [166]
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-) [167
-Missing character: There is no ’ (U+2019) in font ec-lmr12!
-] (./MAIN-MetodiNumerici.aux)
+[165] [166]
+Underfull \hbox (badness 10000) in paragraph at lines 1058--1059
+[]\T1/lmr/m/n/12 L'e-qua-zio-ne di tra-spor-to integro-
+ []
+
+[167]
+<img/55-1.png, id=2834, 399.4925pt x 320.19624pt>
+File: img/55-1.png Graphic file (type png)
+<use img/55-1.png>
+Package luatex.def Info: img/55-1.png  used on input line 1064.
+(luatex.def)             Requested size: 142.26378pt x 114.02467pt.
+<img/55-2.png, id=2837, 411.5375pt x 246.9225pt>
+File: img/55-2.png Graphic file (type png)
+<use img/55-2.png>
+Package luatex.def Info: img/55-2.png  used on input line 1116.
+(luatex.def)             Requested size: 142.26378pt x 85.3579pt.
+ [168<./img/55-1.png><./img/55-2.png>] [169]
+Overfull \hbox (33.8705pt too wide) detected at line 1207
+[][] \OT1/cmr/m/n/12 = [] \OMS/cmsy/m/n/12 ^^@ \OML/cmm/m/it/12 s[][];  s[] \OT
+1/cmr/m/n/12 = \OMS/cmsy/m/n/12 j[] ^^@ [][]j\OML/cmm/m/it/12 ;  dV[] \OT1/cmr/
+m/n/12 = \OML/cmm/m/it/12 s[] d\OT1/cmr/m/n/12 
+ \OML/cmm/m/it/12 ds[];
+ []
+
+
+Overfull \hbox (52.25255pt too wide) detected at line 1211
+[] \OT1/cmr/m/n/12 = [] = []\OML/cmm/m/it/12 ;  d\OT1/cmr/m/n/12 
+ \OML/cmm/m/it/12 ds[] \OT1/cmr/m/n/12 = [] = []\OML/cmm/m/it/12 :
+ []
+
+<img/55-3.png, id=2866, 526.96875pt x 335.2525pt>
+File: img/55-3.png Graphic file (type png)
+<use img/55-3.png>
+Package luatex.def Info: img/55-3.png  used on input line 1215.
+(luatex.def)             Requested size: 142.26378pt x 90.50914pt.
+[170<./img/55-3.png>]
+<img/55-4.png, id=2879, 286.06876pt x 293.095pt>
+File: img/55-4.png Graphic file (type png)
+<use img/55-4.png>
+Package luatex.def Info: img/55-4.png  used on input line 1266.
+(luatex.def)             Requested size: 128.0374pt x 131.18044pt.
+ [171<./img/55-4.png>]
+Missing character: There is no “ (U+201C) in font ec-lmr12!
+Missing character: There is no ” (U+201D) in font ec-lmr12!
+Missing character: There is no “ (U+201C) in font ec-lmr12!
+Missing character: There is no ” (U+201D) in font ec-lmr12!
+[172]
+<img/55-5.png, id=2909, 679.53876pt x 357.335pt>
+File: img/55-5.png Graphic file (type png)
+<use img/55-5.png>
+Package luatex.def Info: img/55-5.png  used on input line 1326.
+(luatex.def)             Requested size: 216.43033pt x 113.81102pt.
+<img/55-6.png, id=2910, 827.09pt x 272.01625pt>
+File: img/55-6.png Graphic file (type png)
+<use img/55-6.png>
+Package luatex.def Info: img/55-6.png  used on input line 1332.
+(luatex.def)             Requested size: 259.53772pt x 85.35826pt.
+
+Overfull \hbox (36.91566pt too wide) in paragraph at lines 1332--1334
+ [][] 
+ []
+
+[173
+Missing character: There is no “ (U+201C) in font ec-lmr12!
+Missing character: There is no ” (U+201D) in font ec-lmr12!
+<./img/55-5.png><./img/55-6.png>]) (./lastchapter.tex [174]
+Capitolo 18.
+[175
+
+] [176]
+<img/61.png, id=2967, 441.65pt x 345.29pt>
+File: img/61.png Graphic file (type png)
+<use img/61.png>
+Package luatex.def Info: img/61.png  used on input line 116.
+(luatex.def)             Requested size: 142.26378pt x 111.22212pt.
+ [177<./img/61.png>]
+Overfull \hbox (29.94453pt too wide) detected at line 165
+[][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E; \OT1/cmr/m/
+n/12 ) + [](\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/
+m/n/12 (\OML/cmm/m/it/12 x; E; \OT1/cmr/m/n/12 ) = [][] [][] [](\OML/cmm/m/it
+/12 x; E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E; []\OT1/cmr/m/n/12 ) \OML/cmm
+/m/it/12 \OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E[]; []\OT1/cmr/m/n/12 ) \OML/c
+mm/m/it/12 dE[] d\OT1/cmr/m/n/12 
+[] + \OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E; \OT1/cmr/m/n/12
+ )\OML/cmm/m/it/12 ;
+ []
+
+
+Overfull \hbox (220.9864pt too wide) detected at line 183
+[][][][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr/m/
+n/12 ) + [][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr
+/m/n/12 ) + [](\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 []\OT1
+/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) = [][] [](\OML/cmm/m/it/12
+ x; E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12
+ []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
+dE[] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 [];  \OT1/cmr/m/n/12 (\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 = 0\OML/cmm/m/it/12 ; [] ; \OMS/cmsy/m/n/12 1\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
+ []
+
+[178]
+Overfull \hbox (143.62694pt too wide) detected at line 195
+[][][]\OMS/cmsy/m/n/12 ^^@\OT1/cmr/m/n/12 i\OML/cmm/m/it/12 B[]'[]\OT1/cmr/m/n/
+12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 i\
+OML/cmm/m/it/12 B[]'[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) + [
+](\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML
+/cmm/m/it/12 E\OT1/cmr/m/n/12 ) = [][] [](\OML/cmm/m/it/12 E[] \OMS/cmsy/m/n/1
+2 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\O
+ML/cmm/m/it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cmr/m/n/12 + \OM
+L/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/
+it/12 [];  \OT1/cmr/m/n/12 (\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 = 0\OML/cmm/m/i
+t/12 ; [] ; \OMS/cmsy/m/n/12 1\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
+ []
+
+
+Overfull \hbox (43.26616pt too wide) detected at line 215
+\OT1/cmr/m/n/12 ([](\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ^^@
+ \OT1/cmr/m/n/12 i\OML/cmm/m/it/12 B\OT1/cmr/m/n/12 ) [](2\OML/cmm/m/it/12 n \
+OT1/cmr/m/n/12 + 1)\OML/cmm/m/it/12 P[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 \OT1/
+cmr/m/n/12 )\OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n
+/12 ) = [](2\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 + 1)\OML/cmm/m/it/12 P[]\OT1/cmr
+/m/n/12 (\OML/cmm/m/it/12 \OT1/cmr/m/n/12 ) [][] [](\OML/cmm/m/it/12 x; E[] \
+OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/
+cmr/m/n/12 (\OML/cmm/m/it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cm
+r/m/n/12 + \OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12
+ )\OML/cmm/m/it/12 :
+ []
+
+
+Overfull \hbox (91.47144pt too wide) detected at line 220
+[][][]\OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
+'[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) = [] [] [][] []\OML/cmm
+/m/it/12 d \OMS/cmsy/m/n/12  [][] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E[] \O
+MS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/c
+mr/m/n/12 (\OML/cmm/m/it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cmr
+/m/n/12 + []\OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/1
+2 ) [][] []\OML/cmm/m/it/12 d:
+ []
+
+
+Overfull \hbox (150.79503pt too wide) detected at line 230
+[][][]\OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
+'[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) = [](2\OML/cmm/m/it/12 
+n \OT1/cmr/m/n/12 + 1) \OML/cmm/m/it/12 A[]  [] [][] \OT1/cmr/m/n/12 [](\OML/c
+mm/m/it/12 E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/
+m/it/12 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it
+/12 dE[] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 
+E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 A[]  [] ;  \OT1/cmr/m/n/12 (\OML/cmm/m/it/1
+2 l \OT1/cmr/m/n/12 = 0\OML/cmm/m/it/12 ; [] ; L\OT1/cmr/m/n/12 ;  \OML/cmm/m/i
+t/12 N \U/msa/m/n/12 6 \OML/cmm/m/it/12 L\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
+ []
+
+[179]
+Missing character: There is no “ (U+201C) in font ec-lmr12!
+Missing character: There is no ” (U+201D) in font ec-lmr12!
+Missing character: There is no “ (U+201C) in font ec-lmr12!
+Missing character: There is no ” (U+201D) in font ec-lmr12!
+
+Overfull \hbox (183.41957pt too wide) detected at line 253
+[][][]\OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
+'[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) = \OML/cmm/m/it/12 A[] 
+ [] [][] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m
+/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12
+ E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cmr/m/n/12 + 3\OML/cmm/m/it/12
+ A[]  [] [][] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E[] \OMS/cmsy/m/n/12 ! \OML/
+cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/
+it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cmr/m/n/12 + \OML/cmm/m/i
+t/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 A[]
+  [] ;
+ []
+
+[180
+Missing character: There is no “ (U+201C) in font ec-lmr12!
+Missing character: There is no ” (U+201D) in font ec-lmr12!
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 278.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 278.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 278.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 278.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 278.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 278.
+
+[181]
+Overfull \hbox (106.98409pt too wide) detected at line 309
+[] []\OT1/cmr/m/n/12 (2\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 + 1) [][] \OML/cmm/m/
+it/12  []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/1
+2 P[]\OT1/cmr/m/n/12 (2\OML/cmm/m/it/12  \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 
+1)\OML/cmm/m/it/12 P[]\OT1/cmr/m/n/12 (2\OML/cmm/m/it/12  \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 1) \OML/cmm/m/it/12 d \OT1/cmr/m/n/12 = [] [] \OML/cmm/m/it/12 ;
+ []
+
+
+Overfull \hbox (171.42447pt too wide) detected at line 319
+[][][][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
+2 ) + [][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
+2 ) \OMS/cmsy/m/n/12  []\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 
+x\OT1/cmr/m/n/12 ) + 2[](\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
+[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) = [](2\OML/cmm/m/it/12 
+l \OT1/cmr/m/n/12 + 1) \OML/cmm/m/it/12 p[] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/1
+2 x\OT1/cmr/m/n/12 ) [](2\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 + 1) [] \OML/cmm/m/
+it/12 ;
+ []
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 334.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 334.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 334.
+
+[182]
+Overfull \hbox (8.32118pt too wide) detected at line 351
+[][][]\OML/cmm/m/it/12 [][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; []\OT1/cmr/m
+/n/12 ) + [](\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/
+n/12 (\OML/cmm/m/it/12 x; []\OT1/cmr/m/n/12 ) = [] [] \OML/cmm/m/it/12 w[] \O
+T1/cmr/m/n/12 (\OML/cmm/m/it/12 x; []\OT1/cmr/m/n/12 ) + \OML/cmm/m/it/12 S\OT
+1/cmr/m/n/12 (\OML/cmm/m/it/12 x; []\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ;  \OT1/
+cmr/m/n/12 (\OML/cmm/m/it/12 m \OT1/cmr/m/n/12 = 1\OML/cmm/m/it/12 ; \OT1/cmr/m
+/n/12 2\OML/cmm/m/it/12 ; [] ; M\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
+ []
+
+[183]
+Overfull \hbox (4.08694pt too wide) detected at line 387
+[][][]\OML/cmm/m/it/12 [][] \OT1/cmr/m/n/12 + [] \OML/cmm/m/it/12 \OT1/cmr/m
+/n/12 (\OML/cmm/m/it/12 x[]; []\OT1/cmr/m/n/12 ) = \OML/cmm/m/it/12 q\OT1/cmr/
+m/n/12 (\OML/cmm/m/it/12 x[]; []\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ;  \OT1/cmr/
+m/n/12 (\OML/cmm/m/it/12 m \OT1/cmr/m/n/12 = 1\OML/cmm/m/it/12 ; [] ; M\OT1/cmr
+/m/n/12 ;  \OML/cmm/m/it/12 i \OT1/cmr/m/n/12 = 1\OML/cmm/m/it/12 ; [] ; I\OT1/
+cmr/m/n/12 )\OML/cmm/m/it/12 :
+ []
+
+[184]
+Overfull \hbox (43.32349pt too wide) detected at line 434
+[][][][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
+2 ) + [][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
+2 ) + [](\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 []\OT1/cmr/m/n/
+12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) = [](\OML/cmm/m/it/12 x\OT1/cmr/m/n/12
+ ) \OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OM
+L/cmm/m/it/12 [] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 S[]\OT1/cmr/m/n/12 (\OML/c
+mm/m/it/12 x\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ;  \OT1/cmr/m/n/12 (\OML/cmm/m/it
+/12 l \OT1/cmr/m/n/12 = 0\OML/cmm/m/it/12 ; \OT1/cmr/m/n/12 1\OML/cmm/m/it/12 ; [] ; M \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 1)\OML/cmm/m/it/12 ;
+ []
+
+[185]
+Overfull \hbox (5.0656pt too wide) detected at line 462
+[][][]\OML/cmm/m/it/12 [] [] \OT1/cmr/m/n/12 + [] [] + \OML/cmm/m/it/12 V[] []
+ \OT1/cmr/m/n/12 = 0\OML/cmm/m/it/12 ;
+ []
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 481.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 481.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 481.
+
+[186]
+Overfull \hbox (34.73343pt too wide) detected at line 497
+[][][]\OML/cmm/m/it/12 [][] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 [][] \OT1/cmr/
+m/n/12 + \OML/cmm/m/it/12 [][] \OT1/cmr/m/n/12 + [] \OML/cmm/m/it/12 [] \OT1
+/cmr/m/n/12 = \OML/cmm/m/it/12 q[];
+ []
+
+[187] [188]
+Overfull \hbox (256.01479pt too wide) detected at line 563
+[][][][] \OMS/cmsy/m/n/12  r\OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/1
+2 r\OML/cmm/m/it/12 ; []; E\OT1/cmr/m/n/12 ) + [](\OT1/cmr/bx/n/12 r\OML/cmm/m
+/it/12 ; E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/12
+ r\OML/cmm/m/it/12 ; []; E\OT1/cmr/m/n/12 ) = [][] \OML/cmm/m/it/12 dE[] [][] \
+OT1/cmr/m/n/12 [](\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; [][] \OMS/cmsy/m/n/12 ! []\OML/cmm/m/it/12 ; E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; [][]; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 d[][] \OT1/cmr/m/n/12 + [][] [][] \OML/cmm/m/it/12 dE[] [][] \OT1/cmr/m/n/12 [](\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; [][]; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 d[][];
+ []
+
+[189]
+Overfull \hbox (13.33173pt too wide) detected at line 583
+[][][]\OML/cmm/m/it/12 Q[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 s; []\OT1/cmr/m/n/1
+2 ) = [] [][] [](\OML/cmm/m/it/12 s; [][] \OMS/cmsy/m/n/12 ! []\OT1/cmr/m/n/12
+ ) \OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 s; [][]\OT1/cmr/m/n/12
+ ) \OML/cmm/m/it/12 d[][] \OT1/cmr/m/n/12 + [][] [] \OML/cmm/m/it/12 \OT1/cmr/
+m/n/12 [](\OML/cmm/m/it/12 s\OT1/cmr/m/n/12 ) [][] \OML/cmm/m/it/12 []\OT1/cm
+r/m/n/12 (\OML/cmm/m/it/12 s; [][]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 d[][];
+ []
+
+
+Overfull \hbox (49.82013pt too wide) detected at line 608
+[][][]\OML/cmm/m/it/12 Q[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 s\OT1/cmr/m/n/12 ) 
+= [] [] \OML/cmm/m/it/12 w[] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 s; [][] \OMS/
+cmsy/m/n/12 ! [][]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/c
+mm/m/it/12 s; [][]\OT1/cmr/m/n/12 ) + [][] [] [] \OML/cmm/m/it/12 w[] \OT1/cmr
+/m/n/12 [](\OML/cmm/m/it/12 s\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 []\OT1/cmr/m/
+n/12 (\OML/cmm/m/it/12 s; [][]\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ;
+ []
+
+[190]
+Overfull \hbox (22.66406pt too wide) detected at line 624
+[][][]\OT1/cmr/m/n/12 [] = [] [][] [](\OT1/cmr/bx/n/12 r\OT1/cmr/m/n/12 ) \OM
+L/cmm/m/it/12 dA;  Q[] \OT1/cmr/m/n/12 = [] [][] \OML/cmm/m/it/12 Q[]\OT1/cmr/m
+/n/12 (\OT1/cmr/bx/n/12 r\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dA \OT1/cmr/m/n/12 
+= [] [] \OML/cmm/m/it/12 :
+ []
+
+[191]) [192] [193] (./MAIN-MetodiNumerici.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -2508,90 +2703,22 @@ LaTeX Warning: There were undefined references.
 
 LaTeX Warning: There were multiply-defined labels.
 
-
-Package rerunfilecheck Warning: File `MAIN-MetodiNumerici.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `MAIN-MetodiNumerici.out':
-(rerunfilecheck)             Before: ADA920FD0E608B5583A99E1672888E25;36847
-(rerunfilecheck)             After:  1A78BCC90398FAE03C67AF74D181468F;36748.
+Package rerunfilecheck Info: File `MAIN-MetodiNumerici.out' has not changed.
+(rerunfilecheck)             Checksum: 683E460CFD2595D6322AB08475CC7511;40377.
 )
 
 Here is how much of LuaTeX's memory you used:
- 41109 strings out of 476076
- 745674,1648299 words of node,token memory allocated
- 6360 words of node memory still in use:
-   32 hlist, 2 vlist, 14 rule, 2 glue, 4 kern, 1 sub_mlist, 1 glyph, 1765 attrib
-ute, 66 glue_spec, 883 attribute_list, 2 write, 24 pdf_literal, 3 pdf_action, 24
- pdf_colorstack nodes
-   avail lists: 1:10,2:7562,3:482,4:17286,5:13347,6:150,7:18909,8:144,9:33150,10
+ 41450 strings out of 476076
+ 745718,1648299 words of node,token memory allocated
+ 8041 words of node memory still in use:
+   32 hlist, 2 vlist, 14 rule, 3 glue, 4 kern, 1 sub_mlist, 1 glyph, 2323 attrib
+ute, 66 glue_spec, 1162 attribute_list, 2 write, 24 pdf_literal, 3 pdf_action, 2
+4 pdf_colorstack nodes
+   avail lists: 1:11,2:6725,3:482,4:17286,5:13347,6:149,7:18908,8:144,9:33150,10
 :43,11:1241
- 61068 multiletter control sequences out of 65536+600000
- 133 fonts using 8400767 bytes
+ 61249 multiletter control sequences out of 65536+600000
+ 136 fonts using 8648871 bytes
  98i,19n,113p,1207b,2035s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.51'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.62'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.59'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.57'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.56'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.54'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.53'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.55'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.52'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.48'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.42'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.46'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.44'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.36'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.30'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.33'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.29'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.28'
-
-warning  (pdf backend): unreferenced destination with name 'equation.18.13'
-
-warning  (pdf backend): unreferenced destination with name 'subsection.18.6.2'
-
-warning  (pdf backend): unreferenced destination with name 'subsection.18.6.1'
-
-warning  (pdf backend): unreferenced destination with name 'section.18.6'
-
-warning  (pdf backend): unreferenced destination with name 'section.18.5'
-
-warning  (pdf backend): unreferenced destination with name 'subsection.18.4.1'
-
-warning  (pdf backend): unreferenced destination with name 'section.18.4'
-
-warning  (pdf backend): unreferenced destination with name 'section.18.3'
-
-warning  (pdf backend): unreferenced destination with name 'subsection.18.2.2'
-
-warning  (pdf backend): unreferenced destination with name 'subsection.18.2.1'
-
-warning  (pdf backend): unreferenced destination with name 'section.18.2'
-
-warning  (pdf backend): unreferenced destination with name 'section.18.1'
-
-warning  (pdf backend): unreferenced destination with name 'chapter.18'
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips
 /lm/lm-ts1.enc}</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmb
 x12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx6.pfb>
@@ -2603,28 +2730,30 @@ e/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf
 onts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
 c/amsfonts/cm/cmmib10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
-cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb
-></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/sh
-are/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/tex
-live/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/tex
-mf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/
-fonts/type1/public/amsfonts/latxfont/line10.pfb></usr/share/texmf/fonts/type1/pu
-blic/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></usr/shar
-e/texmf/fonts/type1/public/lm/lmbxi10.pfb></usr/share/texmf/fonts/type1/public/l
-m/lmcsc10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texm
-f/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.p
-fb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type
-1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/
-share/texmf/fonts/type1/public/lm/lmtk10.pfb></usr/share/texmf/fonts/type1/publi
-c/lm/lmtt10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt12.pfb></usr/share/t
-exmf/fonts/type1/public/lm/lmtti10.pfb></usr/share/texlive/texmf-dist/fonts/type
-1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/
-public/amsfonts/symbols/msbm10.pfb>
-Output written on MAIN-MetodiNumerici.pdf (167 pages, 5252052 bytes).
+onts/cmextra/cmmib8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cm
+r12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><
+/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/latxfont/line10.pfb></usr/share/texmf/fonts/type1/publ
+ic/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></usr/share/
+texmf/fonts/type1/public/lm/lmbxi10.pfb></usr/share/texmf/fonts/type1/public/lm/
+lmcsc10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/
+fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb
+></usr/share/texmf/fonts/type1/public/lm/lmr7.pfb></usr/share/texmf/fonts/type1/
+public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fonts/type1/public/lm
+/lmtk10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texmf
+/fonts/type1/public/lm/lmtt12.pfb></usr/share/texmf/fonts/type1/public/lm/lmtti1
+0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.
+pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pf
+b>
+Output written on MAIN-MetodiNumerici.pdf (193 pages, 5825842 bytes).
 
-PDF statistics: 2964 PDF objects out of 2984 (max. 8388607)
- 2595 compressed objects within 26 object streams
- 1304 named destinations out of 1440 (max. 131072)
- 1608 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 3376 PDF objects out of 3580 (max. 8388607)
+ 2961 compressed objects within 30 object streams
+ 1438 named destinations out of 1440 (max. 131072)
+ 1704 words of extra memory for PDF output out of 10000 (max. 100000000)
 
