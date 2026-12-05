@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=lualatex 2026.5.22)  5 DEC 2026 11:17
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=lualatex 2026.5.22)  5 DEC 2026 17:32
  restricted system commands enabled.
 **MAIN-MetodiNumerici.tex
 (./MAIN-MetodiNumerici.tex
@@ -2441,7 +2441,7 @@ Capitolo 18.
 File: img/61.png Graphic file (type png)
 <use img/61.png>
 Package luatex.def Info: img/61.png  used on input line 116.
-(luatex.def)             Requested size: 142.26378pt x 111.22212pt.
+(luatex.def)             Requested size: 199.16928pt x 155.71625pt.
  [177<./img/61.png>]
 Overfull \hbox (29.94453pt too wide) detected at line 165
 [][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E; \OT1/cmr/m/
@@ -2455,18 +2455,12 @@ mm/m/it/12 dE[] d\OT1/cmr/m/n/12
  []
 
 
-Overfull \hbox (220.9864pt too wide) detected at line 183
-[][][][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr/m/
-n/12 ) + [][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr
-/m/n/12 ) + [](\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 []\OT1
-/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) = [][] [](\OML/cmm/m/it/12
- x; E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12
- []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
-dE[] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 [];  \OT1/cmr/m/n/12 (\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 = 0\OML/cmm/m/it/12 ; [] ; \OMS/cmsy/m/n/12 1\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
+Overfull \hbox (18.80775pt too wide) detected at line 184
+[][][][][]
  []
 
 [178]
-Overfull \hbox (143.62694pt too wide) detected at line 195
+Overfull \hbox (143.62694pt too wide) detected at line 196
 [][][]\OMS/cmsy/m/n/12 ^^@\OT1/cmr/m/n/12 i\OML/cmm/m/it/12 B[]'[]\OT1/cmr/m/n/
 12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 i\
 OML/cmm/m/it/12 B[]'[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) + [
@@ -2480,7 +2474,7 @@ t/12 ; [] ; \OMS/cmsy/m/n/12 1\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
  []
 
 
-Overfull \hbox (43.26616pt too wide) detected at line 215
+Overfull \hbox (43.26616pt too wide) detected at line 216
 \OT1/cmr/m/n/12 ([](\OML/cmm/m/it/12 x; E\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ^^@
  \OT1/cmr/m/n/12 i\OML/cmm/m/it/12 B\OT1/cmr/m/n/12 ) [](2\OML/cmm/m/it/12 n \
 OT1/cmr/m/n/12 + 1)\OML/cmm/m/it/12 P[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 \OT1/
@@ -2494,18 +2488,7 @@ r/m/n/12 + \OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12
  []
 
 
-Overfull \hbox (91.47144pt too wide) detected at line 220
-[][][]\OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
-'[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) = [] [] [][] []\OML/cmm
-/m/it/12 d \OMS/cmsy/m/n/12  [][] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E[] \O
-MS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/c
-mr/m/n/12 (\OML/cmm/m/it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cmr
-/m/n/12 + []\OML/cmm/m/it/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/1
-2 ) [][] []\OML/cmm/m/it/12 d:
- []
-
-
-Overfull \hbox (150.79503pt too wide) detected at line 230
+Overfull \hbox (150.79503pt too wide) detected at line 232
 [][][]\OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) = [](2\OML/cmm/m/it/12 
 n \OT1/cmr/m/n/12 + 1) \OML/cmm/m/it/12 A[]  [] [][] \OT1/cmr/m/n/12 [](\OML/c
@@ -2523,17 +2506,19 @@ Missing character: There is no ” (U+201D) in font ec-lmr12!
 Missing character: There is no “ (U+201C) in font ec-lmr12!
 Missing character: There is no ” (U+201D) in font ec-lmr12!
 
-Overfull \hbox (183.41957pt too wide) detected at line 253
-[][][]\OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
-'[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) = \OML/cmm/m/it/12 A[] 
- [] [][] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m
-/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12
- E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cmr/m/n/12 + 3\OML/cmm/m/it/12
- A[]  [] [][] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 E[] \OMS/cmsy/m/n/12 ! \OML/
-cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/
-it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[] \OT1/cmr/m/n/12 + \OML/cmm/m/i
-t/12 S\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 A[]
-  [] ;
+Overfull \hbox (11.16609pt too wide) in paragraph at lines 259--260
+[]\T1/lmr/m/n/12 In-tro-du-cen-do $\OML/cmm/m/it/12 I[]\OT1/cmr/m/n/12 (\OML/cm
+m/m/it/12 '[]\OT1/cmr/m/n/12 ) = [][] [](\OML/cmm/m/it/12 E[] \OMS/cmsy/m/n/12
+ ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML
+/cmm/m/it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[]$ \T1/lmr/m/n/12 e $\OML
+/cmm/m/it/12 I[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 ) = [][] [](\OML/cmm/m/it/12 E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dE[]$\T1/lmr/m/n/12 ,
+ []
+
+
+Overfull \hbox (9.20741pt too wide) in paragraph at lines 270--271
+[]\T1/lmr/m/n/12 Dal-la [] si ri-ca-va $\OML/cmm/m/it/12 I[]\OT1/cmr/m/n/12 (\O
+ML/cmm/m/it/12 '[]\OT1/cmr/m/n/12 )$ \T1/lmr/m/n/12 e, so-sti-tuen-do nel-la []
+, usan-do le re-la-zio-ni $\OML/cmm/m/it/12 A[]A[]=A[] \OT1/cmr/m/n/12 =
  []
 
 [180
@@ -2542,62 +2527,48 @@ Missing character: There is no ” (U+201D) in font ec-lmr12!
 ]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 278.
+(hyperref)                removing `math shift' on input line 291.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 278.
+(hyperref)                removing `subscript' on input line 291.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 278.
+(hyperref)                removing `math shift' on input line 291.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 278.
+(hyperref)                removing `math shift' on input line 291.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 278.
+(hyperref)                removing `subscript' on input line 291.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 278.
+(hyperref)                removing `math shift' on input line 291.
 
-[181]
-Overfull \hbox (106.98409pt too wide) detected at line 309
-[] []\OT1/cmr/m/n/12 (2\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 + 1) [][] \OML/cmm/m/
-it/12  []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/1
-2 P[]\OT1/cmr/m/n/12 (2\OML/cmm/m/it/12  \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 
-1)\OML/cmm/m/it/12 P[]\OT1/cmr/m/n/12 (2\OML/cmm/m/it/12  \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 1) \OML/cmm/m/it/12 d \OT1/cmr/m/n/12 = [] [] \OML/cmm/m/it/12 ;
- []
+<img/63.png, id=3032, 348.30125pt x 491.8375pt>
+File: img/63.png Graphic file (type png)
+<use img/63.png>
+Package luatex.def Info: img/63.png  used on input line 300.
+(luatex.def)             Requested size: 142.26378pt x 200.88918pt.
+[181<./img/63.png>] [182]
 
-
-Overfull \hbox (171.42447pt too wide) detected at line 319
-[][][][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
-2 ) + [][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
-2 ) \OMS/cmsy/m/n/12  []\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 
-x\OT1/cmr/m/n/12 ) + 2[](\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 
-[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) = [](2\OML/cmm/m/it/12 
-l \OT1/cmr/m/n/12 + 1) \OML/cmm/m/it/12 p[] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/1
-2 x\OT1/cmr/m/n/12 ) [](2\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 + 1) [] \OML/cmm/m/
-it/12 ;
- []
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 365.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 334.
+(hyperref)                removing `subscript' on input line 365.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 334.
+(hyperref)                removing `math shift' on input line 365.
 
 
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 334.
-
-[182]
-Overfull \hbox (8.32118pt too wide) detected at line 351
+Overfull \hbox (8.32118pt too wide) detected at line 383
 [][][]\OML/cmm/m/it/12 [][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; []\OT1/cmr/m
 /n/12 ) + [](\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/
 n/12 (\OML/cmm/m/it/12 x; []\OT1/cmr/m/n/12 ) = [] [] \OML/cmm/m/it/12 w[] \O
@@ -2608,7 +2579,13 @@ cmr/m/n/12 (\OML/cmm/m/it/12 m \OT1/cmr/m/n/12 = 1\OML/cmm/m/it/12 ; \OT1/cmr/m
  []
 
 [183]
-Overfull \hbox (4.08694pt too wide) detected at line 387
+<img/64-1.png, id=3073, 786.94pt x 207.77625pt>
+File: img/64-1.png Graphic file (type png)
+<use img/64-1.png>
+Package luatex.def Info: img/64-1.png  used on input line 426.
+(luatex.def)             Requested size: 227.62204pt x 60.0982pt.
+ [184<./img/64-1.png>]
+Overfull \hbox (4.08694pt too wide) detected at line 439
 [][][]\OML/cmm/m/it/12 [][] \OT1/cmr/m/n/12 + [] \OML/cmm/m/it/12 \OT1/cmr/m
 /n/12 (\OML/cmm/m/it/12 x[]; []\OT1/cmr/m/n/12 ) = \OML/cmm/m/it/12 q\OT1/cmr/
 m/n/12 (\OML/cmm/m/it/12 x[]; []\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ;  \OT1/cmr/
@@ -2617,8 +2594,8 @@ m/n/12 (\OML/cmm/m/it/12 m \OT1/cmr/m/n/12 = 1\OML/cmm/m/it/12 ; [] ; M\OT1/cmr
 cmr/m/n/12 )\OML/cmm/m/it/12 :
  []
 
-[184]
-Overfull \hbox (43.32349pt too wide) detected at line 434
+[185]
+Overfull \hbox (43.32349pt too wide) detected at line 492
 [][][][][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
 2 ) + [][]\OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/1
 2 ) + [](\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 []\OT1/cmr/m/n/
@@ -2629,33 +2606,40 @@ mm/m/it/12 x\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ;  \OT1/cmr/m/n/12 (\OML/cmm/m/it
 /12 l \OT1/cmr/m/n/12 = 0\OML/cmm/m/it/12 ; \OT1/cmr/m/n/12 1\OML/cmm/m/it/12 ; [] ; M \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 1)\OML/cmm/m/it/12 ;
  []
 
-[185]
-Overfull \hbox (5.0656pt too wide) detected at line 462
+[186]
+<img/64-2.png, id=3110, 452.69125pt x 370.38374pt>
+File: img/64-2.png Graphic file (type png)
+<use img/64-2.png>
+Package luatex.def Info: img/64-2.png  used on input line 523.
+(luatex.def)             Requested size: 170.71652pt x 139.67348pt.
+
+Overfull \hbox (5.0656pt too wide) detected at line 530
 [][][]\OML/cmm/m/it/12 [] [] \OT1/cmr/m/n/12 + [] [] + \OML/cmm/m/it/12 V[] []
  \OT1/cmr/m/n/12 = 0\OML/cmm/m/it/12 ;
  []
 
+[187<./img/64-2.png>]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 481.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 481.
+(hyperref)                removing `math shift' on input line 553.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 481.
+(hyperref)                removing `subscript' on input line 553.
 
-[186]
-Overfull \hbox (34.73343pt too wide) detected at line 497
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 553.
+
+
+Overfull \hbox (34.73343pt too wide) detected at line 569
 [][][]\OML/cmm/m/it/12 [][] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 [][] \OT1/cmr/
 m/n/12 + \OML/cmm/m/it/12 [][] \OT1/cmr/m/n/12 + [] \OML/cmm/m/it/12 [] \OT1
 /cmr/m/n/12 = \OML/cmm/m/it/12 q[];
  []
 
-[187] [188]
-Overfull \hbox (256.01479pt too wide) detected at line 563
+[188] [189]
+Overfull \hbox (256.01479pt too wide) detected at line 635
 [][][][] \OMS/cmsy/m/n/12  r\OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/1
 2 r\OML/cmm/m/it/12 ; []; E\OT1/cmr/m/n/12 ) + [](\OT1/cmr/bx/n/12 r\OML/cmm/m
 /it/12 ; E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/12
@@ -2663,8 +2647,8 @@ Overfull \hbox (256.01479pt too wide) detected at line 563
 OT1/cmr/m/n/12 [](\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; [][] \OMS/cmsy/m/n/12 ! []\OML/cmm/m/it/12 ; E[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 E\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; [][]; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 d[][] \OT1/cmr/m/n/12 + [][] [][] \OML/cmm/m/it/12 dE[] [][] \OT1/cmr/m/n/12 [](\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 \OT1/cmr/m/n/12 (\OT1/cmr/bx/n/12 r\OML/cmm/m/it/12 ; [][]; E[]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 d[][];
  []
 
-[189]
-Overfull \hbox (13.33173pt too wide) detected at line 583
+[190]
+Overfull \hbox (13.33173pt too wide) detected at line 655
 [][][]\OML/cmm/m/it/12 Q[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 s; []\OT1/cmr/m/n/1
 2 ) = [] [][] [](\OML/cmm/m/it/12 s; [][] \OMS/cmsy/m/n/12 ! []\OT1/cmr/m/n/12
  ) \OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 s; [][]\OT1/cmr/m/n/12
@@ -2674,7 +2658,7 @@ r/m/n/12 (\OML/cmm/m/it/12 s; [][]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 d[][];
  []
 
 
-Overfull \hbox (49.82013pt too wide) detected at line 608
+Overfull \hbox (49.82013pt too wide) detected at line 680
 [][][]\OML/cmm/m/it/12 Q[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 s\OT1/cmr/m/n/12 ) 
 = [] [] \OML/cmm/m/it/12 w[] \OT1/cmr/m/n/12 [](\OML/cmm/m/it/12 s; [][] \OMS/
 cmsy/m/n/12 ! [][]\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 []\OT1/cmr/m/n/12 (\OML/c
@@ -2683,15 +2667,15 @@ mm/m/it/12 s; [][]\OT1/cmr/m/n/12 ) + [][] [] [] \OML/cmm/m/it/12 w[] \OT1/cmr
 n/12 (\OML/cmm/m/it/12 s; [][]\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ;
  []
 
-[190]
-Overfull \hbox (22.66406pt too wide) detected at line 624
+[191]
+Overfull \hbox (22.66406pt too wide) detected at line 696
 [][][]\OT1/cmr/m/n/12 [] = [] [][] [](\OT1/cmr/bx/n/12 r\OT1/cmr/m/n/12 ) \OM
 L/cmm/m/it/12 dA;  Q[] \OT1/cmr/m/n/12 = [] [][] \OML/cmm/m/it/12 Q[]\OT1/cmr/m
 /n/12 (\OT1/cmr/bx/n/12 r\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 dA \OT1/cmr/m/n/12 
 = [] [] \OML/cmm/m/it/12 :
  []
 
-[191]) [192] [193] (./MAIN-MetodiNumerici.aux)
+[192] [193]) [194] (./MAIN-MetodiNumerici.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -2708,15 +2692,15 @@ Package rerunfilecheck Info: File `MAIN-MetodiNumerici.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 41450 strings out of 476076
+ 41483 strings out of 476076
  745718,1648299 words of node,token memory allocated
- 8041 words of node memory still in use:
-   32 hlist, 2 vlist, 14 rule, 3 glue, 4 kern, 1 sub_mlist, 1 glyph, 2323 attrib
-ute, 66 glue_spec, 1162 attribute_list, 2 write, 24 pdf_literal, 3 pdf_action, 2
+ 8029 words of node memory still in use:
+   32 hlist, 2 vlist, 14 rule, 3 glue, 4 kern, 1 sub_mlist, 1 glyph, 2319 attrib
+ute, 66 glue_spec, 1160 attribute_list, 2 write, 24 pdf_literal, 3 pdf_action, 2
 4 pdf_colorstack nodes
-   avail lists: 1:11,2:6725,3:482,4:17286,5:13347,6:149,7:18908,8:144,9:33150,10
+   avail lists: 1:11,2:6731,3:482,4:17286,5:13347,6:149,7:18908,8:144,9:33150,10
 :43,11:1241
- 61249 multiletter control sequences out of 65536+600000
+ 61270 multiletter control sequences out of 65536+600000
  136 fonts using 8648871 bytes
  98i,19n,113p,1207b,2035s stack positions out of 10000i,1000n,20000p,200000b,200000s
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips
@@ -2750,10 +2734,10 @@ e/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fonts/type1/public/lm
 0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.
 pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pf
 b>
-Output written on MAIN-MetodiNumerici.pdf (193 pages, 5825842 bytes).
+Output written on MAIN-MetodiNumerici.pdf (194 pages, 5965740 bytes).
 
-PDF statistics: 3376 PDF objects out of 3580 (max. 8388607)
- 2961 compressed objects within 30 object streams
- 1438 named destinations out of 1440 (max. 131072)
+PDF statistics: 3391 PDF objects out of 3580 (max. 8388607)
+ 2969 compressed objects within 30 object streams
+ 1441 named destinations out of 1728 (max. 131072)
  1704 words of extra memory for PDF output out of 10000 (max. 100000000)
 
