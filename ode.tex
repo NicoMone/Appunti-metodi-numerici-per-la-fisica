@@ -318,7 +318,7 @@ Prendiamo ad esempio la funzione $y(x)$ soluzione dell'ODE $y'=f(x, \, y(x))=2\s
 	
 \begin{figure}[H]
 		\centering
-		\includegraphics[width=\linewidth]{img/example_RK.png}
+		\includegraphics[width=0.7\linewidth]{img/example_RK.png}
 		\caption{esempio visuale di applicazione di Runge-Kutta}
 		\label{fig:placeholder}
 \end{figure}
@@ -343,7 +343,7 @@ Per ottenere ordini superiori, si introducono valutazioni intermedie della deriv
 	
 	\begin{figure}[H]
 		\centering
-		\includegraphics[width=0.8\linewidth]{img/rk4.png}
+		\includegraphics[width=0.9\linewidth]{img/rk4.png}
 		\caption{Visualizzazione delle 4 valutazioni da fare in un RK4}
 		\label{fig:RK4}
 	\end{figure}
@@ -757,12 +757,19 @@ Che cosa vuol dire? che la derivata nel punto i-esimo può essere in qualche mod
 
 Possiamo poi stimare l'errore di queste stime grazie alle serie di Taylor.
 
-\[ u_{i=0}^{'} = \frac{1}{2dx} \left(- u_{-1} +u_1 \right) + ...dx^2 u_0^{'''}\ \ \ \ \ \ \ \ \ \ u_{0}^{'} = \frac{1}{12dx} \left[ u_{-2} - 8u_{-1} -  8u_1 - u_2\right]+ ...dx^4u_0^{(5)} \]
+\[ u_{i=0}^{'} = \frac{1}{2dx} \left(- u_{-1} +u_1 \right) + ...dx^2 u_0^{'''}
+\ \ \ \ \ \ \ \ \ \ 
+u_{0}^{'} = \frac{1}{12dx} \left[ u_{-2} - 8u_{-1} + 8u_1 - u_2\right]+ ...dx^4u_0^{(5)} \]
 
-\[ \text{con al bordo:}\ \ \ \ u^{'}_{0} = \frac{1}{dx} \left( -u_{0}+u_{1} \right) \ \ \ \ \text{oppure} \ \ \ \ \ u^{'}_{0}=\frac{1}{2dx} (-3u_0 + 4u_1 - u_2) \]
+\[ \text{con al bordo:}\ \ \ \ u^{'}_{0} = \frac{1}{dx} \left( -u_{0}+u_{1} \right) \ \ \ \ 
+\text{oppure} 
+\ \ \ \ \ u^{'}_{0}=\frac{1}{2dx} (-3u_0 + 4u_1 - u_2) \]
 
-\[ u_{0}^{''} = \frac{1}{dx^2} \left(u_{-1} -2u_0 + u_1 \right) + ...dx^2 u_0^{(4)}\ \ \ \ \ \ \ \ \ \ u_{0}^{''} = \frac{1}{12dx^2} \left( -u_{-2} +16u_{-1} -30u_0 + 16u_1 -u_2\right) + ...dx^2y_0^{(6)} \]
-\[ \text{con al bordo:}\ \ \ \  u^{''}_{0}=\frac{1}{dx^2} (-2u_0 -5u_{1}+4 u_2-u_3) \]
+\[ u_{0}^{''} = \frac{1}{dx^2} \left(u_{-1} -2u_0 + u_1 \right) + ...dx^2 u_0^{(4)}
+\ \ \ \ \ \ \ \ \ \ 
+u_{0}^{''} = \frac{1}{12dx^2} \left( -u_{-2} +16u_{-1} -30u_0 + 16u_1 -u_2\right) + ...dx^2y_0^{(6)} \]
+
+\[ \text{con al bordo:}\ \ \ \  u^{''}_{0}=\frac{1}{dx^2} (2u_0 -5u_{1}+4 u_2-u_3) \]
 
 
 
@@ -817,7 +824,7 @@ Possiamo fare un'\textbf{analisi di stabilità di Von Neumann} arrivati a questo
 
 Sostituendo $u^n_j$ in eq.\ref{Burgers FTCS} si ottiene:
 
-\[\xi\ =\ 1\, +\, i \frac{v\Delta t }{\Delta x}\, sin(k\Delta x)\ \ \ .\]
+\[\xi\ =\ 1\, -\, i \frac{v\Delta t }{\Delta x}\, sin(k\Delta x)\ \ \ .\]
 
 Risulta chiaro che $|\xi|>1$ quindi secondo quest'analisi per ogni scelta di $\Delta x$ e $\Delta t$, il metodo è instabile $\forall$ k.
 
@@ -830,11 +837,11 @@ Risulta chiaro che $|\xi|>1$ quindi secondo quest'analisi per ogni scelta di $\D
 
 \begin{multicols}{2}
 	Il \underline{metodo di Lax} consiste nel sostituire 
-	\[u^n_j\rightarrow \frac{u^n_{j+1}-u^n_{j-1}}{2}\]
+	\[u^n_j\rightarrow \frac{u^n_{j+1}+u^n_{j-1}}{2}\]
 	all'interno di eq.(\ref{Burgers FTCS}) così da fare un'analisi di stabilità di Von Neumann sulla forma:
 	
 	\begin{equation}\label{Lax}
-	u^{n+1}_j = \frac{u^n_{j+1}-u^n_{j-1}}{2} + v \Delta t \frac{u_{j+1}^{n} - u_{j-1}^{n}}{2\Delta x}\ ,
+	u^{n+1}_j = \frac{u^n_{j+1}+u^n_{j-1}}{2} - v \Delta t \frac{u_{j+1}^{n} - u_{j-1}^{n}}{2\Delta x}\ ,
 	\end{equation}
 	
 	\[ \xi = cos(k\Delta x) - i \frac{v\Delta t}{\Delta x} sin (k\Delta x)\ .\]
@@ -853,75 +860,387 @@ Risulta chiaro che $|\xi|>1$ quindi secondo quest'analisi per ogni scelta di $\D
 Ora per la stabilità si ottiene $|\xi|^2 = cos^2(k\Delta x)+  \left( \frac{v\Delta t }{\Delta x}\right)^2 sin^2(k\Delta x)$, che può essere stabile ($|\xi|<1$) se viene rispettato il vincolo $\frac{|v|\Delta t}{\Delta x}\leq 1$
 
 \subsubsection{Cosa c'è dietro il metodo di Lax}
+Partiamo dallo schema di Lax
+\[ u_{j}^{n+1} = \frac{u_{j+1}^{n} + u_{j-1}^{n}}{2} - v\Delta t \left( \frac{u_{j+1}^{n} - u_{j-1}^{n}}{2\Delta x} \right) \]
+e riscriviamolo come
+\[ \frac{u_{j}^{n+1} - u_{j}^{n}}{\Delta t} = -v \left( \frac{u_{j+1}^{n} - u_{j-1}^{n}}{2\Delta x} \right) + \frac{u_{j+1}^{n} - 2u_{j}^{n} + u_{j-1}^{n}}{2\Delta t} \ . \]
+Questo è esattamente lo schema FTCS applicato all'equazione
+\[ \boxed{\frac{\partial u}{\partial t} = -v \frac{\partial u}{\partial x} + \frac{\Delta x^2}{2\Delta t} \nabla^2 u} \]
+cioè Lax risolve non l'equazione di trasporto, ma quella di trasporto
+\emph{più} un termine di diffusione artificiale con coefficiente
+$D_{\text{num}} = \Delta x^2/(2\Delta t)$: per questo si parla di
+\emph{dissipazione numerica} (o viscosità numerica).
+
+È un bene? In pratica le scale che ci interessano hanno $k\Delta x \ll 1$:
+Lax smorza i modi con $k\Delta x \approx 1$, che sono genau quelli che non
+vogliamo. Meglio un metodo stabile che smorza le lunghezze d'onda corte,
+piuttosto di uno instabile in cui esplodono. Sia FTCS che Lax sono
+imprecisi sulle corte lunghezze d'onda, ma l'imprecisione è tollerabile
+se lo schema è stabile. Lo si vede anche dall'amplificazione:
+\[ |\xi|^2 \approx 1 - (1-\alpha^2)(k\Delta x)^2 + \dots \quad (\text{Lax}), \]
+dove $\alpha = v\Delta t/\Delta x$: lo smorzamento è piccolo per $k\Delta x \ll 1$.
 
 \subsubsection{Lax in più dimensioni}
+In 2D l'equazione flux-conservative è
+\[ \boxed{\frac{\partial u}{\partial t} = - \left( \frac{\partial F_x}{\partial x} + \frac{\partial F_y}{\partial y} \right)} \]
+Con $\Delta \equiv \Delta x = \Delta y$ lo schema di Lax diventa (media sui 4 vicini)
+\[ \begin{array}{l}
+	u_{j,l}^{n+1} = \frac{1}{4}\left(u_{j+1,l}^n + u_{j-1,l}^n + u_{j,l+1}^n + u_{j,l-1}^n\right) \\
+	\quad - \frac{\Delta t}{2\Delta}\left(F_{j+1,l}^n - F_{j-1,l}^n + F_{j,l+1}^n - F_{j,l-1}^n\right)
+\end{array} \]
+
+Per l'analisi di stabilità prendiamo $F_\beta = v_\beta u$ e un modo
+$u_{j,l}^n = \xi^n e^{ik_x j\Delta} e^{ik_y l\Delta}$:
+\[ \xi = \frac{1}{2}\left(\cos k_x \Delta + \cos k_y \Delta\right) - i\left(\alpha_x \sin k_x \Delta + \alpha_y \sin k_y \Delta\right) \]
+con $\alpha_\beta = v_\beta \Delta t / \Delta$. Dopo qualche passaggio si ottiene la
+condizione di Courant in 2D:
+\[ \boxed{\Delta t \leq \frac{\Delta}{\sqrt{2}\,\sqrt{v_x^2 + v_y^2}}} \]
+e in generale in $N$ dimensioni $\Delta t \leq \Delta / (\sqrt{N}\,|v|)$.
+
+Se invece l'equazione è un sistema vettoriale, es.
+$\partial_t \begin{bmatrix} r \\ s \end{bmatrix} = -\partial_x \begin{bmatrix} vs \\ vr \end{bmatrix}$,
+Lax si applica componente per componente:
+\[ r_j^{n+1} = \frac{1}{2}(r_{j+1}^n + r_{j-1}^n) + \frac{v\Delta t}{2\Delta x}(s_{j+1}^n - s_{j-1}^n) \]
+\[ s_j^{n+1} = \frac{1}{2}(s_{j+1}^n + s_{j-1}^n) + \frac{v\Delta t}{2\Delta x}(r_{j+1}^n - r_{j-1}^n) \]
+e l'analisi di von Neumann dà $\xi = \cos k\Delta x \pm i\frac{v\Delta t}{\Delta x}\sin k\Delta x$,
+stabile ancora per $|v|\Delta t < \Delta x$.
 
 \subsubsection{Errori del metodo di Lax}
+Il metodo di Lax è solo \emph{primo ordine nel tempo}: il fattore limitante
+è che $v\Delta t$ deve essere abbastanza più piccolo di $\Delta x$.
+Per questo si cercano metodi anche del secondo ordine in tempo (leap-frog,
+Lax-Wendroff).
+
+L'errore principale di Lax è la \emph{dissipazione numerica} introdotta
+dalla media sui vicini. Confrontando i fattori di amplificazione per
+$k\Delta x \ll 1$:
+\[ |\xi|^2 \approx 1 - (1-\alpha^2)(k\Delta x)^2 + \dots \quad \text{(Lax)} \]
+\[ |\xi|^2 \approx 1 - \alpha^2(1-\alpha^2)\frac{(k\Delta x)^4}{4} + \dots \quad \text{(Lax-Wendroff)} \]
+Lax smorza i modi di Fourier con $k\Delta x \approx 1$ (le corte lunghezze
+d'onda) molto più di Lax-Wendroff.
+
+Altri possibili errori, oltre a quelli di ampiezza:
+\begin{itemize}
+	\item \textbf{Dispersione}: $\xi = e^{-ik\Delta x}$ puro, cioè fase che si
+	mescola (phase mixing), le varie componenti $k$ si propagano a
+	velocità di fase diverse;
+	\item \textbf{Instabilità non lineare}: un termine non lineare può
+	spostare energia nello spazio di Fourier (es. Navier-Stokes), cioè
+	la fisica stessa può esaltare le scale corte;
+	\item \textbf{Errori di trasporto}: Lax è simmetrico, ma ci sono casi
+	con trasporto in una sola direzione: lo schema dovrebbe riflettere
+	questa asimmetria (da cui gli schemi upwind).
+	
+	Un esempio per il caso con trasporto asimmetrico è lo schema \emph{upwind}:
+	\[ \frac{u_j^{n+1} - u_j^n}{\Delta t} = -v_j^n
+	\begin{cases}
+		\dfrac{u_j^n - u_{j-1}^n}{\Delta x}, & v_j^n > 0 \\[2mm]
+		\dfrac{u_{j+1}^n - u_j^n}{\Delta x}, & v_j^n < 0
+	\end{cases} \]
+	Anche se è solo primo ordine in tempo e in spazio, in questi casi è superiore
+	al metodo di Lax (primo ordine in tempo, secondo in spazio): il messaggio
+	importante è che la \emph{fedeltà} alla fisica conta più dell'\emph{accuratezza}
+	formale. 
+\end{itemize}
+
 
 
 
 \subsection{Metodo staggered leap-frog}
 \begin{multicols}{2}
-
-\begin{figure}[H]
-	\centering
-	\label{Leap frog visual}
-	\includegraphics[width=6cm]{img/PDE-leap-frog.jpg}
-	\caption{Visualizzazione del metodo \emph{staggered leap frog}.}
-\end{figure}
+	Il metodo di Lax è solo primo ordine in tempo: il fattore limitante è che
+	$v\Delta t$ deve essere ben più piccolo di $\Delta x$. Si può fare di meglio
+	con metodi anche del secondo ordine in tempo. Uno è lo \emph{staggered leap-frog}:
+	\[ \boxed{u_j^{n+1} - u_j^{n-1} = -\frac{v\Delta t}{\Delta x}\left(u_{j+1}^n - u_{j-1}^n\right)} \]
+	Usiamo per $t$ la derivata centrata fra $(n+1, n-1)$ e per $x$ fra $(j+1, j-1)$:
+	i fattori 2 si annullano e $u_j^{n+1}$ resta espresso in funzione di
+	$u_j^{n-1}$ e dei vicini spaziali al passo intermedio $n$ ("leap frog",
+	come una rana che salta al punto temporale successivo).
+	
+	\begin{figure}[H]
+		\centering
+		\label{Leap frog visual}
+		\includegraphics[width=5.5cm]{img/PDE-leap-frog.jpg}
+		\caption{Visualizzazione del metodo \emph{staggered leap frog}.}
+	\end{figure}
 \end{multicols}
+
+
+
+\textbf{Avvio:} servono sia $u^0$ che $u^{-1}$ (o equivalentemente $u^0$ e $u^1$):
+per partire si può fare un primo passo con un altro schema (es. FTCS o Lax)
+oppure uno sviluppo di Taylor in $\Delta t$.
+
+\textbf{Stabilità (von Neumann):} con $u_j^n = \xi^n e^{ikj\Delta x}$ si ottiene
+un'equazione quadratica in $\xi$:
+\[ \xi^2 - 1 = -2i\xi\,\frac{v\Delta t}{\Delta x}\sin k\Delta x \]
+\[ \xi = -i\frac{v\Delta t}{\Delta x}\sin k\Delta x \pm \sqrt{1 - \left(\frac{v\Delta t}{\Delta x}\sin k\Delta x\right)^2} \]
+Per $|v|\Delta t \le \Delta x$ (condizione di Courant) si ha $|\xi| = 1$:
+\textbf{non c'è alcuno smorzamento di ampiezza}, a differenza di Lax.
+È il grande vantaggio del leap-frog.
+
+\textbf{Il problema della "scacchiera":} punti pari e dispari sono
+completamente disaccoppiati (se metto un seno sui punti pari e un coseno sui
+dispari, evolvono separatamente: mesh-drifting instability). La cura è
+accoppiare le due griglie con un piccolo termine di viscosità numerica,
+es. sommare a destra un piccolo coefficiente ($\ll 1$) per
+$u_{j+1}^n - 2u_j^n + u_{j-1}^n$; oppure si usa il two-step Lax-Wendroff,
+che costruisce proprio i punti a mezzobara con Lax e risolve il problema
+della scacchiera.
 
 \subsection{Metodo two-step Lax-Wendroff}
 \begin{multicols}{2}
-
-\begin{figure}[H]
-	\centering
-	\label{Lax Wendroff visual}
-	\includegraphics[width=6cm]{img/PDE-LW.jpg}
-	\caption{Visualizzazione dello schema \emph{Two-Step Lax-Wendroff}.}
-\end{figure}
+	
+	Vogliamo un metodo del \emph{secondo ordine anche in tempo}, che eviti la
+	grande dissipazione numerica di Lax e il mesh-drifting del leap-frog.
+	L'idea: calcolare dei valori intermedi a metà passo temporale e metà passo
+	spaziale con lo schema di Lax,
+	\[ u_{j+1/2}^{n+1/2} = \frac{1}{2}\left(u_{j+1}^n + u_j^n\right) - \frac{\Delta t}{2\Delta x}\left(F_{j+1}^n - F_j^n\right) \]	
+		
+	
+	\begin{figure}[H]
+		\centering
+		\label{Lax Wendroff visual}
+		\includegraphics[width=6cm]{img/PDE-LW.jpg}
+		\caption{Visualizzazione dello schema \emph{Two-Step Lax-Wendroff}.}
+	\end{figure}
 \end{multicols}
+
+
+(questi punti "fittizi" servono solo temporaneamente, non vanno salvati),
+calcolare i flussi $F_{j+1/2}^{n+1/2}$, e poi aggiornare con la formula
+centrata
+\[ \boxed{u_j^{n+1} = u_j^n - \frac{\Delta t}{\Delta x}\left(F_{j+1/2}^{n+1/2} - F_{j-1/2}^{n+1/2}\right)} \]
+È accurato al secondo ordine sia in spazio che in tempo.
+
+\textbf{Stabilità:} per l'equazione modello $F = vu$, con $\alpha = v\Delta t/\Delta x$,
+sostituendo il primo passo nel secondo si trova
+\[ \xi = 1 - i\alpha\sin k\Delta x - \alpha^2\left(1 - \cos k\Delta x\right) \]
+\[ |\xi|^2 = 1 - \alpha^2(1-\alpha^2)\left(1 - \cos k\Delta x\right)^2 \]
+Quindi $|\xi| \le 1$ per $\alpha^2 \le 1$ (sempre la condizione di Courant).
+Per $k\Delta x \ll 1$:
+\[ |\xi|^2 \approx 1 - \alpha^2(1-\alpha^2)\frac{(k\Delta x)^4}{4} + \dots \]
+lo smorzamento è molto più debole di quello di Lax (che va come $(k\Delta x)^2$):
+Lax-Wendroff preserva bene le ampiezze delle lunghezze d'onda lunghe.
+
+\lstinputlisting[style=Fortranstyle,
+caption={metodi di upgrade a confronto, Lax contro Lax-Wendroff},
+label={lst:Burgers 2}]{lax.f}
+
+\lstinputlisting[style=Fortranstyle,
+caption={esempio di applicazione del metodo di lax con condizioni al contorno periodiche},
+label={lst:Burgers 2}]{lax1.f}
 
 \subsection{Schroedinger e operatori split}
 
+Caso speciale: l'equazione di Schrödinger (anche non lineare, es. Gross-Pitaevskii)
+\[ i\frac{\partial \psi}{\partial t} = -\frac{\partial^2 \psi}{\partial x^2} + V(x)\psi \qquad\text{oppure}\qquad i\frac{\partial \psi}{\partial t} = \left(-\frac{\nabla^2}{2m} + V(x) + g|\psi|^2\right)\psi \]
+Formalmente $\psi(x,t) = e^{-iHt}\psi(x,0)$.
+
+Uno schema "standard" fully implicit è incondizionatamente stabile ma
+\emph{non è unitario}: non conserva il modulo di $\psi$, che degrada
+velocemente. Serve un propagatore stabile, accurato e che conservi $|\psi|$.
+
+Si usa la forma di Cayley per $e^{-iHt}$:
+\[ e^{-iHt} \approx \frac{1 - iH\Delta t/2}{1 + iH\Delta t/2} \]
+da cui lo schema
+\[ \left(1 + \tfrac{1}{2}iH\Delta t\right)\psi_j^{n+1} = \left(1 - \tfrac{1}{2}iH\Delta t\right)\psi_j^n \]
+stabile, unitario (conserva $|\psi|$ fino a $O(\Delta t^3)$), secondo ordine
+in spazio e tempo. Il problema è $\nabla^2$: con $N$ bin per direzione
+servirebbe risolvere a ogni passo un sistema $N^3 \times N^3$, benché la
+matrice sia sparsa.
+
+\textbf{Split operator:} si scompone $H$ in pezzi facili da integrare,
+$H = H_x + H_y + H_z$, con
+\[ H_i(\vec r, t) \equiv -\frac{1}{2m}\frac{\partial^2}{\partial x_i^2} + V(x_i) + \frac{1}{3}g|\psi(\vec r,t)|^2 \]
+e si definisce $A_i(t) \equiv i\delta H_i(\vec r, t)$. Un ordinamento "furbo"
+(andare avanti di $\delta/2$ e indietro di $\delta/2$ per ogni coordinata,
+in modo che i commutatori siano corretti al secondo ordine) dà
+\[ \psi(\vec r, t+\delta) = \frac{1}{1+A_y/2}(1-A_x/2)\,\frac{1}{1+A_z/2}(1-A_z/2)\,\frac{1}{1+A_x/2}(1-A_y/2)\,\psi(\vec r, t) \]
+Questo metodo conserva $|\psi|$ e dà sempre matrici \emph{tridiagonali}
+($N \times N$ per ogni passo, invece di $N^3 \times N^3$: un guadagno di un
+fattore $\sim N^5$ in CPU). Il termine non lineare si tratta con un passo
+di leap-frog.
+
+
+
+
 
 \section{Diffusive initial value problems}
+Prototipo:
+\[ \boxed{\frac{\partial u}{\partial t} = D\,\frac{\partial^2 u}{\partial x^2}} \qquad D > 0 \]
+Qui c'è diffusione implicita nel problema, quindi gli schemi espliciti
+possono andare bene (a differenza del caso iperbolico).
+
+\subsubsection{Schemi espliciti (FTCS)}
+\[ \frac{u_j^{n+1} - u_j^n}{\Delta t} = D\,\frac{u_{j+1}^n - 2u_j^n + u_{j-1}^n}{\Delta x^2} \]
+Analisi di von Neumann con $u_j^n = \xi^n e^{ikj\Delta x}$: usando
+$e^{ik\Delta x} - 2 + e^{-ik\Delta x} = -4\sin^2(k\Delta x/2)$ si trova
+\[ \xi = 1 - \frac{4D\Delta t}{\Delta x^2}\sin^2\frac{k\Delta x}{2} \approx 1 - D k^2 \Delta t\]
+
+La condizione $|\xi| \le 1$ dà
+\[ \boxed{\frac{2D\Delta t}{\Delta x^2} \le 1} \]
+(stabile, ma vincolato: niente passi temporali troppo grandi).
 
 \subsubsection{Schemi impliciti}
+\[ \frac{u_j^{n+1} - u_j^n}{\Delta t} = D\,\frac{u_{j+1}^{n+1} - 2u_j^{n+1} + u_{j-1}^{n+1}}{\Delta x^2} \]
+cioè, con $\alpha = D\Delta t/\Delta x^2$, un sistema \emph{tridiagonale} da
+risolvere a ogni passo:
+\[ -\alpha\, u_{j-1}^{n+1} + (1+2\alpha)\,u_j^{n+1} - \alpha\,u_{j+1}^{n+1} = u_j^n \]
+Il fattore di amplificazione è
+\[ \xi = \frac{1}{1 + 4\alpha\sin^2\frac{k\Delta x}{2}} \]
+sempre $|\xi| < 1$: \textbf{incondizionatamente stabile}, per qualsiasi
+$\Delta t$. Per $\Delta t$ grande le scale corte sono integrate male, ma si
+ottiene la soluzione di equilibrio corretta ($\partial^2 u/\partial x^2 = 0$):
+questo è il carattere tipico dei metodi impliciti.
+
+In pratica si prendono passi temporali grandi sapendo che le scale corte
+(grandi $k$) sarebbero integrate male, e si usano trucchi per curarle:
+- schemi che smorzano le scale corte (fully implicit, ma solo primo ordine in $\Delta t$);
+- schémas che preservano l'ampiezza delle scale corte, ma con fluttuazioni
+spurie sovrapposte (Crank-Nicolson, secondo ordine in $\Delta t$),
+tipicamente seguiti da qualche passo fully implicit per smorzare le
+fluttuazioni spurie. 
 
 \subsubsection{Second'ordine}
 
-\begin{multicols}{2}
+Si prende la media degli schemi esplicito e implicito (entrambi centrati in
+$(n+\tfrac12)$):
+\[ \frac{u_j^{n+1} - u_j^n}{\Delta t} = \frac{D}{2}\,\frac{(u_{j+1}^{n+1} - 2u_j^{n+1} + u_{j-1}^{n+1}) + (u_{j+1}^{n} - 2u_j^{n} + u_{j-1}^{n})}{\Delta x^2} \]
+È secondo ordine sia in $\Delta t$ che in $\Delta x$. Il fattore di
+amplificazione è
+\[ \xi = \frac{1 - 2\alpha\sin^2\frac{k\Delta x}{2}}{1 + 2\alpha\sin^2\frac{k\Delta x}{2}}, \qquad \alpha = \frac{D\Delta t}{\Delta x^2} \]
+Sempre $|\xi| \le 1$: \textbf{incondizionatamente stabile}, come l'implicito.
+Però $|\xi| \to -1$ per $\alpha$ grande e $k\Delta x \approx \pi$: le scale
+corte \emph{non vengono smorzate}, ma oscillano con fluttuazioni spurie
+(il segno di $\xi$ negativo means oscillazione passo-passo).
 
+Per questo in pratica si usa Crank-Nicolson per l'accuratezza, e poi si
+chiude con qualche passo fully implicit (primo ordine in $\Delta t$, che
+smorza le scale corte) per eliminare le fluttuazioni spurie.
+
+\begin{multicols}{2}
 \begin{figure}[H]
 	\centering
 	\label{Crank Nicholson visual}
-	\includegraphics[width=6cm]{img/PDE-CN.jpg}
+	\includegraphics[width=5cm]{img/PDE-CN.jpg}
 	\caption{Visualizzazione dello schema \emph{Crank-Nicholson}.}
 \end{figure}
-
 \begin{figure}[H]
 	\centering
 	\label{Implicit visual}
-	\includegraphics[width=6cm]{img/PDE-Implicit.jpg}
+	\includegraphics[width=5cm]{img/PDE-Implicit.jpg}
 	\caption{Visualizzazione dello schema \emph{implicit}.}
 \end{figure}
 \end{multicols}
 
+\subsubsection{Caso più generale: $D = D(x)$}
+\[ \boxed{\partial_t u = \partial_x D(x)\, \partial_x u} \]
+La generalizzazione ovvia di FTCS usa i coefficienti a mezzobara $D_{j+1/2} = D(x_{j+1/2})$:
+\[ \frac{u_j^{n+1} - u_j^n}{\Delta t} = \frac{D_{j+1/2}(u_{j+1}^n - u_j^n) - D_{j-1/2}(u_j^n - u_{j-1}^n)}{\Delta x^2} \]
+Stabile se
+\[ \Delta t \le \min_j \frac{\Delta x^2}{2D_{j+1/2}} \]
+
+Anche Crank-Nicolson si generalizza (media delle due espressioni esplicita e implicita):
+\[ \frac{u_j^{n+1} - u_j^n}{\Delta t} = \frac{1}{2\Delta x^2}\Big[ D_{j+1/2}(u_{j+1}^n - u_j^n) - D_{j-1/2}(u_j^n - u_{j-1}^n) \Big] \]
+\[ \qquad\qquad\qquad\quad + \frac{1}{2\Delta x^2}\Big[ D_{j+1/2}(u_{j+1}^{n+1} - u_j^{n+1}) - D_{j-1/2}(u_j^{n+1} - u_{j-1}^{n+1}) \Big] \]
+Stabile per qualsiasi $\Delta t$.
+
+\subsubsection{Caso $D = D(u)$ (non lineare)}
+- Metodi espliciti: basta sostituire $D_{j+1/2} = \frac{1}{2}\left[D(u_{j+1}^n) + D(u_j^n)\right]$.
+- Metodi impliciti: più complicati, ma tipicamente basta
+$D(u_j^{n+1}) \approx D(u_j^n) + (u_j^{n+1} - u_j^n)\left.\frac{\partial D}{\partial u}\right|_{j,n}$.
+
 \subsubsection{In più dimensioni}
+\[ \boxed{\frac{\partial u}{\partial t} = D\left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}\right)} \]
+Crank-Nicolson in 2D (con $\alpha = D\Delta t/\Delta^2$, $\Delta = \Delta x = \Delta y$):
+\[ u_{j,l}^{n+1} = u_{j,l}^n + \frac{1}{2}\alpha\left(\delta_x^2 u_{j,l}^{n+1} + \delta_x^2 u_{j,l}^n + \delta_y^2 u_{j,l}^{n+1} + \delta_y^2 u_{j,l}^n\right) \]
+dove $\delta_x^2 u_{j,l}^n = u_{j+1,l}^n - 2u_{j,l}^n + u_{j-1,l}^n$ (e analogo per $y$).
+
 
 \section{Metodi di Fourier}
+Si parte dallo sviluppo in serie di Fourier sulla griglia:
+\[ u_{jl} = \frac{1}{JL}\sum_m\sum_n \hat{u}_{mn}\, e^{-2\pi i jm/J}\, e^{-2\pi i ln/L} \]
+Nel problema di Poisson discretizzato
+\[ u_{j,l+1} + u_{j,l-1} + u_{j+1,l} + u_{j-1,l} - 4u_{j,l} = \Delta^2 \rho_{j,l} \]
+sostituendo si ottiene, dopo qualche passaggio,
+\[ \hat{u}_{mn} = \frac{\Delta^2 \hat{\rho}_{mn}}{2\left(\cos\frac{2\pi m}{J} + \cos\frac{2\pi n}{L} - 2\right)} \]
+cioè la soluzione si ottiene con due FFT (una per $\rho$, una inversa per $u$):
+metodi "rapidi", applicabili quando la matrice $\mathbf{A}$ è a coefficienti
+costanti e i bordi coincidono con le linee di coordinata.
 
 \section{Cyclic Reduction}
+Consideriamo un'equazione ellittica 2D con coefficienti che dipendono solo da $y$:
+\[ \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + b(y)\frac{\partial u}{\partial y} + c(y)u = g(x,y) \]
+Alle differenze finite, raccogliendo le righe lungo $x$ come vettori (l'indice
+$j$ è la direzione $x$, la direzione $y$ è "nascosta" dentro i vettori):
+\[ \mathbf{u}_{j-1} + \mathbf{T}\,\mathbf{u}_j + \mathbf{u}_{j+1} = \Delta^2 \mathbf{g}_j,
+\qquad \mathbf{T} = \mathbf{B} - 2\mathbf{I} \]
+(per Poisson 2D: $u_{j,l+1} + u_{j,l-1} + u_{j+1,l} + u_{j-1,l} - 4u_{j,l} = \Delta^2 \rho_{j,l}$).
+
+\textbf{Passo di riduzione.} Scriviamo tre righe consecutive:
+\[ \mathbf{u}_{j-2} + \mathbf{T}\mathbf{u}_{j-1} + \mathbf{u}_j = \Delta^2 \mathbf{g}_{j-1} \]
+\[ \mathbf{u}_{j-1} + \mathbf{T}\mathbf{u}_j + \mathbf{u}_{j+1} = \Delta^2 \mathbf{g}_j \]
+\[ \mathbf{u}_j + \mathbf{T}\mathbf{u}_{j+1} + \mathbf{u}_{j+2} = \Delta^2 \mathbf{g}_{j+1} \]
+Moltiplichiamo la riga centrale per $-\mathbf{T}$ e sommiamo: i termini in
+$\mathbf{u}_{j\pm1}$ si elidono e resta un sistema sulla sola griglia pari:
+\[ \mathbf{u}_{j-2} + \mathbf{T}^{(1)}\mathbf{u}_j + \mathbf{u}_{j+2} = \Delta^2 \mathbf{g}_j^{(1)} \]
+con
+\[ \mathbf{T}^{(1)} = 2\mathbf{I} - \mathbf{T}^2, \qquad
+\mathbf{g}_j^{(1)} = \mathbf{g}_{j-1} - \mathbf{T}\mathbf{g}_j + \mathbf{g}_{j+1} \]
+
+\textbf{Iterazione.} Si ripete il passo: a ogni livello $k$ la griglia si dimezza
+e le matrici si aggiornano con la stessa ricorrenza. Alla fine resta un solo
+sistema per il punto centrale:
+\[ \mathbf{T}^{(f)}\mathbf{u}_{J/2} = \Delta^2 \mathbf{g}_{J/2}^{(f)} - \mathbf{u}_0 - \mathbf{u}_J \]
+dove $\mathbf{u}_0, \mathbf{u}_J$ sono i bordi (noti). Si risolve per
+$\mathbf{u}_{J/2}$, poi si risale a ritroso: da $\mathbf{u}_{J/2}$ e
+$\mathbf{u}_0$ si ricava $\mathbf{u}_{J/4}$, ecc. In totale $\log_2 J$ livelli,
+ciascuno con sistemi tridiagonali: costo $\sim O(J\log J)$ per riga.
 
 \section{Metodi di rilassamento}
+L'idea: risolvere $\mathcal{L}u = \rho$ (problema stazionario) come limite
+di un problema di diffusione $\partial_t u = \mathcal{L}u - \rho$: si choisit
+$\Delta t$ grande (tanto non interessa la dinamica) e si itera finché non si
+raggiunge l'equilibrio, che è proprio $\mathcal{L}u = \rho$. A ogni passo si
+risolve solo un sistema "facile" (diagonale o triangolare).
+
+Siano $\mathbf{A}\mathbf{x} = \mathbf{b}$ le nostre equazioni e
+$\mathbf{A} = \mathbf{D} + \mathbf{L} + \mathbf{U}$ la scomposizione in parte
+diagonale, triangolare inferiore e superiore.
+
+\textbf{Jacobi.} Usa solo la diagonale:
+\[ \mathbf{D}\mathbf{x}^r = -(\mathbf{L}+\mathbf{U})\mathbf{x}^{r-1} + \mathbf{b} \]
+sulla griglia 2D (con il $\Delta t$ massimo $\Delta^2/4$):
+\[ u_{j,l}^{n+1} = \frac{1}{4}\left(u_{j+1,l}^n + u_{j-1,l}^n + u_{j,l+1}^n + u_{j,l-1}^n\right) - \frac{\Delta^2}{4}\rho_{j,l} \]
+La convergenza è controllata dall'autovalore massimo di
+$-\mathbf{D}^{-1}(\mathbf{L}+\mathbf{U})$: il numero di iterazioni scala come
+$J^2$, quindi è lento.
+
+\textbf{Gauss-Seidel.} Usa subito i valori già aggiornati (triangolare
+inferiore + diagonale):
+\[ (\mathbf{L}+\mathbf{D})\mathbf{x}^r = -\mathbf{U}\mathbf{x}^{r-1} + \mathbf{b} \]
+sulla griglia:
+\[ u_{j,l}^{n+1} = \frac{1}{4}\left(u_{j+1,l}^n + u_{j-1,l}^{n+1} + u_{j,l+1}^n + u_{j,l-1}^{n+1}\right) - \frac{\Delta^2}{4}\rho_{j,l} \]
+Anche questo è lento: le iterazioni vanno ancora come $J^2$, circa la metà
+di Jacobi (autovalore massimo di $-(\mathbf{D}+\mathbf{L})^{-1}\mathbf{U}$).
+
+\textbf{SOR (Successive Over-Relaxation).} Si parte dalla correzione col
+residuo $\boldsymbol{\xi}^{r-1} = \mathbf{A}\mathbf{x}^{r-1} - \mathbf{b}$
+(quanto siamo lontani dall'equilibrio):
+\[ \mathbf{x}^r = \mathbf{x}^{r-1} - (\mathbf{L}+\mathbf{D})^{-1}\boldsymbol{\xi}^{r-1} \]
+e si pesa il passo con un fattore $\omega > 1$:
+\[ \boxed{\mathbf{x}^r = \mathbf{x}^{r-1} - \omega(\mathbf{L}+\mathbf{D})^{-1}\boldsymbol{\xi}^{r-1}} \]
+Con $\omega$ ottimale (per Poisson su griglia $J\times J$:
+$\omega_{\text{opt}} = \frac{2}{1+\sin(\pi/J)}$) la convergenza accelera
+molto rispetto a Gauss-Seidel.
 
 
 \newpage
 %
 %
 \vspace{1cm}
-\subsection{Una soluzione pratica}
+\section{Una soluzione pratica}
 
 Partiamo dall'idea di risolvere un'equazione differenziale come ad esempio l'importante \textbf{equazione di Burgers}
 \[\frac{\partial u}{\partial t} + u\frac{\partial u}{\partial x}\ =\ 0\ \ \ \ ,\]

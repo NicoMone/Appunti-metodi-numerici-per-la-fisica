@@ -569,7 +569,9 @@ Integriamo l'equazione \eqref{eq:SN3D-trasporto} sull'elemento di angolo solido 
 \end{equation}
 per $i=1,\dots,I$, $j=1,\dots,J$, $k=1,\dots,K$, $m=1,\dots,M$, dove $\phi_{ijk,m}$ e $q_{ijk,m}$ sono le medie del flusso e della densità di emissione sul volume $V_{ijk}$ e sull'elemento $\Delta\Omega_m$.
 
-L'algoritmo di soluzione segue i neutroni lungo le direzioni considerate: se per esempio $\mu_m>0$ l'asse $x$ viene percorso nel verso positivo, e viceversa per $\mu_m<0$; lo stesso vale per $\eta_m$ e $\zeta_m$. I flussi di interfaccia necessari nella \eqref{eq:SN3D-cella} si valutano con la diamond rule, per esempio
+L'algoritmo di soluzione segue i neutroni lungo le direzioni considerate: se per esempio $\mu_m>0$ l'asse $x$ viene percorso nel verso positivo, e viceversa per $\mu_m<0$; lo stesso vale per $\eta_m$ e $\zeta_m$. 
+
+I flussi di interfaccia necessari nella \eqref{eq:SN3D-cella} si valutano con la diamond rule, per esempio
 \begin{equation}
 	\begin{cases}
 		\mu_m>0: & \phi_{i+\frac12,jk,m}=2\phi_{ijk,m}-\phi_{i-\frac12,jk,m}\\
@@ -577,7 +579,9 @@ L'algoritmo di soluzione segue i neutroni lungo le direzioni considerate: se per
 	\end{cases}
 	\label{eq:SN3D-diamond}
 \end{equation}
-e relazioni analoghe valgono per le direzioni $\eta_m$ e $\zeta_m$. Nel caso, per esempio, di $\mu_m>0$, $\eta_m>0$, $\zeta_m>0$, la \eqref{eq:SN3D-cella} con le diamond rule fornisce il flusso al centro del nodo in funzione dei soli flussi entranti:
+e relazioni analoghe valgono per le direzioni $\eta_m$ e $\zeta_m$ (agendo rispettivamente sugli indici $j$ e $k$). 
+
+Nel caso, per esempio, di $\mu_m>0$, $\eta_m>0$, $\zeta_m>0$, la \eqref{eq:SN3D-cella} con le diamond rule fornisce il flusso al centro del nodo in funzione dei soli flussi entranti:
 \begin{equation}
 	\phi_{ijk,m}=\frac{\frac{2\mu_m}{\Delta x_i}\phi_{i-\frac12,jk,m}+\frac{2\eta_m}{\Delta y_j}\phi_{i,j-\frac12,k,m}+\frac{2\zeta_m}{\Delta z_k}\phi_{ij,k-\frac12,m}+q_{ijk,m}}{\frac{2\mu_m}{\Delta x_i}+\frac{2\eta_m}{\Delta y_j}+\frac{2\zeta_m}{\Delta z_k}+\Sigma_{t,ijk}}.
 	\label{eq:SN3D-flusso}
@@ -587,7 +591,15 @@ Quanto alla scelta delle direzioni, in linea di principio c'è grande libertà, 
 \[
 \mu_m^2+\eta_m^2+\zeta_m^2=1,
 \]
-e, per poter imporre facilmente condizioni al contorno riflettenti, se è scelta una terna $(\mu_m,\eta_m,\zeta_m)$ devono essere incluse anche le terne ottenute cambiando segno a uno o più coseni direzionali, cioè $(-\mu_m,\eta_m,\zeta_m)$, $(\mu_m,-\eta_m,\zeta_m)$, $(\mu_m,\eta_m,-\zeta_m)$. Le direzioni si possono allora definire in un solo ottante: quelle degli altri ottanti si ottengono cambiando segno a uno o più coseni. Gli insiemi di coseni più usati sono le quadrature \emph{level-symmetric}: nel primo ottante si usa lo stesso insieme di $M/2$ coseni positivi $0<t_1<t_2<\dots<t_{M/2}<1$ su ciascuno dei tre assi. Imponendo la normalizzazione $t_i^2+t_j^2+t_k^2=1$ a tutte le combinazioni si ricava la ricorrenza
+\begin{multicols}{2}
+e, per poter imporre facilmente condizioni al contorno riflettenti, se è scelta una terna $(\mu_m,\eta_m,\zeta_m)$ devono essere incluse anche le terne ottenute cambiando segno a uno o più coseni direzionali, cioè $(-\mu_m,\eta_m,\zeta_m)$, $(\mu_m,-\eta_m,\zeta_m)$, $(\mu_m,\eta_m,-\zeta_m)$. Le direzioni si possono allora definire in un solo ottante: quelle degli altri ottanti si ottengono cambiando segno a uno o più coseni. Gli insiemi di coseni più usati sono le quadrature \emph{level-symmetric}: nel primo ottante si usa lo stesso insieme di $M/2$ coseni positivi $0<t_1<t_2<\dots<t_{M/2}<1$ su ciascuno dei tre assi. 
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=6cm]{img/65-1.png}
+\end{figure}
+\end{multicols}
+
+Imponendo la normalizzazione $t_i^2+t_j^2+t_k^2=1$ a tutte le combinazioni si ricava la ricorrenza
 \[
 t_k^2-t_{k-1}^2=C, \qquad C=\frac{2(1-3t_1^2)}{M-2},
 \]
@@ -630,9 +642,11 @@ Infine i \emph{ray effects}: in mezzi otticamente sottili con poca diffusione e 
 Il metodo delle caratteristiche risolve l'equazione di trasporto lungo fasci di rette parallele, orientate secondo un numero finito di direzioni angolari: lungo queste rette, dette caratteristiche, il termine di streaming si riduce a una derivata totale. Il dominio geometrico viene suddiviso in zone a proprietà uniformi, entro cui si assume una densità di emissione uniforme (regioni a sorgente piatta); l'intervallo di energia è discretizzato con l'approssimazione multigruppo e l'intero angolo solido è discretizzato considerando un insieme finito di direzioni. Si assume inoltre emissione isotropa, cioè scattering e sorgenti di fissione isotropi.
 
 Partiamo dall'equazione di Boltzmann stazionaria per i neutroni,
-\begin{equation}
-	\boldsymbol{\Omega}\cdot\nabla\phi(\mathbf{r},\boldsymbol{\Omega},E)+\Sigma_t(\mathbf{r},E)\,\phi(\mathbf{r},\boldsymbol{\Omega},E)=\int_0^\infty dE'\int_{4\pi}\Sigma_s(\mathbf{r},\boldsymbol{\Omega}'\to\boldsymbol{\Omega},E'\to E)\,\phi(\mathbf{r},\boldsymbol{\Omega}',E')\,d\boldsymbol{\Omega}'+\frac{1}{k}\frac{\chi(\mathbf{r},E)}{4\pi}\int_0^\infty dE'\int_{4\pi}\nu\Sigma_f(\mathbf{r},E')\,\phi(\mathbf{r},\boldsymbol{\Omega}',E')\,d\boldsymbol{\Omega}',
-\end{equation}
+\begin{equation}\begin{aligned}
+	\boldsymbol{\Omega}\cdot\nabla\phi(\mathbf{r},\boldsymbol{\Omega},E)&+\Sigma_t(\mathbf{r},E)\,\phi(\mathbf{r},\boldsymbol{\Omega},E)\ =\\
+	&=\int_0^\infty dE'\int_{4\pi}\Sigma_s(\mathbf{r},\boldsymbol{\Omega}'\to\boldsymbol{\Omega},E'\to E)\,\phi(\mathbf{r},\boldsymbol{\Omega}',E')\,d\boldsymbol{\Omega}'\\
+	&+\frac{1}{k}\frac{\chi(\mathbf{r},E)}{4\pi}\int_0^\infty dE'\int_{4\pi}\nu\Sigma_f(\mathbf{r},E')\,\phi(\mathbf{r},\boldsymbol{\Omega}',E')\,d\boldsymbol{\Omega}',
+\end{aligned}\end{equation}
 e definiamo densità di emissione totale $Q(\mathbf{r},\boldsymbol{\Omega},E)$ il secondo membro, così che l'equazione assuma la forma compatta
 \begin{equation}
 	\boldsymbol{\Omega}\cdot\nabla\phi(\mathbf{r},\boldsymbol{\Omega},E)+\Sigma_t(\mathbf{r},E)\,\phi(\mathbf{r},\boldsymbol{\Omega},E)=Q(\mathbf{r},\boldsymbol{\Omega},E).
@@ -695,6 +709,11 @@ cioè la sorgente non dipende più dalla direzione. Assumiamo ora che il dominio
 	\label{eq:MOC-medi-regione}
 \end{equation}
 
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=10cm]{img/66-1.png}
+\end{figure}
+
 Ciascuna caratteristica $k$ (una retta di direzione $\boldsymbol{\Omega}_m$) si divide in segmenti nei singoli tratti di attraversamento delle regioni. Specificando la \eqref{eq:MOC-soluzione-discreta} al segmento che attraversa la regione $i$ da $s_{in}$ a $s_{out}$, e definendo lo spessore ottico del segmento
 \begin{equation}
 	\tau_{k,g}^i=\Sigma_{t,g}^i\,(s_{out}-s_{in}),
@@ -710,11 +729,18 @@ da cui segue la differenza di flusso angolare fra ingresso e uscita dal segmento
 	\label{eq:MOC-delta-flusso}
 \end{equation}
 
+\begin{multicols}{2}
 Per aggiornare la sorgente $Q_g^i$ tramite la \eqref{eq:MOC-medi-regione} serve il flusso scalare medio sulla regione. Introduciamo allora il flusso angolare medio lungo la caratteristica $k$ nella regione $i$,
-\begin{equation}
+\begin{equation*}
 	\overline{\phi}_{k,g}^i=\frac{1}{l_k^i}\int_{s_{in}}^{s_{out}}\phi_{k,g}^i(s)\,ds,\qquad l_k^i=s_{out}-s_{in},
-\end{equation}
-dove $\phi_{k,g}^i(s)=\phi_{k,g}(s_{in})\,e^{-\Sigma_{t,g}^i(s-s_{in})}+\frac{Q_g^i}{\Sigma_{t,g}^i}\left(1-e^{-\Sigma_{t,g}^i(s-s_{in})}\right)$. Integrando si trova
+\end{equation*}
+dove $\phi_{k,g}^i(s)=\phi_{k,g}(s_{in})\,e^{-\Sigma_{t,g}^i(s-s_{in})}+\frac{Q_g^i}{\Sigma_{t,g}^i}\left(1-e^{-\Sigma_{t,g}^i(s-s_{in})}\right)$. 
+Integrando si trova
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=5cm]{img/66-2.png}
+\end{figure}
+\end{multicols}
 \begin{equation}
 	\overline{\phi}_{k,g}^i=\frac{1}{l_k^i}\left[\frac{\phi_{k,g}(s_{in})}{\Sigma_{t,g}^i}\left(1-e^{-\tau_{k,g}^i}\right)+\frac{l_k^i\,Q_g^i}{\Sigma_{t,g}^i}\left(1-\frac{1-e^{-\tau_{k,g}^i}}{\tau_{k,g}^i}\right)\right].
 	\label{eq:MOC-media-corsa}
@@ -734,10 +760,18 @@ dove l'area della regione si approssima con la somma delle aree dei segmenti, $A
 	\label{eq:MOC-flusso-scalare}
 \end{equation}
 
-Resta da costruire l'insieme delle tracce. Gli angoli azimutali vanno scelti con cura per imporre le condizioni al contorno: per il vuoto basta imporre flusso entrante nullo su ciascuna traccia che emerge dal bordo, ma per le condizioni riflettenti gli angoli devono essere complementari ($\varphi_i\to\pi-\varphi_i$) e la spaziatura $t_s$ deve essere tale che le tracce di angoli complementari si incontrino sulle superfici di bordo. Per questo si usano tracce cicliche, cioè che si sovrappongono ciclicamente. Una stessa traccia può essere percorsa in entrambi i sensi, quindi a essa corrispondono due direzioni opposte: gli angoli $\varphi_{M/2+m}$ e $\varphi_m$ ($m=1,\dots,M/2$) giacciono sulla stessa traccia, e i restanti $M/2$ angoli azimutali si determinano dividendo $[0,2\pi]$ nel modo più uniforme possibile:
+Resta da costruire l'insieme delle tracce. Gli angoli azimutali vanno scelti con cura per imporre le condizioni al contorno: per il vuoto basta imporre flusso entrante nullo su ciascuna traccia che emerge dal bordo, ma per le condizioni riflettenti gli angoli devono essere complementari ($\varphi_i\to\pi-\varphi_i$) e la spaziatura $t_s$ deve essere tale che le tracce di angoli complementari si incontrino sulle superfici di bordo. Per questo si usano tracce cicliche, cioè che si sovrappongono ciclicamente. 
+\begin{multicols}{2}
+Una stessa traccia può essere percorsa in entrambi i sensi, quindi a essa corrispondono due direzioni opposte: gli angoli $\varphi_{M/2+m}$ e $\varphi_m$ ($m=1,\dots,M/2$) giacciono sulla stessa traccia, e i restanti $M/2$ angoli azimutali si determinano dividendo $[0,2\pi]$ nel modo più uniforme possibile:
 \begin{equation}
 	\tilde{\varphi}_m=\frac{2\pi}{M}\left(m-\frac{1}{2}\right),\qquad m=1,\dots,\frac{M}{2}.
 \end{equation}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=6cm]{img/66-01.png}
+\end{figure}
+\end{multicols}
+
 Il numero di tracce lungo gli assi $x$ e $y$ è allora
 \begin{equation}
 	n_{x,m}=\left\lceil\frac{l_x\sin\tilde{\varphi}_m}{\tilde{t}_s}\right\rceil,\qquad
@@ -751,7 +785,19 @@ dove il troncamento all'intero superiore garantisce un numero intero di tracce. 
 \end{equation}
 Ad esempio, per $M=8$, $l_x=l_y=10$ mm e $\tilde{t}_s=\sqrt{2}$ mm si ottengono angoli corretti che si discostano di pochi gradi da quelli ideali e spaziature effettive dell'ordine di $1{,}37$-$1{,}39$ mm.
 
-Per un problema 3D bisogna definire anche $P$ angoli polari, in genere con una quadratura di Gauss-Legendre sull'ottante della sfera unitaria; anche gli angoli polari vanno poi corretti per garantire le tracce cicliche. La \eqref{eq:MOC-flusso-scalare} si generalizza allora a
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=12cm]{img/66-02.png}
+\end{figure}
+
+Per un problema 3D bisogna definire anche $P$ angoli polari, in genere con una quadratura di Gauss-Legendre sull'ottante della sfera unitaria; anche gli angoli polari vanno poi corretti per garantire le tracce cicliche. 
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=10cm]{img/66-03.png}
+\end{figure}
+
+La \eqref{eq:MOC-flusso-scalare} si generalizza allora a
 \begin{equation}
 	\Phi_g^i=\frac{4\pi}{\Sigma_{t,g}^i}\left[Q_g^i+\frac{1}{A_i}\sum_{k\in A_i}\sum_{p=1}^{P}\omega_k\,\omega_p\,w_{m(k)}\,\Delta\phi_{k,p,g}^i\right],
 	\label{eq:MOC-flusso-scalare-3D}
@@ -763,6 +809,11 @@ con
 	l_{k,p}^i=\frac{l_k^i}{\sin\theta_p}.
 	\label{eq:MOC-delta-3D}
 \end{equation}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=9cm]{img/66-04.png}
+\end{figure}
 
 Infine la strategia di visita (sweeping): per ogni direzione le tracce vengono percorse in ordine, ciascuna prima in avanti e poi all'indietro, in modo che il flusso entrante in ogni segmento sia sempre già noto quando il segmento viene processato. Il ciclo di calcolo ripete allora, fino a convergenza, i seguenti passi: lunghezze dei segmenti $l_{k,p}^i$ di ciascuna traccia in ciascuna regione, differenze di flusso $\Delta\phi_{k,p,g}^i$ dalla \eqref{eq:MOC-delta-3D}, flussi scalari $\Phi_g^i$ dalla \eqref{eq:MOC-flusso-scalare-3D} e densità di emissione $Q_g^i$ aggiornate tramite la \eqref{eq:MOC-medi-regione}.
 
